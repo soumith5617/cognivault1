@@ -1,0 +1,1216 @@
+{
+  "inlineMultimodal": {
+    "title": "Contenuti multimodali incorporati",
+    "description": "Include i contenuti multimediali incorporati nelle note. Al momento sono supportate le immagini di Notion e SiYuan.",
+    "enabled": "Elabora i contenuti multimediali incorporati",
+    "policyHelp": "Le immagini vengono incluse solo se sono attivi sia i contenuti multimediali incorporati sia l’opzione “Immagini” nella politica dei tipi di file.",
+    "active": "Le immagini incorporate verranno incluse.",
+    "inactive": "Le note verranno sincronizzate come testo. Per includere le immagini, attiva i contenuti multimediali incorporati e l’opzione “Immagini”."
+  },
+  "app": {
+    "name": "Hindsight Ingestion",
+    "tagline": "Sincronizza le tue origini con la memoria di Hindsight",
+    "version": "v{{version}}",
+    "authDisabled": "Autenticazione disattivata"
+  },
+  "language": {
+    "label": "Lingua"
+  },
+  "nav": {
+    "dashboard": "Cruscotto",
+    "tasks": "Attività",
+    "runs": "Esecuzioni",
+    "credentials": "Credenziali",
+    "settings": "Impostazioni",
+    "open": "Apri la navigazione",
+    "title": "Navigazione",
+    "description": "Navigazione principale"
+  },
+  "theme": {
+    "toggle": "Cambia tema",
+    "light": "Chiaro",
+    "dark": "Scuro",
+    "system": "Sistema"
+  },
+  "common": {
+    "actions": "Azioni",
+    "backTo": "Torna a {{page}}",
+    "cancel": "Annulla",
+    "close": "Chiudi",
+    "confirm": "Conferma",
+    "commandPaletteTitle": "Tavolozza dei comandi",
+    "commandPaletteDescription": "Cerca un comando o un'azione…",
+    "copied": "Copiato negli appunti",
+    "copy": "Copia",
+    "copyFailed": "Impossibile copiare negli appunti",
+    "create": "Crea",
+    "delete": "Elimina",
+    "edit": "Modifica",
+    "false": "No",
+    "true": "Sì",
+    "loadFailed": "Impossibile caricare i dati",
+    "loading": "Caricamento…",
+    "moreActions": "Altre azioni",
+    "new": "Nuovo",
+    "next": "Pagina successiva",
+    "previous": "Pagina precedente",
+    "none": "Nessuno",
+    "pageOf": "Pagina {{page}} di {{pages}}",
+    "refresh": "Aggiorna",
+    "retry": "Riprova",
+    "save": "Salva",
+    "saveChanges": "Salva modifiche",
+    "select": "Seleziona...",
+    "viewAll": "Visualizza tutto"
+  },
+  "validation": {
+    "required": "Questo campo è obbligatorio",
+    "number": "Deve essere un numero",
+    "integer": "Deve essere un numero intero",
+    "min1": "Deve essere almeno 1",
+    "url": "Deve essere un URL valido",
+    "tooLong": "Troppo lungo",
+    "list": "Inserisci un elenco valido"
+  },
+  "runStatus": {
+    "pending": "In sospeso",
+    "running": "In corso",
+    "waiting_operations": "In attesa delle operazioni",
+    "succeeded": "Riuscito",
+    "failed": "Fallito",
+    "interrupted": "Interrotto",
+    "cancelled": "Annullato",
+    "waiting_source": "In attesa del crawl"
+  },
+  "credentialStatus": {
+    "active": "Attivo",
+    "reauth_required": "Riconnessione richiesta",
+    "pending_oauth": "In attesa di OAuth",
+    "error": "Errore"
+  },
+  "chips": {
+    "placeholder": "Digita e premi Invio",
+    "duplicate": "“{{value}}” è già stato aggiunto",
+    "remove": "Rimuovi {{value}}",
+    "automatic": "Aggiunto automaticamente"
+  },
+  "kv": {
+    "key": "Chiave",
+    "value": "Valore",
+    "add": "Aggiungi",
+    "remove": "Rimuovi riga"
+  },
+  "secret": {
+    "keepHint": "Il segreto esistente è mascherato. Lascialo invariato per conservarlo, oppure inserisci un nuovo valore per aggiornarlo.",
+    "clear": "Cancella il valore memorizzato",
+    "show": "Mostra segreto",
+    "hide": "Nascondi segreto"
+  },
+  "headers": {
+    "title": "Intestazioni personalizzate",
+    "help": "Inviate con ogni richiesta a questo provider. Le intestazioni di autenticazione del connettore hanno la precedenza.",
+    "mode": "Modalità di modifica",
+    "ui": "Modulo",
+    "json": "JSON",
+    "name": "Nome dell'intestazione",
+    "value": "Valore",
+    "valuePlaceholder": "Valore dell'intestazione",
+    "add": "Aggiungi intestazione",
+    "empty": "Nessuna intestazione personalizzata configurata",
+    "maskHint": "I valori salvati sono mostrati come {{mask}}; mantieni la maschera per non modificarli.",
+    "errors": {
+      "duplicate": "Nome dell'intestazione duplicato \"{{name}}\" (i nomi non fanno distinzione tra maiuscole e minuscole)",
+      "invalidJson": "JSON non valido: {{detail}}",
+      "notObject": "JSON deve essere un oggetto come {\"Header\": \"Value\"}",
+      "nonString": "Il valore di \"{{name}}\" deve essere una stringa",
+      "emptyName": "Il nome dell'intestazione non può essere vuoto"
+    }
+  },
+  "browse": {
+    "searchSources": "Cerca origini dati…",
+    "searchList": "Filtra questo elenco…",
+    "searchSourcesHelp": "Cerca per titolo le fonti di dati condivise con questa connessione.",
+    "searchListHelp": "Filtra l’elenco attuale per nome, percorso o ID.",
+    "clearSearch": "Cancella ricerca",
+    "loadMore": "Carica altro",
+    "noResults": "Nessun elemento corrispondente",
+    "button": "Sfoglia...",
+    "title": "Sfoglia",
+    "titleFor": "Selezionare {{label}}",
+    "description": "Esplora le cartelle e seleziona l'elemento da sincronizzare.",
+    "breadcrumbs": "Posizione",
+    "root": "Radice",
+    "empty": "Nessun elemento trovato",
+    "hint": "Seleziona un elemento o clicca sulla freccia per aprire la cartella",
+    "open": "Apri {{name}}",
+    "select": "Seleziona",
+    "selected": "Selezionato",
+    "kinds": {
+      "folder": "Cartella",
+      "file": "File",
+      "data_source": "Origine dati",
+      "notebook": "Taccuino",
+      "bucket": "Bucket",
+      "bank": "Archivio di memoria",
+      "drive": "Unità",
+      "site": "Sito"
+    },
+    "memoryBanks": "Archivi di memoria",
+    "drives": "Unità",
+    "buckets": "Bucket",
+    "dataSources": "Origini dati",
+    "notebooks": "Taccuini"
+  },
+  "capabilities": {
+    "incremental": {
+      "polling_inventory": "Inventario con aggiornamento dei giochi attivi",
+      "conditional_inventory": "Inventario condizionale",
+      "high_water_mark": "Cursore basato sulla data di modifica",
+      "delta_token": "Token delta",
+      "sync_token": "Token di sincronizzazione",
+      "inventory": "Differenza inventario"
+    },
+    "deletion": {
+      "full_reconcile": "Elimina durante la riconciliazione completa",
+      "scan_generation": "Elimina tramite scansione",
+      "delta": "Elimina tramite delta"
+    },
+    "files": "File",
+    "oauth": "OAuth",
+    "advancedFilter": "Filtro avanzato"
+  },
+  "credentials": {
+    "title": "Credenziali",
+    "description": "Credenziali riutilizzabili per le origini e le destinazioni di Hindsight.",
+    "new": "Nuova credenziale",
+    "createTitle": "Nuova credenziale",
+    "createDescription": "Seleziona un provider e configura i dettagli di connessione.",
+    "editTitle": "Modifica credenziale",
+    "editDescription": "I segreti salvati sono mascherati. Lasciali invariati per conservare i valori correnti.",
+    "createInline": "Crea una nuova credenziale",
+    "namePlaceholder": "es. {{type}} — Lavoro",
+    "pick": "Seleziona una credenziale",
+    "noneOfType": "Nessuna credenziale {{type}} ancora",
+    "notActiveWarning": "Questa credenziale è attualmente in stato “{{status}}”. Le sincronizzazioni potrebbero non riuscire fino alla risoluzione.",
+    "oauthHint": "Dopo aver salvato, clicca su Connetti per completare l'autorizzazione con il provider.",
+    "usedByCount_one": "{{count}} attività",
+    "usedByCount_other": "{{count}} attività",
+    "fields": {
+      "type": "Fornitore",
+      "name": "Nome"
+    },
+    "columns": {
+      "name": "Nome",
+      "type": "Tipo",
+      "status": "Stato",
+      "usedBy": "Utilizzato da",
+      "oauth": "OAuth"
+    },
+    "actions": {
+      "test": "Prova",
+      "connect": "Connettiti",
+      "reconnect": "Riconnettiti",
+      "refresh": "Aggiorna token"
+    },
+    "empty": {
+      "title": "Nessuna credenziale",
+      "description": "Aggiungi una credenziale per l'origine e una per la tua istanza Hindsight per creare un'attività."
+    },
+    "test": {
+      "ok": "{{name}}: Connessione riuscita",
+      "failed": "{{name}}: Connessione non riuscita"
+    },
+    "oauth": {
+      "success": "OAuth connesso correttamente",
+      "error": "Connessione OAuth non riuscita",
+      "startFailed": "Impossibile avviare OAuth",
+      "connected": "Connesso",
+      "notConnected": "Non connesso",
+      "tokenRefresh": "Rinnovo del token {{when}}"
+    },
+    "toast": {
+      "created": "Credenziale creata",
+      "updated": "Credenziali aggiornate",
+      "deleted": "Credenziale eliminata",
+      "deleteFailed": "Impossibile eliminare la credenziale",
+      "inUse": "La credenziale è in uso",
+      "refreshed": "Token aggiornato",
+      "refreshFailed": "Aggiornamento del token non riuscito"
+    },
+    "delete": {
+      "title": "Eliminare \"{{name}}\"?",
+      "description": "Ciò rimuove permanentemente la credenziale e i relativi segreti archiviati.",
+      "inUse_one": "Questa credenziale è usata da {{count}} attività. Prima elimina l’attività o modifica la credenziale usata.",
+      "inUse_other": "Questa credenziale è usata da {{count}} attività. Prima elimina le attività o modifica la credenziale usata."
+    }
+  },
+  "filters": {
+    "add": "Aggiungi filtro",
+    "remove": "Rimuovi il filtro",
+    "where": "Dove",
+    "and": "E",
+    "field": "Campo",
+    "operator": "Operatore",
+    "mode": "Modalità filtro",
+    "simple": "Semplice",
+    "advanced": "Avanzato",
+    "advancedQuery": "Query",
+    "advancedHint": "Sintassi nativa di query del provider.",
+    "driveHint": "Sintassi di ricerca di Google Drive, ad esempio: mimeType = 'application/pdf' and modifiedTime > '2024-01-01T00:00:00'. I file nel cestino sono sempre esclusi.",
+    "noFields": "Questa fonte non supporta i filtri.",
+    "selectValues": "Seleziona i valori...",
+    "valuePlaceholder": "Valore",
+    "valuesPlaceholder": "Inserisci un valore e premi Invio",
+    "empty": {
+      "title": "Nessun filtro",
+      "description": "Tutti i contenuti all'interno dell'origine selezionata saranno sincronizzati."
+    },
+    "operators": {
+      "equals": "=",
+      "notEquals": "≠",
+      "contains": "contiene",
+      "in": "è uno qualsiasi di",
+      "notIn": "non è nessuno di",
+      "greaterThan": ">",
+      "lessThan": "<",
+      "notContains": "non contiene",
+      "startsWith": "inizia con",
+      "endsWith": "termina con",
+      "regex": "corrisponde alla regex",
+      "exists": "esiste",
+      "notExists": "non esiste",
+      "containsAny": "contiene almeno uno di",
+      "containsAll": "contiene tutti",
+      "geq": "≥",
+      "leq": "≤"
+    },
+    "errors": {
+      "field": "Seleziona un campo valido",
+      "operator": "Operatore non supportato per questo campo",
+      "value": "Inserisci un valore",
+      "valueList": "Aggiungi almeno un valore",
+      "number": "Deve essere un numero",
+      "emptyGroup": "Aggiungi una condizione o rimuovi questo gruppo",
+      "depth": "Profondità massima dei gruppi superata",
+      "date": "Inserisci una data e un’ora valide"
+    },
+    "or": "O",
+    "match": "Corrispondenza delle condizioni",
+    "matchAll": "Soddisfa tutte (AND)",
+    "matchAny": "Soddisfa almeno una (OR)",
+    "addGroup": "Aggiungi gruppo",
+    "removeGroup": "Rimuovi gruppo",
+    "combineHint": "Queste condizioni filtrano ulteriormente i risultati della query sopra.",
+    "regexHint": "Sintassi Go/RE2. Usa (?i) per ignorare maiuscole e minuscole."
+  },
+  "filePolicy": {
+    "plainText": "Testo semplice",
+    "documents": "Documenti",
+    "images": "Immagini",
+    "audios": "Audio",
+    "globalPreview": "Politica globale attuale (modificala in Impostazioni):",
+    "mode": {
+      "global": "Segui impostazioni globali",
+      "globalHelp": "Usa i tipi di file configurati nelle Impostazioni.",
+      "override": "Personalizzato",
+      "overrideHelp": "Specifica i tipi di file solo per questa attività."
+    }
+  },
+  "source": {
+    "type": "Tipo di fonte",
+    "credential": "Credenziale di origine",
+    "pickTypeFirst": "Seleziona prima un tipo di fonte.",
+    "pickCredentialFirst": "Seleziona prima una credenziale",
+    "anonymous": "Anonimo (repository pubblico)"
+  },
+  "destination": {
+    "credential": "Credenziale Hindsight",
+    "bank": "Archivio di memoria",
+    "bankPlaceholder": "ID archivio di memoria",
+    "browseBanks": "Seleziona un archivio di memoria",
+    "pickCredentialFirst": "Seleziona prima le credenziali Hindsight.",
+    "locked": "Le impostazioni di destinazione sono bloccate dopo la prima esecuzione completata con successo. Per inviare a un'altra destinazione, duplica questa attività.",
+    "lockNotice": "La destinazione diventa di sola lettura dopo la prima esecuzione riuscita."
+  },
+  "retain": {
+    "label": "Strategia di conservazione (Retain strategy)",
+    "bankDefault": "Strategia predefinita dell’archivio di memoria",
+    "bankDefaultNamed": "Strategia predefinita dell’archivio di memoria ({{name}})",
+    "help": "Come Hindsight elabora e memorizza i contenuti acquisiti. Lascia vuoto per usare l'impostazione predefinita del banco di memoria.",
+    "freeTextPlaceholder": "Lascia vuoto per usare l’impostazione predefinita dell’archivio di memoria",
+    "pickDestinationFirst": "Seleziona le credenziali di destinazione e un archivio di memoria per caricare le strategie disponibili.",
+    "loadFailed": "Impossibile caricare le strategie da Hindsight; inserisci manualmente il nome di una strategia."
+  },
+  "tags": {
+    "custom": "Tag personalizzati",
+    "help": "I tag di acquisizione, origine e attività vengono aggiunti automaticamente a ogni documento.",
+    "placeholder": "squadra: alfa",
+    "newTaskId": "<nuovo>"
+  },
+  "metadata": {
+    "add": "Aggiungi campo",
+    "empty": "Nessun metadato personalizzato",
+    "reservedHint": "Le chiavi che iniziano con _ingestion_ sono riservate ai campi di provenienza del sistema.",
+    "errors": {
+      "emptyKey": "La chiave è obbligatoria",
+      "reserved": "Le chiavi che iniziano con _ingestion_ sono riservate",
+      "duplicate": "Chiave duplicata"
+    }
+  },
+  "schedule": {
+    "cron": "Espressione Cron",
+    "cronHelp": "Cron standard a 5 campi: minuto ora giorno mese giorno della settimana",
+    "timezone": "Fuso orario",
+    "selectTimezone": "Seleziona fuso orario",
+    "searchTimezone": "Cerca fusi orari…",
+    "noTimezone": "Nessun fuso orario trovato",
+    "suggested": "Suggerito",
+    "allTimezones": "Tutti i fusi orari",
+    "nextRuns": "Prossime esecuzioni",
+    "manualOnly": "Solo manuale",
+    "manualHelp": "Lascia vuoto per eseguire solo manualmente.",
+    "invalid": "Programma non valido",
+    "previewUnavailable": "Anteprima non disponibile",
+    "presets": {
+      "manualOnly": "Solo manuale",
+      "every15m": "Ogni 15 minuti",
+      "everyHour": "Ogni ora",
+      "every6h": "Ogni 6 ore",
+      "daily3": "Tutti i giorni 03:00",
+      "weeklyMon8": "Lunedì 08:00"
+    }
+  },
+  "tasks": {
+    "title": "Attività",
+    "description": "Ogni attività sincronizza una fonte con una banca di memoria Hindsight, manualmente o secondo una pianificazione.",
+    "new": "Nuova attività",
+    "neverRun": "Mai eseguita",
+    "reconcileRequired": "Sincronizzazione completa in sospeso",
+    "itemCount_one": "{{count}} elemento",
+    "itemCount_other": "{{count}} elementi",
+    "columns": {
+      "enabled": "Abilitata",
+      "name": "Nome",
+      "source": "Fonte",
+      "destination": "Destinazione",
+      "schedule": "Pianificazione",
+      "lastRun": "Ultima esecuzione",
+      "nextRun": "Prossima esecuzione",
+      "status": "Stato"
+    },
+    "status": {
+      "idle": "Inattivo",
+      "disabled": "Disabilitato",
+      "reconcilePending": "Sincronizzazione completa in sospeso"
+    },
+    "actions": {
+      "runAll": "Esegui tutte",
+      "runNow": "Esegui ora",
+      "fullReconcile": "Riconciliazione completa (Reconcile)",
+      "fullReingest": "Re-importazione completa (Re-ingest)",
+      "cancel": "Annulla esecuzione",
+      "enable": "Abilita",
+      "disable": "Disabilita",
+      "viewRuns": "Visualizza esecuzioni",
+      "dryRun": "Simulazione (Dry-run)",
+      "deleteDocuments": "Elimina documenti"
+    },
+    "empty": {
+      "title": "Nessuna attività ancora",
+      "description": "Crea un'attività per avviare la sincronizzazione di una fonte in Hindsight."
+    },
+    "runAll": {
+      "result": "{{started}} avviate · {{failed}} non riuscite · {{skipped}} già in esecuzione"
+    },
+    "trigger": {
+      "run": {
+        "success": "Esecuzione avviata"
+      },
+      "fullReconcile": {
+        "success": "Sincronizzazione completa avviata"
+      },
+      "fullReingest": {
+        "success": "Nuova importazione di tutti i contenuti avviata"
+      },
+      "alreadyRunning": "L'attività è già in esecuzione",
+      "failed": "Impossibile avviare l'esecuzione"
+    },
+    "cancel": {
+      "success": "Annullamento richiesto",
+      "notRunning": "L'attività non è in esecuzione",
+      "failed": "Impossibile annullare l’esecuzione"
+    },
+    "toast": {
+      "enabled": "Attività abilitata",
+      "disabled": "Attività disabilitata",
+      "updateFailed": "Impossibile aggiornare l'attività",
+      "deleted": "Attività eliminata",
+      "deleteFailed": "Impossibile eliminare l'attività",
+      "deleteRunning": "L’attività è occupata. Riprova quando l’operazione in corso sarà terminata."
+    },
+    "delete": {
+      "title": "Eliminare \"{{name}}\"?",
+      "description": "Elimina l’attività, la cronologia e lo stato della sincronizzazione. Per impostazione predefinita, i documenti in Hindsight vengono conservati.",
+      "alsoDeleteDocuments": "Elimina anche i documenti in Hindsight",
+      "documentsHelp": "Se selezionata, questa opzione elimina da Hindsight anche i documenti contrassegnati per questa attività e i ricordi associati."
+    },
+    "reingest": {
+      "title": "Importare di nuovo tutti i contenuti di “{{name}}”?",
+      "description": "Tutti i contenuti che corrispondono ai criteri verranno inviati di nuovo a Hindsight, anche se invariati. L’operazione può richiedere tempo e risorse di elaborazione aggiuntive."
+    },
+    "clearDocuments": {
+      "progress": {
+        "label": "Avanzamento eliminazione documenti",
+        "preparing": "Preparazione dell’eliminazione…",
+        "deleting": "Eliminazione dei documenti…",
+        "finalizing": "Completamento della pulizia…",
+        "count": "{{completed}} / {{total}} elaborati · {{deleted}} eliminati",
+        "eta": "Tempo rimanente stimato: {{time}}",
+        "estimating": "Stima in corso…",
+        "unavailable": "L’avanzamento non è temporaneamente disponibile. L’eliminazione prosegue."
+      },
+      "title": "Eliminare i documenti di “{{name}}”?",
+      "description": "Elimina da Hindsight i documenti contrassegnati per questa attività e i ricordi associati. L’attività verrà sospesa. Il contenuto di origine non verrà modificato.",
+      "failed": "Impossibile eliminare i documenti",
+      "success_one": "{{count}} documento eliminato",
+      "success_other": "{{count}} documenti eliminati",
+      "success": "{{count}} documenti eliminati"
+    }
+  },
+  "taskEditor": {
+    "newTitle": "Nuova attività",
+    "create": "Crea attività",
+    "namePlaceholder": "ad es. Notion → Personale",
+    "enabledHelp": "Le attività disabilitate mantengono il proprio stato di sincronizzazione ma non vengono pianificate.",
+    "notFound": "Attività non trovata",
+    "nextRun": "Prossima esecuzione: {{when}}",
+    "itemCount_one": "{{count}} elemento sincronizzato",
+    "itemCount_other": "{{count}} elementi sincronizzati",
+    "recentRuns": "Esecuzioni recenti",
+    "saveBeforeRun": "Salva le modifiche prima di eseguire",
+    "saveError": "Impossibile salvare l'attività",
+    "unsaved": "Modifiche non salvate",
+    "saved": "Tutte le modifiche salvate",
+    "fields": {
+      "name": "Nome",
+      "enabled": "Abilitato"
+    },
+    "hints": {
+      "sourceReset": "La modifica delle credenziali dell'origine o della cartella principale reimposta il cursore incrementale e avvia una scansione completa iniziale.",
+      "sourceTypeLocked": "Il tipo di origine non può essere modificato dopo la creazione. Crea una nuova attività per utilizzare un tipo diverso.",
+      "filtersReconcile": "La modifica dei filtri pianifica una riconciliazione completa; gli elementi non più corrispondenti saranno rimossi da Hindsight.",
+      "filesReconcile": "La modifica dei tipi di file pianifica una riconciliazione completa; i file esclusi saranno rimossi da Hindsight.",
+      "policyRevision": "La modifica della strategia, dei tag o dei metadati risincronizzerà tutti gli elementi corrispondenti alla prossima esecuzione."
+    },
+    "sections": {
+      "general": {
+        "title": "Generale",
+        "description": "Nome e attivazione."
+      },
+      "source": {
+        "title": "Fonte",
+        "description": "Da dove viene letto il contenuto."
+      },
+      "filters": {
+        "title": "Filtri",
+        "description": "Limita gli elementi da sincronizzare."
+      },
+      "destination": {
+        "title": "Destinazione",
+        "description": "Archivio di memoria Hindsight che riceve i contenuti."
+      },
+      "retain": {
+        "title": "Strategia di elaborazione",
+        "description": "Come Hindsight elabora il contenuto."
+      },
+      "observations": {
+        "title": "Ambito delle osservazioni",
+        "description": ""
+      },
+      "files": {
+        "title": "Tipi di file",
+        "description": "Quali tipi di file vengono acquisiti."
+      },
+      "inline": {
+        "title": "Contenuti multimodali incorporati",
+        "description": "Contenuti multimediali incorporati nelle note."
+      },
+      "tags": {
+        "title": "Tag",
+        "description": "Tag allegati ad ogni documento."
+      },
+      "metadata": {
+        "title": "Metadati",
+        "description": "Metadati chiave/valore allegati a ogni documento."
+      },
+      "schedule": {
+        "title": "Pianificazione",
+        "description": "Quando l'attività viene eseguita automaticamente."
+      },
+      "postprocess": {
+        "title": "Post-elaborazione",
+        "description": "Trasforma il contenuto dei documenti prima di salvarli in Hindsight."
+      }
+    },
+    "toast": {
+      "created": "Attività creata",
+      "updated": "Attività salvata",
+      "saveFailed": "Impossibile salvare l'attività",
+      "conflict": "Conflitto"
+    }
+  },
+  "runs": {
+    "title": "Esecuzioni",
+    "description": "Cronologia delle esecuzioni di tutte le attività.",
+    "notStarted": "Non iniziato",
+    "total_one": "{{formatted}} esecuzione",
+    "total_other": "{{formatted}} esecuzioni",
+    "columns": {
+      "task": "Attività",
+      "status": "Stato",
+      "trigger": "Avvio",
+      "mode": "Modalità di esecuzione",
+      "started": "Ora di avvio",
+      "duration": "Durata",
+      "counters": "Risultati sincronizzazione"
+    },
+    "trigger": {
+      "scheduled": "Programmato",
+      "manual": "Manuale"
+    },
+    "mode": {
+      "incremental": "Incrementale",
+      "full": "Completa",
+      "reingest": "Reimporta tutto"
+    },
+    "counters": {
+      "discoveredCount": "Esaminati",
+      "createdCount": "Creati",
+      "updatedCount": "Aggiornati",
+      "deletedCount": "Eliminati",
+      "unchangedCount": "Invariati",
+      "skippedCount": "Ignorati",
+      "failedCount": "Non riusciti"
+    },
+    "filters": {
+      "status": "Filtra per stato",
+      "task": "Filtra per attività",
+      "allStatuses": "Tutti gli stati",
+      "allTasks": "Tutte le attività",
+      "clear": "Cancella filtri"
+    },
+    "empty": {
+      "title": "Nessuna esecuzione al momento",
+      "description": "Le esecuzioni appariranno qui quando un’attività verrà avviata secondo la pianificazione o manualmente.",
+      "filteredTitle": "Nessuna esecuzione corrispondente",
+      "filteredDescription": "Prova uno stato o un'attività diversa.",
+      "taskTitle": "Nessuna esecuzione al momento",
+      "taskDescription": "Seleziona “Esegui ora” per avviare la prima sincronizzazione."
+    }
+  },
+  "runDetail": {
+    "notFound": "Esecuzione non trovata",
+    "error": "Errore di esecuzione",
+    "scheduledFor": "Previsto per",
+    "finished": "Finito",
+    "inProgress": "In corso",
+    "cursorBefore": "Cursore prima dell’esecuzione",
+    "cursorAfter": "Cursore dopo l’esecuzione",
+    "noCursor": "nessuno",
+    "operations": "Operazioni Hindsight",
+    "noOperations": "Nessuna operazione asincrona per questa esecuzione.",
+    "log": "Registro",
+    "noLog": "Nessuna riga di registro.",
+    "opColumns": {
+      "remoteId": "ID remoto",
+      "type": "Tipo",
+      "status": "Stato",
+      "retries": "Nuovi tentativi",
+      "created": "Creato",
+      "updated": "Aggiornato"
+    }
+  },
+  "dashboard": {
+    "title": "Cruscotto",
+    "description": "Panoramica dell'attività di sincronizzazione.",
+    "stats": {
+      "enabledTasks": "Attività abilitate",
+      "ofTotal": "di {{total}} totale",
+      "running": "In corso",
+      "runs24h_one": "{{count}} esecuzione nelle ultime 24 ore",
+      "runs24h_other": "{{count}} esecuzioni nelle ultime 24 ore",
+      "items": "Elementi sincronizzati",
+      "itemsSub": "in tutte le attività",
+      "failures24h": "Errori (24 ore)",
+      "needsAttention": "Richiede attenzione",
+      "allGood": "Tutto normale"
+    },
+    "getStarted": {
+      "title": "Configura la tua prima sincronizzazione",
+      "description": "Aggiungi le credenziali per un'origine e per Hindsight, quindi crea un'attività.",
+      "credentials": "Aggiungi credenziali"
+    },
+    "reauth": {
+      "title": "Le credenziali devono essere riconnesse"
+    },
+    "running": {
+      "title": "Esecuzioni in corso",
+      "empty": "Nessuna attività è attualmente in corso"
+    },
+    "nextRuns": {
+      "title": "Prossime esecuzioni pianificate",
+      "empty": "Nessuna esecuzione in programma"
+    },
+    "failures": {
+      "title": "Errori degli ultimi 7 giorni",
+      "empty": "Nessun errore negli ultimi 7 giorni"
+    }
+  },
+  "observationScope": {
+    "title": "Ambito delle osservazioni",
+    "rule": "Ambito di consolidamento",
+    "learnMore": "Documentazione ufficiale",
+    "inherit": "Usa l’impostazione globale",
+    "inheritHelp": "Usa l’ambito delle osservazioni definito nelle impostazioni globali.",
+    "inheritedRule": "Regola attuale: {{rule}}.",
+    "rules": {
+      "combined": "Combined (predefinito)",
+      "shared": "Shared",
+      "per_tag": "Per Tag",
+      "all_combinations": "All Combinations",
+      "custom": "Custom"
+    },
+    "descriptions": {
+      "combined": "Esegue un solo consolidamento con tutti i tag insieme. Le osservazioni appartengono all’insieme completo dei tag e accumulano conoscenze specifiche di quella combinazione.",
+      "shared": "Consolida ricordi con tag diversi in un unico ambito globale senza tag. Utile per accumulare conoscenze condivise tra sessioni senza separarle in base ai tag di sessione.",
+      "per_tag": "Consolida separatamente ciascun tag. Ogni tag accumula osservazioni indipendenti dai ricordi, senza creare ambiti per le combinazioni di tag.",
+      "all_combinations": "Consolida ogni sottoinsieme non vuoto di tag, inclusi i singoli tag e le loro combinazioni. Tre tag generano sette ambiti e sette passaggi di consolidamento.",
+      "custom": "Scegli esattamente quali gruppi di tag consolidare. Ogni gruppo crea un ambito indipendente, evitando combinazioni inutili."
+    },
+    "customHelp": "Aggiungi almeno un tag a ogni ambito. I tag dinamici seguono l’attività, la sorgente o il gruppo di sorgenti corrente. Per un ambito globale senza tag, scegli «Shared».",
+    "dynamic": {
+      "task": "Attività corrente",
+      "source": "Sorgente corrente",
+      "source_group": "Gruppo di sorgenti corrente"
+    },
+    "group": "Ambito {{number}}",
+    "removeGroup": "Rimuovi l’ambito {{number}}",
+    "addGroup": "Aggiungi ambito",
+    "addTag": "Aggiungi tag",
+    "searchTags": "Cerca o inserisci un tag…",
+    "useTag": "Usa «{{tag}}»",
+    "emptyGroup": "Aggiungi almeno un tag a ogni ambito.",
+    "exponentialWarning": "Il numero di ambiti cresce in modo esponenziale: n tag generano 2ⁿ − 1 ambiti per documento, aumentando i tempi di elaborazione e i costi.",
+    "fileLimitation": "Gli ambiti delle osservazioni si applicano al testo e ai contenuti incorporati. I file caricati usano tutti i tag insieme.",
+    "tagsUnavailable": "Impossibile caricare i tag dell’archivio di memoria. Puoi comunque inserire un tag manualmente."
+  },
+  "settings": {
+    "title": "Impostazioni",
+    "description": "Comportamento della sincronizzazione globale.",
+    "units": {
+      "hours": "ore"
+    },
+    "sync": {
+      "title": "Sincronizzazione",
+      "description": "Si applica a tutte le attività.",
+      "incremental": "Sincronizzazione incrementale",
+      "incrementalHelp": "Utilizza il monitoraggio delle modifiche nativo del provider, ove disponibile. Quando è disattivato, ogni esecuzione esegue un inventario completo (il contenuto non modificato non viene ancora ricaricato).",
+      "reconcileInterval": "Intervallo di sincronizzazione completa",
+      "reconcileIntervalHelp": "Se è trascorso questo intervallo dall’ultima sincronizzazione completa, la prossima esecuzione effettuerà una scansione completa.",
+      "maxConcurrentTasks": "Numero massimo di attività simultanee",
+      "maxConcurrentTasksHelp": "Il valore predefinito è 4. Le modifiche hanno effetto immediato. Cambiare il limite non influisce sulle attività in corso.",
+      "maxFileSize": "Dimensione massima del file",
+      "maxFileSizeHelp": "I file più grandi vengono saltati."
+    },
+    "files": {
+      "title": "Tipi di file globali",
+      "description": "Tipi di file predefiniti per le attività che usano le impostazioni globali. I contenuti esclusi vengono rimossi da Hindsight durante la sincronizzazione completa."
+    },
+    "oauth": {
+      "title": "OAuth",
+      "description": "Registra questo URI di reindirizzamento nelle impostazioni delle app Google Cloud e Microsoft Entra (Azure) per collegare Google Drive e OneDrive.",
+      "redirectUri": "URI di reindirizzamento"
+    },
+    "toast": {
+      "saved": "Impostazioni salvate",
+      "failed": "Impossibile salvare le impostazioni"
+    },
+    "timezone": {
+      "help": "Tutte le attività usano questo fuso orario. Il valore predefinito è TZ del server, oppure UTC se TZ non è impostata.",
+      "invalid": "Seleziona un fuso orario valido."
+    }
+  },
+  "notFound": {
+    "title": "Pagina non trovata",
+    "description": "La pagina che stai cercando non esiste.",
+    "home": "Vai alla dashboard"
+  },
+  "dryRun": {
+    "title": "Simulazione: {{name}}",
+    "description": "Simula una scansione completa dell'origine per l'attività salvata senza modificare Hindsight. Nessun documento viene inviato o eliminato.",
+    "start": "Avvia simulazione",
+    "running": "Scansione in corso…",
+    "complete_one": "Scansione completata: {{count}} elemento di origine.",
+    "complete_other": "Scansione completata: {{count}} elementi di origine.",
+    "incomplete_one": "Scansione incompleta ({{count}} elemento). Gli elementi mancanti non saranno contrassegnati per l’eliminazione.",
+    "incomplete_other": "Scansione incompleta ({{count}} elementi). Gli elementi mancanti non saranno contrassegnati per l’eliminazione.",
+    "truncated": "Sono mostrati i primi 100 elementi. Il conteggio include tutti gli elementi.",
+    "file": "Elemento di origine",
+    "action": "Azione",
+    "reason": "Motivo",
+    "actions": {
+      "create": "Crea",
+      "update": "Aggiorna",
+      "delete": "Elimina",
+      "unchanged": "Invariato",
+      "skip": "Salta",
+      "fail": "Fallito",
+      "release": "Rilascia riferimento attività"
+    }
+  },
+  "providerCopy": {
+    "googlePeopleDescription": "Account Google tramite OAuth",
+    "googlePeopleSetupHelp": "Attiva People API nel tuo progetto Google Cloud. Quando ti riconnetti, devi usare lo stesso account Google.",
+    "googlePeopleContactName": "Nome del contatto",
+    "googlePeopleEmail": "Indirizzo email",
+    "googlePeoplePhone": "Numero di telefono",
+    "googlePeopleOrganization": "Organizzazione",
+    "caldavDescription": "Calendari CalDAV per eventi e attività",
+    "caldavServerHelp": "Usa l’URL del servizio CalDAV, della directory dei calendari o di un calendario sul server finale.",
+    "caldavURL": "URL del calendario",
+    "caldavCalendarHelp": "Seleziona un calendario. Vengono letti tutti gli eventi e le attività disponibili; le scansioni complete rimuovono i documenti non più presenti.",
+    "caldavResponseSize": "Dimensione massima della risposta CalDAV (MiB)",
+    "deepwikiRepoName": "Nome del repository (distingue maiuscole e minuscole)",
+    "steamIncludeAchievements": "Includi dettagli degli obiettivi",
+    "steamIncludeAchievementsHelp": "Se disattivato, vengono inclusi solo il numero di obiettivi e i progressi.",
+    "steamDescription": "Chiave Steam Web API per profili, giochi e achievement",
+    "steamApiKey": "Chiave Steam Web API",
+    "steamApiKeyHelp": "Crea una chiave API utente su steamcommunity.com/dev/apikey. Le liste amici e gli achievement privati potrebbero non essere disponibili.",
+    "steamIdHelp": "ID numerico dell’account Steam. Sincronizza un profilo e un documento per gioco; una libreria vuota restituita correttamente elimina i documenti dei giochi esistenti.",
+    "steamLanguage": "Lingua degli achievement",
+    "steamSyncHelp": "La sincronizzazione normale aggiorna i giochi attivi e nuovi. La riconciliazione completa aggiorna tutti i giochi, inclusi quelli inattivi.",
+    "webcalDescription": "Abbonamento iCalendar per eventi e attività",
+    "webcalURL": "URL di abbonamento al calendario",
+    "webcalURLHelp": "L’URL di abbonamento viene salvato cifrato. Sono supportati indirizzi HTTP, HTTPS e webcal.",
+    "webcalSize": "Dimensione massima del calendario (MiB)",
+    "webcalSnapshotHelp": "Le istantanee complete eliminano i documenti assenti, anche se il calendario è vuoto. Una finestra mobile di abbonamento elimina anche i documenti più vecchi.",
+    "webcalComponents": "Numero massimo di componenti del calendario",
+    "webcalSeriesHelp": "Per filtrare una serie per intervallo, includere i limiti sconosciuti: inizio assente o non successivo alla fine dell’intervallo, e fine assente o non precedente all’inizio dell’intervallo.",
+    "webcalComponent": "Componente del calendario",
+    "webcalEvent": "Evento",
+    "webcalTodo": "Attività",
+    "webcalRecurring": "Ricorrente",
+    "webcalStatus": "Stato del calendario",
+    "webcalLocation": "Luogo",
+    "webcalCategories": "Categorie",
+    "webcalAttendees": "Partecipanti",
+    "webcalStart": "Inizio originale",
+    "webcalEnd": "Fine originale",
+    "webcalDue": "Scadenza originale",
+    "webcalCompleted": "Data di completamento",
+    "webcalSeriesStart": "Prima data della serie",
+    "webcalSeriesEnd": "Limite finale della serie",
+    "integrationToken": "Token di integrazione",
+    "dataSource": "Fonte dati",
+    "pageTitle": "Titolo della pagina",
+    "lastEdited": "Ultima modifica",
+    "created": "Creato il",
+    "oauthClientId": "ID client OAuth",
+    "oauthClientSecret": "Segreto client OAuth",
+    "drive": "Drive",
+    "folder": "Cartella",
+    "includeSubfolders": "Includi sottocartelle",
+    "exportGoogleDocs": "Esporta Documenti, Fogli e Presentazioni Google",
+    "fileName": "Nome file",
+    "path": "Percorso",
+    "extension": "Estensione",
+    "mimeType": "Tipo MIME",
+    "fileType": "Tipo di file",
+    "sizeBytes": "Dimensione (byte)",
+    "modified": "Modificato",
+    "rootDirectory": "Directory radice",
+    "rootFolder": "Cartella radice",
+    "serverUrl": "URL del server",
+    "username": "Nome utente",
+    "passwordApp": "Password / password per app",
+    "bearerToken": "Token Bearer",
+    "endpoint": "Endpoint",
+    "region": "Area geografica",
+    "accessKeyId": "ID chiave di accesso",
+    "secretAccessKey": "Chiave di accesso segreta",
+    "sessionToken": "Token di sessione",
+    "pathStyle": "Indirizzamento in stile percorso",
+    "baseUrl": "URL di base",
+    "instanceId": "ID istanza",
+    "apiToken": "Token API",
+    "notebook": "Taccuino",
+    "pathPrefix": "Prefisso del percorso",
+    "bucket": "Bucket",
+    "prefix": "Prefisso",
+    "applicationId": "ID applicazione (client)",
+    "clientSecret": "Segreto client",
+    "tenant": "Tenant",
+    "title": "Titolo",
+    "updated": "Aggiornato",
+    "tags": "Tag",
+    "notionDescription": "Token di integrazione interna Notion con accesso in lettura alle origini dati e alle pagine condivise",
+    "siYuanDescription": "Endpoint API del kernel SiYuan e token (Impostazioni → Informazioni → Token API).",
+    "filesystemDescription": "File locali accessibili dall’applicazione.",
+    "googleDriveDescription": "Account Google tramite OAuth con accesso in sola lettura a Drive.",
+    "oneDriveDescription": "Account Microsoft o Microsoft 365 tramite OAuth con accesso a OneDrive e SharePoint.",
+    "s3Description": "Amazon S3 e servizi compatibili, tra cui MinIO, Cloudflare R2, Backblaze B2 e Wasabi.",
+    "webdavDescription": "Compatibile con Nextcloud, ownCloud, Synology, Apache mod_dav, rclone serve e altri.",
+    "hindsightDescription": "Indirizzo dell’API Hindsight che riceve i contenuti.",
+    "filesystemRootHelp": "Percorso assoluto sul server dell’applicazione. Con Docker, usa il percorso montato nel container.",
+    "filesystemFolderHelp": "Percorso relativo alla directory radice di queste credenziali. Usa . per indicare la radice.",
+    "notionDataSourceHelp": "ID della fonte dati Notion (non l’ID del database). Usa “Sfoglia” per scegliere una fonte condivisa con questa integrazione.",
+    "siYuanInstanceHelp": "Identificatore stabile di questa istanza SiYuan. Se lasciato vuoto, viene usato l’URL di base.",
+    "s3EndpointHelp": "Lascia vuoto per usare AWS S3.",
+    "s3PathStyleHelp": "Richiesto dalla maggior parte dei server S3 autogestiti, come MinIO.",
+    "s3PrefixHelp": "Include solo gli oggetti sotto questo prefisso della chiave.",
+    "webdavTokenHelp": "Usalo al posto di nome utente e password se il server richiede un token.",
+    "webdavRootHelp": "Percorso relativo all’URL del server.",
+    "googleDriveHelp": "Lascia vuoto per usare Il mio Drive oppure seleziona un Drive condiviso.",
+    "wholeDriveHelp": "Lascia vuoto per usare l’intero Drive.",
+    "googleExportHelp": "I documenti vengono esportati in Markdown, i fogli di lavoro in CSV e le presentazioni in PDF.",
+    "tenantHelp": "Inserisci common, organizations, consumers o un ID tenant.",
+    "oneDriveHelp": "Lascia vuoto per usare il tuo OneDrive personale.",
+    "siYuanPathHelp": "Include solo i documenti il cui percorso leggibile inizia con questo prefisso.",
+    "siYuanNotebookHelp": "Lascia vuoto per sincronizzare tutti i taccuini aperti.",
+    "hindsightApiKeyHelp": "Inviata come token Bearer. Lascia vuoto se l’istanza non richiede autenticazione.",
+    "syncCollectionHelp": "Usa sync-collection (RFC 6578) se supportato dal server.",
+    "fileSystem": "Sistema di file",
+    "cloudflareAccountId": "ID account",
+    "cloudflareWebsiteUrl": "URL del sito",
+    "cloudflareDiscovery": "Individuazione degli URL",
+    "cloudflareRender": "Rendering JavaScript",
+    "cloudflareLimit": "Numero massimo di pagine",
+    "cloudflareDepth": "Profondità massima dei link",
+    "cloudflareMaxAge": "Durata della cache (secondi)",
+    "cloudflareExternal": "Includi siti esterni",
+    "cloudflareSubdomains": "Includi sottodomini",
+    "cloudflareInclude": "Pattern URL da includere",
+    "cloudflareExclude": "Pattern URL da escludere",
+    "cloudflareSize": "Dimensione massima per pagina (MiB)",
+    "cloudflareWaitUntil": "Condizione di attesa della navigazione",
+    "cloudflareNavigationTimeout": "Timeout di navigazione (ms)",
+    "cloudflareSelector": "Selettore CSS del contenuto",
+    "cloudflareSelectorTimeout": "Timeout del selettore (ms)",
+    "cloudflareVisible": "Attendi contenuto visibile",
+    "cloudflareExtraWait": "Attesa aggiuntiva (ms)",
+    "cloudflareResources": "Tipi di risorse bloccati",
+    "cloudflarePageUrl": "URL della pagina",
+    "cloudflareAll": "Sitemap e link",
+    "cloudflareSitemaps": "Solo sitemap",
+    "cloudflareLinks": "Solo link",
+    "cloudflareCredentialHelp": "Account Cloudflare e token API con permesso di modifica di Browser Run",
+    "cloudflareRenderHelp": "Attiva per i siti che caricano i contenuti nel browser. Il tempo del browser può essere addebitato.",
+    "cloudflareLimitHelp": "Gli account gratuiti consentono fino a 100 pagine per crawl. Al raggiungimento del limite non vengono dedotte eliminazioni.",
+    "cloudflareCacheHelp": "La riconciliazione completa recupera sempre contenuti aggiornati.",
+    "cloudflareIncludeHelp": "Un pattern per riga. * corrisponde all’interno di un segmento del percorso; ** può attraversare più segmenti.",
+    "cloudflareExcludeHelp": "Le esclusioni hanno la precedenza.",
+    "sqlHost": "Host",
+    "sqlPort": "Porta",
+    "sqlDatabase": "Database",
+    "sqlPassword": "Password",
+    "sqlTLSMode": "Modalità TLS",
+    "sqlCA": "Certificato CA (PEM)",
+    "sqlPath": "Percorso del file sul server",
+    "sqlTLSDisable": "Disabilitato",
+    "sqlTLSVerify": "Verifica certificato e nome host",
+    "emailName": "Email",
+    "imapDescription": "Account email con password o password per app",
+    "imapSecurity": "Sicurezza della connessione",
+    "imapConnectionTimeout": "Timeout di connessione (secondi)",
+    "imapCommandTimeout": "Timeout dei comandi (secondi)",
+    "emailFolders": "Cartelle email",
+    "emailExcludeFolders": "Cartelle email escluse",
+    "emailStripQuotes": "Rimuovi la cronologia citata nelle risposte",
+    "emailBodyLimit": "Dimensione massima del corpo decodificato (byte)",
+    "emailBodyHelp": "Gli allegati vengono elencati senza scaricarli. Se il corpo supera il limite, vengono conservate le intestazioni e un avviso.",
+    "emailSubject": "Oggetto",
+    "emailFrom": "Da",
+    "emailTo": "A",
+    "emailCc": "Cc",
+    "emailDate": "Data email",
+    "emailAttachments": "Contiene allegati",
+    "emailFoldersHelp": "Le email logiche mancanti vengono eliminate dopo una scansione completa riuscita. Cartelle predefinite: INBOX e la cartella Inviati indicata dal server.",
+    "notionPages": "Pagine",
+    "notionPagesHelp": "Seleziona le pagine condivise con Sfoglia o inserisci un ID pagina per riga.",
+    "notionIncludeSubpages": "Includi sottopagine",
+    "notionIncludeSubpagesHelp": "Sincronizza le sottopagine e il loro contenuto.",
+    "notionMaxDepth": "Profondità massima di esplorazione",
+    "notionDepthHelp": "Le pagine radice hanno profondità 0; le figlie dirette 1. Predefinita: 3.",
+    "remoteFTPDescription": "File remoti tramite FTP o FTPS con crittografia TLS",
+    "remoteSFTPDescription": "File remoti tramite SSH con password o chiave privata",
+    "remoteFTPPortHelp": "Porte predefinite: 21 (FTP / FTPS esplicito), 990 (FTPS implicito).",
+    "remoteExplicitTLS": "TLS esplicito",
+    "remoteImplicitTLS": "TLS implicito",
+    "remotePlainFTP": "Nessuna crittografia (FTP semplice)",
+    "remotePrivateKey": "Chiave privata SSH",
+    "remotePassphrase": "Passphrase della chiave privata",
+    "remoteHostKey": "Impronta della chiave host SSH",
+    "remoteHostKeyHelp": "Impronta SHA256 fornita dall’amministratore del server. Le connessioni con una chiave diversa vengono rifiutate.",
+    "remoteCACert": "Certificato CA TLS (PEM)",
+    "remoteCAHelp": "Certificato CA facoltativo per un server FTPS privato. Il certificato e il nome del server vengono sempre verificati.",
+    "gitDescription": "Autenticazione Git per repository HTTP(S) o SSH",
+    "gitPassword": "Password / token di accesso",
+    "gitHostKeyHelp": "Obbligatorio per SSH. Usa l’impronta SHA256 fornita dall’amministratore del server.",
+    "gitRepository": "URL del repository",
+    "gitRepositoryHelp": "Supporta HTTP(S), ssh:// e git@host:path. I repository HTTP(S) pubblici non richiedono credenziali.",
+    "gitRefType": "Tipo di riferimento",
+    "gitBranch": "Ramo",
+    "gitTag": "Tag",
+    "gitLatestTag": "Ultimo tag per versione semantica",
+    "gitCommit": "SHA del commit",
+    "gitRef": "Ramo / tag / commit",
+    "gitRefHelp": "Vuoto per il ramo predefinito. I tag spostati vengono seguiti; il commit richiede lo SHA completo. Profondità di download sempre 1.",
+    "gitTagPattern": "Schema dei tag",
+    "gitTagHelp": "Solo per l’ultimo tag per versione semantica, ad esempio v*. Predefinito: *.",
+    "gitKeepCache": "Conserva la cache Git locale",
+    "gitCacheSize": "Dimensione massima cache Git (MiB)",
+    "gitCacheHelp": "La vecchia cache viene ricreata al limite. Se lo snapshot supera il limite, l’attività fallisce senza eliminare documenti mancanti.",
+    "gitFileSize": "Dimensione massima file Git (MiB)",
+    "gitFileHelp": "Limite di acquisizione facoltativo entro il limite globale. I filtri non riducono i download Git Pack. Puntatori LFS e sottomoduli vengono ignorati."
+  },
+  "proxy": {
+    "title": "Proxy",
+    "global": "Usa le impostazioni globali",
+    "types": {
+      "default": "Usa le variabili d’ambiente",
+      "none": "Nessun proxy",
+      "http": "HTTP",
+      "https": "HTTPS",
+      "socks5": "SOCKS5"
+    },
+    "defaultHelp": "Usa le impostazioni del proxy definite nelle variabili d’ambiente del server.",
+    "address": "Indirizzo",
+    "username": "Nome utente (facoltativo)",
+    "password": "Password (facoltativa)",
+    "invalidAddress": "Inserisci un indirizzo proxy nel formato host:porta, con una porta compresa tra 1 e 65535."
+  },
+  "cloudflare": {
+    "crawlProgress": "Crawl del sito",
+    "jobId": "ID del job",
+    "phase": "Fase",
+    "pages": "Pagine completate / totali",
+    "browserSeconds": "Utilizzo del browser (secondi)",
+    "previewNotice": "L’anteprima esegue un vero crawl Cloudflare e consuma la quota dell’account. Non scrive in Hindsight.",
+    "phases": {
+      "submitting": "Invio del crawl",
+      "running": "In attesa del crawl",
+      "completed": "Importazione dei risultati",
+      "consumed": "Completato",
+      "failed": "Fallito",
+      "cancelled": "Annullato",
+      "superseded": "Ripreso in un’altra esecuzione",
+      "cancel_failed": "Fallito"
+    }
+  },
+  "sql": {
+    "mode": "Modalità documenti",
+    "rows": "Un documento per riga",
+    "query": "Intera query in un documento",
+    "rowsHint": "Obbligatori: __id univoco e non vuoto e testo __content non vuoto. Testo __context facoltativo. Le altre colonne vengono ignorate.",
+    "queryHint": "Tutti i risultati formano un documento JSON con columns e rows. L’ordine di colonne e righe viene mantenuto, anche per i risultati vuoti.",
+    "queryLabel": "Query SQL",
+    "limits": "Una query SELECT o WITH. Sincronizzazione: 100.000 righe, 16 MiB totali, 4 MiB per documento, 300 secondi.",
+    "preview": "Anteprima del campione",
+    "previewHint": "Legge fino a 100 righe / 4 MiB in 30 secondi. Nessuna scrittura o verifica delle eliminazioni. Un campione valido non garantisce che tutti gli ID siano univoci. Il Dry-run di un’attività salvata esegue l’intera query.",
+    "columns": "Colonne",
+    "truncated": "Campione troncato al limite dell’anteprima.",
+    "empty": "Nessuna riga nel campione.",
+    "context": "Contesto"
+  },
+  "postProcessing": {
+    "enabled": "Abilita post-elaborazione",
+    "enabledHelp": "Ogni documento nuovo o modificato passa per questa pipeline prima di essere salvato.",
+    "disabledHelp": "I documenti vengono salvati così come sono.",
+    "reretainHint": "Modificare ciò che viene eseguito reinvia tutti i documenti corrispondenti a Hindsight alla prossima esecuzione.",
+    "codeNotUsed": "La modalità UI esegue i passaggi seguenti. Il codice non può essere riconvertito in passaggi; viene conservato ma eseguito solo in modalità Codice.",
+    "empty": "Nessun passaggio. Aggiungi un passaggio per trasformare il contenuto.",
+    "stepsLabel": "Passaggi di post-elaborazione",
+    "addStep": "Aggiungi passaggio",
+    "convertToCode": "Converti in codice",
+    "convertTitle": "Sostituire il codice con quello generato?",
+    "convertDescription": "Il codice attuale sarà sostituito da quello generato da questi passaggi. Il codice non può essere riconvertito in passaggi.",
+    "codeHelp": "Definisci process(context, input). input è il testo del documento, oppure un ArrayBuffer per i file. Restituisci un testo o dati binari da salvare, oppure null per saltare il documento. fetch() è disponibile.",
+    "codeLabel": "Codice di post-elaborazione",
+    "shortcuts": "{{format}} formatta il codice · {{suggest}} mostra i suggerimenti",
+    "stepEnabled": "Passaggio abilitato",
+    "moveUp": "Sposta su",
+    "moveDown": "Sposta giù",
+    "removeStep": "Rimuovi passaggio",
+    "addParam": "Aggiungi parametro",
+    "addHeader": "Aggiungi intestazione",
+    "addField": "Aggiungi campo",
+    "mode": {
+      "label": "Modalità editor",
+      "ui": "UI",
+      "code": "Codice"
+    },
+    "errors": {
+      "positive": "Deve essere un numero positivo",
+      "regex": "Espressione regolare non valida",
+      "invalid": "Correggi le impostazioni di post-elaborazione evidenziate"
+    },
+    "side": {
+      "both": "Entrambe le estremità",
+      "start": "Inizio",
+      "end": "Fine"
+    },
+    "case": {
+      "lower": "minuscolo",
+      "upper": "MAIUSCOLO"
+    },
+    "separator": {
+      "none": "Nessuno",
+      "space": "Spazio",
+      "newline": "Nuova riga",
+      "blank": "Riga vuota"
+    },
+    "bodyType": {
+      "none": "Nessuno",
+      "input": "Documento",
+      "json": "JSON",
+      "form": "Modulo",
+      "text": "Testo"
+    },
+    "responseMode": {
+      "text": "Usa il testo della risposta",
+      "json": "Usa un valore JSON",
+      "binary": "Usa la risposta come file",
+      "ignore": "Ignora la risposta (mantieni il documento)"
+    },
+    "fields": {
+      "pattern": "Modello",
+      "replacement": "Sostituisci con",
+      "regex": "Espressione regolare",
+      "ignoreCase": "Ignora maiuscole",
+      "invert_remove_lines": "Mantieni solo le righe corrispondenti",
+      "invert_skip": "Salta se non corrisponde",
+      "side": "Lato",
+      "characters": "Caratteri",
+      "text": "Testo",
+      "separator": "Separatore",
+      "maxLength": "Lunghezza massima",
+      "suffix": "Suffisso",
+      "url": "URL",
+      "method": "Metodo",
+      "query": "Parametri di query",
+      "headers": "Intestazioni",
+      "body": "Corpo",
+      "response": "Risposta",
+      "responsePath": "Percorso JSON"
+    },
+    "placeholders": {
+      "pattern": "Testo da cercare"
+    },
+    "help": {
+      "replacementRegex": "Usa $1, $2… per inserire i gruppi catturati.",
+      "characters": "Lascia vuoto per rimuovere gli spazi.",
+      "template": "Segnaposto: {{list}}",
+      "bodyInput": "Invia il documento come corpo della richiesta (byte grezzi per i file).",
+      "bodyJson": "I segnaposto vengono sottoposti a escape per le stringhe JSON, ad es. {{example}}",
+      "responsePath": "Percorso puntato nella risposta, ad es. choices.0.message.content. Lascia vuoto per l'intera risposta."
+    },
+    "steps": {
+      "replace": {
+        "title": "Sostituisci",
+        "description": "Trova e sostituisci testo, anche con un'espressione regolare."
+      },
+      "trim": {
+        "title": "Rifila",
+        "description": "Rimuove spazi o caratteri all'inizio e alla fine."
+      },
+      "collapse_whitespace": {
+        "title": "Comprimi spazi",
+        "description": "Unisce spazi ripetuti e righe vuote."
+      },
+      "strip_html": {
+        "title": "Rimuovi HTML",
+        "description": "Rimuove i tag HTML e decodifica le entità comuni."
+      },
+      "remove_lines": {
+        "title": "Rimuovi righe",
+        "description": "Elimina le righe che corrispondono a un modello."
+      },
+      "prepend": {
+        "title": "Anteponi",
+        "description": "Aggiunge testo prima del documento."
+      },
+      "append": {
+        "title": "Accoda",
+        "description": "Aggiunge testo dopo il documento."
+      },
+      "truncate": {
+        "title": "Tronca",
+        "description": "Limita il documento a un numero massimo di caratteri."
+      },
+      "case": {
+        "title": "Cambia maiuscole",
+        "description": "Converte il testo in minuscolo o maiuscolo."
+      },
+      "skip": {
+        "title": "Salta documento",
+        "description": "Non salva i documenti che corrispondono a un modello."
+      },
+      "http": {
+        "title": "Richiesta HTTP",
+        "description": "Invia il documento a un endpoint HTTP e usa la risposta."
+      },
+      "unstructured": {
+        "title": "Unstructured",
+        "description": "Invia il documento a Unstructured tramite HTTP e usa il testo estratto."
+      },
+      "kreuzberg": {
+        "title": "Kreuzberg",
+        "description": "Invia il documento a Kreuzberg tramite HTTP e usa il testo estratto."
+      },
+      "docling": {
+        "title": "Docling",
+        "description": "Invia il documento a Docling tramite HTTP e usa il testo estratto."
+      },
+      "mineru": {
+        "title": "MinerU",
+        "description": "Invia il documento a MinerU, attendi l’elaborazione e usa il Markdown restituito."
+      }
+    },
+    "test": {
+      "open": "Prova pipeline",
+      "title": "Prova",
+      "description": "Esegue la pipeline attuale, non salvata, su un testo di esempio. I passaggi HTTP e fetch() inviano richieste reali.",
+      "input": "Input di esempio",
+      "itemName": "Nome elemento",
+      "run": "Esegui",
+      "binaryOutput": "Output binario ({{bytes}} byte)",
+      "skipped": "Il documento verrebbe saltato.",
+      "context": "Contesto",
+      "logs": "Console",
+      "outputType": {
+        "text": "Testo",
+        "binary": "Binario",
+        "skip": "Saltato",
+        "error": "Errore"
+      }
+    },
+    "extraction": {
+      "apiMode": "Modalità API",
+      "self_hosted": "Self-hosted (V1)",
+      "cloud": "MinerU Cloud",
+      "apiKey": "Chiave API",
+      "outputFormat": "Formato di output"
+    }
+  },
+  "notion": {
+    "sourceMode": "Modalità origine",
+    "database": "Database",
+    "pages": "Pagine",
+    "unlimited": "Illimitata",
+    "depthError": "Inserisci un numero intero tra 0 e 2147483647.",
+    "searchPages": "Cerca pagine…",
+    "searchPagesHelp": "Cerca le pagine condivise per titolo.",
+    "chooseDepth": "Scegli la profondità",
+    "depthInputHelp": "Inserisci un numero o Unlimited (illimitata). Le pagine radice hanno profondità 0; le figlie dirette 1."
+  }
+}

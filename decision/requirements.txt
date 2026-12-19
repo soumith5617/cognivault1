@@ -1,0 +1,15 @@
+﻿fastapi
+uvicorn[standard]
+httpx
+python-dotenv
+pydantic
+pydantic-settings
+sqlalchemy
+aiosqlite
+jinja2
+python-multipart
+pytest
+
+pytest-cov
+pytest-asyncio
+argon2-cffi>=23.1

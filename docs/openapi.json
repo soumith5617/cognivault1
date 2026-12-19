@@ -1,0 +1,4154 @@
+{
+  "components": {
+    "schemas": {
+      "Breadcrumb": {
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "name"
+        ],
+        "type": "object"
+      },
+      "BrowseItem": {
+        "properties": {
+          "hasChildren": {
+            "type": "boolean"
+          },
+          "id": {
+            "type": "string"
+          },
+          "kind": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "path": {
+            "type": "string"
+          },
+          "selectable": {
+            "type": "boolean"
+          },
+          "specialUse": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "kind",
+          "path",
+          "hasChildren",
+          "selectable"
+        ],
+        "type": "object"
+      },
+      "BrowseResult": {
+        "properties": {
+          "breadcrumbs": {
+            "items": {
+              "$ref": "#/components/schemas/Breadcrumb"
+            },
+            "type": "array"
+          },
+          "defaultSelection": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "items": {
+            "items": {
+              "$ref": "#/components/schemas/BrowseItem"
+            },
+            "type": "array"
+          },
+          "nextCursor": {
+            "type": "string"
+          },
+          "parentId": {
+            "type": "string"
+          },
+          "supportsSearch": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "items",
+          "parentId",
+          "breadcrumbs",
+          "supportsSearch"
+        ],
+        "type": "object"
+      },
+      "Capabilities": {
+        "properties": {
+          "deletionMode": {
+            "type": "string"
+          },
+          "incrementalMode": {
+            "type": "string"
+          },
+          "supportsAdvancedFilter": {
+            "type": "boolean"
+          },
+          "supportsFiles": {
+            "type": "boolean"
+          },
+          "supportsInlineMultimodal": {
+            "type": "boolean"
+          },
+          "supportsOAuth": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "supportsInlineMultimodal",
+          "incrementalMode",
+          "deletionMode",
+          "supportsFiles",
+          "supportsOAuth",
+          "supportsAdvancedFilter"
+        ],
+        "type": "object"
+      },
+      "Config": {
+        "properties": {
+          "address": {
+            "type": "string"
+          },
+          "password": {
+            "type": "string"
+          },
+          "type": {
+            "enum": [
+              "default",
+              "none",
+              "http",
+              "https",
+              "socks5"
+            ],
+            "type": "string"
+          },
+          "username": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "type",
+          "address",
+          "username",
+          "password"
+        ],
+        "type": "object"
+      },
+      "CredentialType": {
+        "properties": {
+          "description": {
+            "type": "string"
+          },
+          "fields": {
+            "items": {
+              "$ref": "#/components/schemas/FieldSpec"
+            },
+            "type": "array"
+          },
+          "name": {
+            "type": "string"
+          },
+          "oauth": {
+            "type": "boolean"
+          },
+          "type": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "type",
+          "name",
+          "description",
+          "oauth",
+          "fields"
+        ],
+        "type": "object"
+      },
+      "Document": {
+        "properties": {
+          "content": {
+            "type": "string"
+          },
+          "context": {
+            "type": "string"
+          },
+          "id": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "content"
+        ],
+        "type": "object"
+      },
+      "DryRunItem": {
+        "properties": {
+          "action": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "path": {
+            "type": "string"
+          },
+          "reason": {
+            "type": "string"
+          },
+          "sourceItemId": {
+            "type": "string"
+          },
+          "warnings": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          }
+        },
+        "required": [
+          "sourceItemId",
+          "name",
+          "path",
+          "action",
+          "reason"
+        ],
+        "type": "object"
+      },
+      "DryRunResult": {
+        "properties": {
+          "complete": {
+            "type": "boolean"
+          },
+          "createdCount": {
+            "type": "integer"
+          },
+          "deletedCount": {
+            "type": "integer"
+          },
+          "discoveredCount": {
+            "type": "integer"
+          },
+          "error": {
+            "type": "string"
+          },
+          "failedCount": {
+            "type": "integer"
+          },
+          "items": {
+            "items": {
+              "$ref": "#/components/schemas/DryRunItem"
+            },
+            "type": "array"
+          },
+          "releasedCount": {
+            "type": "integer"
+          },
+          "skippedCount": {
+            "type": "integer"
+          },
+          "truncated": {
+            "type": "boolean"
+          },
+          "unchangedCount": {
+            "type": "integer"
+          },
+          "updatedCount": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "releasedCount",
+          "complete",
+          "error",
+          "discoveredCount",
+          "createdCount",
+          "updatedCount",
+          "deletedCount",
+          "unchangedCount",
+          "skippedCount",
+          "failedCount",
+          "items",
+          "truncated"
+        ],
+        "type": "object"
+      },
+      "FieldSpec": {
+        "properties": {
+          "browse": {
+            "type": "boolean"
+          },
+          "browseKind": {
+            "type": "string"
+          },
+          "default": {},
+          "help": {
+            "type": "string"
+          },
+          "key": {
+            "type": "string"
+          },
+          "label": {
+            "type": "string"
+          },
+          "nullable": {
+            "type": "boolean"
+          },
+          "options": {
+            "items": {
+              "$ref": "#/components/schemas/Option"
+            },
+            "type": "array"
+          },
+          "placeholder": {
+            "type": "string"
+          },
+          "renderOnly": {
+            "type": "boolean"
+          },
+          "required": {
+            "type": "boolean"
+          },
+          "secret": {
+            "type": "boolean"
+          },
+          "type": {
+            "enum": [
+              "string",
+              "password",
+              "number",
+              "boolean",
+              "select",
+              "url",
+              "textarea",
+              "string_list",
+              "multi_select"
+            ],
+            "type": "string"
+          }
+        },
+        "required": [
+          "key",
+          "label",
+          "type",
+          "required",
+          "secret"
+        ],
+        "type": "object"
+      },
+      "FilePolicy": {
+        "properties": {
+          "audios": {
+            "type": "boolean"
+          },
+          "documents": {
+            "type": "boolean"
+          },
+          "images": {
+            "type": "boolean"
+          },
+          "plainText": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "plainText",
+          "documents",
+          "images",
+          "audios"
+        ],
+        "type": "object"
+      },
+      "Filter": {
+        "properties": {
+          "advancedQuery": {
+            "type": "string"
+          },
+          "expression": {
+            "$ref": "#/components/schemas/FilterGroup"
+          },
+          "mode": {
+            "enum": [
+              "simple",
+              "advanced"
+            ],
+            "type": "string"
+          }
+        },
+        "required": [
+          "mode",
+          "expression",
+          "advancedQuery"
+        ],
+        "type": "object"
+      },
+      "FilterCapabilities": {
+        "properties": {
+          "combinators": {
+            "items": {
+              "enum": [
+                "and",
+                "or"
+              ],
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "maxDepth": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "combinators",
+          "maxDepth"
+        ],
+        "type": "object"
+      },
+      "FilterFieldSpec": {
+        "properties": {
+          "key": {
+            "type": "string"
+          },
+          "label": {
+            "type": "string"
+          },
+          "operators": {
+            "items": {
+              "enum": [
+                "equals",
+                "notEquals",
+                "contains",
+                "notContains",
+                "startsWith",
+                "endsWith",
+                "regex",
+                "exists",
+                "notExists",
+                "containsAny",
+                "containsAll",
+                "in",
+                "notIn",
+                "greaterThan",
+                "lessThan",
+                "geq",
+                "leq"
+              ],
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "options": {
+            "items": {
+              "$ref": "#/components/schemas/Option"
+            },
+            "type": "array"
+          },
+          "type": {
+            "enum": [
+              "string",
+              "boolean",
+              "number",
+              "datetime",
+              "enum"
+            ],
+            "type": "string"
+          }
+        },
+        "required": [
+          "key",
+          "label",
+          "type",
+          "operators"
+        ],
+        "type": "object"
+      },
+      "FilterGroup": {
+        "properties": {
+          "combinator": {
+            "enum": [
+              "and",
+              "or"
+            ],
+            "type": "string"
+          },
+          "groups": {
+            "items": {
+              "$ref": "#/components/schemas/FilterGroup"
+            },
+            "type": "array"
+          },
+          "rules": {
+            "items": {
+              "$ref": "#/components/schemas/FilterRule"
+            },
+            "type": "array"
+          }
+        },
+        "required": [
+          "rules"
+        ],
+        "type": "object"
+      },
+      "FilterRule": {
+        "properties": {
+          "field": {
+            "type": "string"
+          },
+          "operator": {
+            "enum": [
+              "equals",
+              "notEquals",
+              "contains",
+              "notContains",
+              "startsWith",
+              "endsWith",
+              "regex",
+              "exists",
+              "notExists",
+              "containsAny",
+              "containsAll",
+              "in",
+              "notIn",
+              "greaterThan",
+              "lessThan",
+              "geq",
+              "leq"
+            ],
+            "type": "string"
+          },
+          "value": {}
+        },
+        "required": [
+          "field",
+          "operator"
+        ],
+        "type": "object"
+      },
+      "KeyValue": {
+        "properties": {
+          "key": {
+            "type": "string"
+          },
+          "value": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "key",
+          "value"
+        ],
+        "type": "object"
+      },
+      "Option": {
+        "properties": {
+          "label": {
+            "type": "string"
+          },
+          "value": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "value",
+          "label"
+        ],
+        "type": "object"
+      },
+      "Pipeline": {
+        "properties": {
+          "code": {
+            "type": "string"
+          },
+          "enabled": {
+            "type": "boolean"
+          },
+          "mode": {
+            "enum": [
+              "ui",
+              "code"
+            ],
+            "type": "string"
+          },
+          "steps": {
+            "items": {
+              "$ref": "#/components/schemas/PipelineStep"
+            },
+            "type": "array"
+          }
+        },
+        "required": [
+          "enabled",
+          "mode",
+          "steps",
+          "code"
+        ],
+        "type": "object"
+      },
+      "PipelineStep": {
+        "properties": {
+          "apiKey": {
+            "type": "string"
+          },
+          "apiMode": {
+            "enum": [
+              "self_hosted",
+              "cloud"
+            ],
+            "type": "string"
+          },
+          "body": {
+            "type": "string"
+          },
+          "bodyType": {
+            "enum": [
+              "none",
+              "input",
+              "text",
+              "json",
+              "form"
+            ],
+            "type": "string"
+          },
+          "case": {
+            "enum": [
+              "lower",
+              "upper"
+            ],
+            "type": "string"
+          },
+          "characters": {
+            "type": "string"
+          },
+          "enabled": {
+            "type": "boolean"
+          },
+          "form": {
+            "items": {
+              "$ref": "#/components/schemas/KeyValue"
+            },
+            "type": "array"
+          },
+          "headers": {
+            "items": {
+              "$ref": "#/components/schemas/KeyValue"
+            },
+            "type": "array"
+          },
+          "id": {
+            "type": "string"
+          },
+          "ignoreCase": {
+            "type": "boolean"
+          },
+          "invert": {
+            "type": "boolean"
+          },
+          "maxLength": {
+            "type": "integer"
+          },
+          "method": {
+            "enum": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH",
+              "DELETE"
+            ],
+            "type": "string"
+          },
+          "outputFormat": {
+            "enum": [
+              "markdown",
+              "text",
+              "html",
+              "json",
+              "doctags",
+              "djot",
+              "latex"
+            ],
+            "type": "string"
+          },
+          "pattern": {
+            "type": "string"
+          },
+          "query": {
+            "items": {
+              "$ref": "#/components/schemas/KeyValue"
+            },
+            "type": "array"
+          },
+          "regex": {
+            "type": "boolean"
+          },
+          "replacement": {
+            "type": "string"
+          },
+          "responseMode": {
+            "enum": [
+              "text",
+              "json",
+              "binary",
+              "ignore"
+            ],
+            "type": "string"
+          },
+          "responsePath": {
+            "type": "string"
+          },
+          "separator": {
+            "type": "string"
+          },
+          "side": {
+            "enum": [
+              "both",
+              "start",
+              "end"
+            ],
+            "type": "string"
+          },
+          "suffix": {
+            "type": "string"
+          },
+          "text": {
+            "type": "string"
+          },
+          "type": {
+            "enum": [
+              "replace",
+              "trim",
+              "prepend",
+              "append",
+              "truncate",
+              "case",
+              "collapse_whitespace",
+              "strip_html",
+              "remove_lines",
+              "skip",
+              "http",
+              "unstructured",
+              "kreuzberg",
+              "docling",
+              "mineru"
+            ],
+            "type": "string"
+          },
+          "url": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "type",
+          "enabled"
+        ],
+        "type": "object"
+      },
+      "PreviewResult": {
+        "properties": {
+          "columns": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "documents": {
+            "items": {
+              "$ref": "#/components/schemas/Document"
+            },
+            "type": "array"
+          },
+          "truncated": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "columns",
+          "documents",
+          "truncated"
+        ],
+        "type": "object"
+      },
+      "Scope": {
+        "properties": {
+          "rule": {
+            "enum": [
+              "combined",
+              "shared",
+              "per_tag",
+              "all_combinations",
+              "custom"
+            ],
+            "type": "string"
+          },
+          "scopes": {
+            "items": {
+              "items": {
+                "$ref": "#/components/schemas/TagRef"
+              },
+              "type": "array"
+            },
+            "type": "array"
+          }
+        },
+        "required": [
+          "rule",
+          "scopes"
+        ],
+        "type": "object"
+      },
+      "SourceInfo": {
+        "properties": {
+          "browseKinds": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "capabilities": {
+            "$ref": "#/components/schemas/Capabilities"
+          },
+          "credentialOptional": {
+            "type": "boolean"
+          },
+          "credentialTypes": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "fields": {
+            "items": {
+              "$ref": "#/components/schemas/FieldSpec"
+            },
+            "type": "array"
+          },
+          "filterCapabilities": {
+            "$ref": "#/components/schemas/FilterCapabilities"
+          },
+          "filterFields": {
+            "items": {
+              "$ref": "#/components/schemas/FilterFieldSpec"
+            },
+            "type": "array"
+          },
+          "name": {
+            "type": "string"
+          },
+          "type": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "type",
+          "name",
+          "credentialTypes",
+          "credentialOptional",
+          "capabilities",
+          "browseKinds",
+          "fields",
+          "filterFields",
+          "filterCapabilities"
+        ],
+        "type": "object"
+      },
+      "Tag": {
+        "properties": {
+          "count": {
+            "type": "integer"
+          },
+          "tag": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "tag",
+          "count"
+        ],
+        "type": "object"
+      },
+      "TagPage": {
+        "properties": {
+          "items": {
+            "items": {
+              "$ref": "#/components/schemas/Tag"
+            },
+            "type": "array"
+          },
+          "limit": {
+            "type": "integer"
+          },
+          "offset": {
+            "type": "integer"
+          },
+          "total": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "items",
+          "total",
+          "limit",
+          "offset"
+        ],
+        "type": "object"
+      },
+      "TagRef": {
+        "properties": {
+          "kind": {
+            "enum": [
+              "literal",
+              "dynamic"
+            ],
+            "type": "string"
+          },
+          "value": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "kind",
+          "value"
+        ],
+        "type": "object"
+      },
+      "apiError": {
+        "properties": {
+          "code": {
+            "type": "string"
+          },
+          "error": {
+            "type": "string"
+          },
+          "fields": {
+            "additionalProperties": {
+              "type": "string"
+            },
+            "type": "object"
+          }
+        },
+        "required": [
+          "error",
+          "code"
+        ],
+        "type": "object"
+      },
+      "cancelDTO": {
+        "properties": {
+          "cancelled": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "cancelled"
+        ],
+        "type": "object"
+      },
+      "connectorsDTO": {
+        "properties": {
+          "credentialTypes": {
+            "items": {
+              "$ref": "#/components/schemas/CredentialType"
+            },
+            "type": "array"
+          },
+          "sources": {
+            "items": {
+              "$ref": "#/components/schemas/SourceInfo"
+            },
+            "type": "array"
+          }
+        },
+        "required": [
+          "credentialTypes",
+          "sources"
+        ],
+        "type": "object"
+      },
+      "credRef": {
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "active",
+              "reauth_required",
+              "pending_oauth",
+              "error"
+            ],
+            "type": "string"
+          },
+          "type": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "type",
+          "status"
+        ],
+        "type": "object"
+      },
+      "credentialDTO": {
+        "properties": {
+          "config": {
+            "additionalProperties": {},
+            "type": "object"
+          },
+          "createdAt": {
+            "type": "string"
+          },
+          "customHeaders": {
+            "additionalProperties": {
+              "type": "string"
+            },
+            "type": "object"
+          },
+          "id": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "oauthConnected": {
+            "type": "boolean"
+          },
+          "oauthExpiresAt": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "oauthRefreshAt": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "proxy": {
+            "$ref": "#/components/schemas/Config"
+          },
+          "proxyMode": {
+            "enum": [
+              "global",
+              "override"
+            ],
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "active",
+              "reauth_required",
+              "pending_oauth",
+              "error"
+            ],
+            "type": "string"
+          },
+          "statusMessage": {
+            "type": "string"
+          },
+          "type": {
+            "type": "string"
+          },
+          "updatedAt": {
+            "type": "string"
+          },
+          "usedByTasks": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "proxyMode",
+          "proxy",
+          "id",
+          "name",
+          "type",
+          "config",
+          "customHeaders",
+          "status",
+          "statusMessage",
+          "oauthConnected",
+          "oauthExpiresAt",
+          "oauthRefreshAt",
+          "usedByTasks",
+          "createdAt",
+          "updatedAt"
+        ],
+        "type": "object"
+      },
+      "credentialProxyBody": {
+        "properties": {
+          "address": {
+            "type": "string"
+          },
+          "password": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "type": {
+            "enum": [
+              "default",
+              "none",
+              "http",
+              "https",
+              "socks5"
+            ],
+            "type": "string"
+          },
+          "username": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "type",
+          "address",
+          "username",
+          "password"
+        ],
+        "type": "object"
+      },
+      "cronDTO": {
+        "properties": {
+          "error": {
+            "type": "string"
+          },
+          "nextRuns": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "valid": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "valid",
+          "error",
+          "nextRuns"
+        ],
+        "type": "object"
+      },
+      "dashboardDTO": {
+        "properties": {
+          "enabledTasks": {
+            "type": "integer"
+          },
+          "nextRuns": {
+            "items": {
+              "$ref": "#/components/schemas/nextRun"
+            },
+            "type": "array"
+          },
+          "reauthCredentials": {
+            "items": {
+              "$ref": "#/components/schemas/credRef"
+            },
+            "type": "array"
+          },
+          "recentFailures": {
+            "items": {
+              "$ref": "#/components/schemas/runDTO"
+            },
+            "type": "array"
+          },
+          "runningTasks": {
+            "items": {
+              "$ref": "#/components/schemas/running"
+            },
+            "type": "array"
+          },
+          "totalTasks": {
+            "type": "integer"
+          },
+          "totals": {
+            "$ref": "#/components/schemas/dashboardTotals"
+          }
+        },
+        "required": [
+          "totalTasks",
+          "enabledTasks",
+          "runningTasks",
+          "recentFailures",
+          "reauthCredentials",
+          "nextRuns",
+          "totals"
+        ],
+        "type": "object"
+      },
+      "dashboardTotals": {
+        "properties": {
+          "failed24h": {
+            "type": "integer"
+          },
+          "items": {
+            "type": "integer"
+          },
+          "runs24h": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "items",
+          "runs24h",
+          "failed24h"
+        ],
+        "type": "object"
+      },
+      "deleteDocumentsDTO": {
+        "properties": {
+          "deletedCount": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "deletedCount"
+        ],
+        "type": "object"
+      },
+      "documentCleanupProgressDTO": {
+        "properties": {
+          "completedCount": {
+            "type": "integer"
+          },
+          "deletedCount": {
+            "type": "integer"
+          },
+          "estimatedRemainingSeconds": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "phase": {
+            "enum": [
+              "idle",
+              "preparing",
+              "deleting",
+              "finalizing"
+            ],
+            "type": "string"
+          },
+          "totalCount": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "phase",
+          "totalCount",
+          "completedCount",
+          "deletedCount",
+          "estimatedRemainingSeconds"
+        ],
+        "type": "object"
+      },
+      "healthDTO": {
+        "properties": {
+          "authEnabled": {
+            "type": "boolean"
+          },
+          "dbType": {
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "ok",
+              "degraded"
+            ],
+            "type": "string"
+          },
+          "version": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "status",
+          "version",
+          "authEnabled",
+          "dbType"
+        ],
+        "type": "object"
+      },
+      "logDTO": {
+        "properties": {
+          "level": {
+            "type": "string"
+          },
+          "message": {
+            "type": "string"
+          },
+          "time": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "time",
+          "level",
+          "message"
+        ],
+        "type": "object"
+      },
+      "nextRun": {
+        "properties": {
+          "nextRunAt": {
+            "type": "string"
+          },
+          "taskId": {
+            "type": "string"
+          },
+          "taskName": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "taskId",
+          "taskName",
+          "nextRunAt"
+        ],
+        "type": "object"
+      },
+      "oauthStartDTO": {
+        "properties": {
+          "authUrl": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "authUrl"
+        ],
+        "type": "object"
+      },
+      "operationDTO": {
+        "properties": {
+          "createdAt": {
+            "type": "string"
+          },
+          "id": {
+            "type": "string"
+          },
+          "remoteOperationId": {
+            "type": "string"
+          },
+          "retryCount": {
+            "type": "integer"
+          },
+          "status": {
+            "type": "string"
+          },
+          "type": {
+            "type": "string"
+          },
+          "updatedAt": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "remoteOperationId",
+          "type",
+          "status",
+          "retryCount",
+          "createdAt",
+          "updatedAt"
+        ],
+        "type": "object"
+      },
+      "postProcessTestDTO": {
+        "properties": {
+          "code": {
+            "type": "string"
+          },
+          "context": {
+            "type": "string"
+          },
+          "durationMs": {
+            "type": "integer"
+          },
+          "error": {
+            "type": "string"
+          },
+          "fileName": {
+            "type": "string"
+          },
+          "logs": {
+            "items": {
+              "$ref": "#/components/schemas/logDTO"
+            },
+            "type": "array"
+          },
+          "mimeType": {
+            "type": "string"
+          },
+          "ok": {
+            "type": "boolean"
+          },
+          "output": {
+            "type": "string"
+          },
+          "outputType": {
+            "enum": [
+              "text",
+              "binary",
+              "skip",
+              "error"
+            ],
+            "type": "string"
+          }
+        },
+        "required": [
+          "ok",
+          "outputType",
+          "output",
+          "fileName",
+          "mimeType",
+          "context",
+          "error",
+          "code",
+          "logs",
+          "durationMs"
+        ],
+        "type": "object"
+      },
+      "runDTO": {
+        "properties": {
+          "createdCount": {
+            "type": "integer"
+          },
+          "deletedCount": {
+            "type": "integer"
+          },
+          "discoveredCount": {
+            "type": "integer"
+          },
+          "errorMessage": {
+            "type": "string"
+          },
+          "failedCount": {
+            "type": "integer"
+          },
+          "finishedAt": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "id": {
+            "type": "string"
+          },
+          "scheduledFor": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "skippedCount": {
+            "type": "integer"
+          },
+          "startedAt": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "status": {
+            "enum": [
+              "pending",
+              "running",
+              "waiting_source",
+              "waiting_operations",
+              "succeeded",
+              "failed",
+              "interrupted",
+              "cancelled"
+            ],
+            "type": "string"
+          },
+          "syncMode": {
+            "type": "string"
+          },
+          "taskId": {
+            "type": "string"
+          },
+          "taskName": {
+            "type": "string"
+          },
+          "triggerType": {
+            "type": "string"
+          },
+          "unchangedCount": {
+            "type": "integer"
+          },
+          "updatedCount": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "id",
+          "taskId",
+          "taskName",
+          "triggerType",
+          "status",
+          "syncMode",
+          "scheduledFor",
+          "startedAt",
+          "finishedAt",
+          "discoveredCount",
+          "createdCount",
+          "updatedCount",
+          "deletedCount",
+          "unchangedCount",
+          "skippedCount",
+          "failedCount",
+          "errorMessage"
+        ],
+        "type": "object"
+      },
+      "runDetailDTO": {
+        "properties": {
+          "createdCount": {
+            "type": "integer"
+          },
+          "cursorAfter": {
+            "type": "string"
+          },
+          "cursorBefore": {
+            "type": "string"
+          },
+          "deletedCount": {
+            "type": "integer"
+          },
+          "discoveredCount": {
+            "type": "integer"
+          },
+          "errorMessage": {
+            "type": "string"
+          },
+          "failedCount": {
+            "type": "integer"
+          },
+          "finishedAt": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "id": {
+            "type": "string"
+          },
+          "log": {
+            "items": {
+              "$ref": "#/components/schemas/logDTO"
+            },
+            "type": "array"
+          },
+          "operations": {
+            "items": {
+              "$ref": "#/components/schemas/operationDTO"
+            },
+            "type": "array"
+          },
+          "scheduledFor": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "skippedCount": {
+            "type": "integer"
+          },
+          "sourceJob": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/sourceJobDTO"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "startedAt": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "status": {
+            "enum": [
+              "pending",
+              "running",
+              "waiting_source",
+              "waiting_operations",
+              "succeeded",
+              "failed",
+              "interrupted",
+              "cancelled"
+            ],
+            "type": "string"
+          },
+          "syncMode": {
+            "type": "string"
+          },
+          "taskId": {
+            "type": "string"
+          },
+          "taskName": {
+            "type": "string"
+          },
+          "triggerType": {
+            "type": "string"
+          },
+          "unchangedCount": {
+            "type": "integer"
+          },
+          "updatedCount": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "id",
+          "taskId",
+          "taskName",
+          "triggerType",
+          "status",
+          "syncMode",
+          "scheduledFor",
+          "startedAt",
+          "finishedAt",
+          "discoveredCount",
+          "createdCount",
+          "updatedCount",
+          "deletedCount",
+          "unchangedCount",
+          "skippedCount",
+          "failedCount",
+          "errorMessage",
+          "cursorBefore",
+          "cursorAfter",
+          "operations",
+          "log"
+        ],
+        "type": "object"
+      },
+      "runPageDTO": {
+        "properties": {
+          "items": {
+            "items": {
+              "$ref": "#/components/schemas/runDTO"
+            },
+            "type": "array"
+          },
+          "total": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "items",
+          "total"
+        ],
+        "type": "object"
+      },
+      "runTriggeredDTO": {
+        "properties": {
+          "runId": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "runId"
+        ],
+        "type": "object"
+      },
+      "running": {
+        "properties": {
+          "runId": {
+            "type": "string"
+          },
+          "startedAt": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "status": {
+            "enum": [
+              "pending",
+              "running",
+              "waiting_source",
+              "waiting_operations",
+              "succeeded",
+              "failed",
+              "interrupted",
+              "cancelled"
+            ],
+            "type": "string"
+          },
+          "taskId": {
+            "type": "string"
+          },
+          "taskName": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "taskId",
+          "taskName",
+          "runId",
+          "startedAt",
+          "status"
+        ],
+        "type": "object"
+      },
+      "settingsDTO": {
+        "properties": {
+          "filePolicy": {
+            "$ref": "#/components/schemas/FilePolicy"
+          },
+          "fullReconcileIntervalHours": {
+            "type": "integer"
+          },
+          "incrementalSyncEnabled": {
+            "type": "boolean"
+          },
+          "inlineMultimodalEnabled": {
+            "type": "boolean"
+          },
+          "maxConcurrentTasks": {
+            "type": "integer"
+          },
+          "maxFileSizeMB": {
+            "type": "integer"
+          },
+          "oauthRedirectUri": {
+            "type": "string"
+          },
+          "observationScope": {
+            "$ref": "#/components/schemas/Scope"
+          },
+          "proxy": {
+            "$ref": "#/components/schemas/Config"
+          },
+          "timezone": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "timezone",
+          "maxConcurrentTasks",
+          "proxy",
+          "observationScope",
+          "inlineMultimodalEnabled",
+          "incrementalSyncEnabled",
+          "fullReconcileIntervalHours",
+          "maxFileSizeMB",
+          "filePolicy",
+          "oauthRedirectUri"
+        ],
+        "type": "object"
+      },
+      "sourceJobDTO": {
+        "properties": {
+          "browserSecondsUsed": {
+            "type": "number"
+          },
+          "error": {
+            "type": "string"
+          },
+          "finished": {
+            "type": "integer"
+          },
+          "id": {
+            "type": "string"
+          },
+          "phase": {
+            "type": "string"
+          },
+          "startedAt": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string"
+          },
+          "total": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "id",
+          "startedAt",
+          "status",
+          "total",
+          "finished",
+          "browserSecondsUsed",
+          "phase",
+          "error"
+        ],
+        "type": "object"
+      },
+      "strategiesDTO": {
+        "properties": {
+          "defaultStrategy": {
+            "type": "string"
+          },
+          "strategies": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          }
+        },
+        "required": [
+          "defaultStrategy",
+          "strategies"
+        ],
+        "type": "object"
+      },
+      "taskDTO": {
+        "properties": {
+          "configRevision": {
+            "type": "integer"
+          },
+          "createdAt": {
+            "type": "string"
+          },
+          "cronExpression": {
+            "type": "string"
+          },
+          "customMetadata": {
+            "additionalProperties": {
+              "type": "string"
+            },
+            "type": "object"
+          },
+          "customTags": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "destinationBankId": {
+            "type": "string"
+          },
+          "destinationCredentialId": {
+            "type": "string"
+          },
+          "destinationLocked": {
+            "type": "boolean"
+          },
+          "enabled": {
+            "type": "boolean"
+          },
+          "filePolicy": {
+            "$ref": "#/components/schemas/FilePolicy"
+          },
+          "filePolicyMode": {
+            "enum": [
+              "global",
+              "override"
+            ],
+            "type": "string"
+          },
+          "id": {
+            "type": "string"
+          },
+          "inlineMultimodalEnabled": {
+            "type": "boolean"
+          },
+          "inlineMultimodalMode": {
+            "enum": [
+              "global",
+              "override"
+            ],
+            "type": "string"
+          },
+          "itemCount": {
+            "type": "integer"
+          },
+          "lastRun": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/runDTO"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "name": {
+            "type": "string"
+          },
+          "nextRunAt": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "observationScope": {
+            "$ref": "#/components/schemas/Scope"
+          },
+          "observationScopeMode": {
+            "enum": [
+              "global",
+              "override"
+            ],
+            "type": "string"
+          },
+          "policyRevision": {
+            "type": "integer"
+          },
+          "postProcessing": {
+            "$ref": "#/components/schemas/Pipeline"
+          },
+          "reconcileRequired": {
+            "type": "boolean"
+          },
+          "retainStrategy": {
+            "type": "string"
+          },
+          "running": {
+            "type": "boolean"
+          },
+          "sourceConfig": {
+            "additionalProperties": {},
+            "type": "object"
+          },
+          "sourceCredentialId": {
+            "type": "string"
+          },
+          "sourceFilter": {
+            "$ref": "#/components/schemas/Filter"
+          },
+          "sourceType": {
+            "type": "string"
+          },
+          "state": {
+            "$ref": "#/components/schemas/taskStateDTO"
+          },
+          "updatedAt": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "observationScopeMode",
+          "observationScope",
+          "id",
+          "name",
+          "enabled",
+          "sourceType",
+          "sourceCredentialId",
+          "sourceConfig",
+          "sourceFilter",
+          "destinationCredentialId",
+          "destinationBankId",
+          "retainStrategy",
+          "customTags",
+          "customMetadata",
+          "filePolicyMode",
+          "filePolicy",
+          "inlineMultimodalMode",
+          "inlineMultimodalEnabled",
+          "postProcessing",
+          "cronExpression",
+          "configRevision",
+          "policyRevision",
+          "reconcileRequired",
+          "destinationLocked",
+          "running",
+          "nextRunAt",
+          "lastRun",
+          "itemCount",
+          "state",
+          "createdAt",
+          "updatedAt"
+        ],
+        "type": "object"
+      },
+      "taskStateDTO": {
+        "properties": {
+          "hasCursor": {
+            "type": "boolean"
+          },
+          "lastFullReconcileAt": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "lastStartedAt": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "lastSuccessAt": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "lastStartedAt",
+          "lastSuccessAt",
+          "lastFullReconcileAt",
+          "hasCursor"
+        ],
+        "type": "object"
+      },
+      "testDTO": {
+        "properties": {
+          "message": {
+            "type": "string"
+          },
+          "ok": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "ok",
+          "message"
+        ],
+        "type": "object"
+      }
+    },
+    "securitySchemes": {
+      "basicAuth": {
+        "scheme": "basic",
+        "type": "http"
+      }
+    }
+  },
+  "info": {
+    "title": "Hindsight Ingestion API",
+    "version": "0.5.0"
+  },
+  "openapi": "3.1.0",
+  "paths": {
+    "/api/connectors": {
+      "get": {
+        "operationId": "get_api_connectors",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/connectorsDTO"
+                }
+              }
+            },
+            "description": "OK"
+          },
+          "401": {
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "description": "Basic Auth required"
+          },
+          "default": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/apiError"
+                }
+              }
+            },
+            "description": "API error"
+          }
+        }
+      }
+    },
+    "/api/credentials": {
+      "get": {
+        "operationId": "get_api_credentials",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "items": {
+                    "$ref": "#/components/schemas/credentialDTO"
+                  },
+                  "type": "array"
+                }
+              }
+            },
+            "description": "OK"
+          },
+          "401": {
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "description": "Basic Auth required"
+          },
+          "default": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/apiError"
+                }
+              }
+            },
+            "description": "API error"
+          }
+        }
+      },
+      "post": {
+        "operationId": "post_api_credentials",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "properties": {
+                  "config": {
+                    "additionalProperties": {},
+                    "type": "object"
+                  },
+                  "customHeaders": {
+                    "additionalProperties": {
+                      "type": "string"
+                    },
+                    "type": "object"
+                  },
+                  "name": {
+                    "type": "string"
+                  },
+                  "proxy": {
+                    "$ref": "#/components/schemas/credentialProxyBody"
+                  },
+                  "proxyMode": {
+                    "enum": [
+                      "global",
+                      "override"
+                    ],
+                    "type": "string"
+                  },
+                  "type": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "name",
+                  "type",
+                  "config"
+                ],
+                "type": "object"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/credentialDTO"
+                }
+              }
+            },
+            "description": "Created"
+          },
+          "401": {
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "description": "Basic Auth required"
+          },
+          "default": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/apiError"
+                }
+              }
+            },
+            "description": "API error"
+          }
+        }
+      }
+    },
+    "/api/credentials/{id}": {
+      "delete": {
+        "operationId": "delete_api_credentials_id",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          },
+          "401": {
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "description": "Basic Auth required"
+          },
+          "default": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/apiError"
+                }
+              }
+            },
+            "description": "API error"
+          }
+        }
+      },
+      "get": {
+        "operationId": "get_api_credentials_id",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/credentialDTO"
+                }
+              }
+            },
+            "description": "OK"
+          },
+          "401": {
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "description": "Basic Auth required"
+          },
+          "default": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/apiError"
+                }
+              }
+            },
+            "description": "API error"
+          }
+        }
+      },
+      "patch": {
+        "operationId": "patch_api_credentials_id",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "properties": {
+                  "config": {
+                    "additionalProperties": {},
+                    "type": "object"
+                  },
+                  "customHeaders": {
+                    "additionalProperties": {
+                      "type": "string"
+                    },
+                    "type": "object"
+                  },
+                  "name": {
+                    "type": "string"
+                  },
+                  "proxy": {
+                    "$ref": "#/components/schemas/credentialProxyBody"
+                  },
+                  "proxyMode": {
+                    "enum": [
+                      "global",
+                      "override"
+                    ],
+                    "type": "string"
+                  },
+                  "type": {
+                    "type": "string"
+                  }
+                },
+                "type": "object"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/credentialDTO"
+                }
+              }
+            },
+            "description": "OK"
+          },
+          "401": {
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "description": "Basic Auth required"
+          },
+          "default": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/apiError"
+                }
+              }
+            },
+            "description": "API error"
+          }
+        }
+      }
+    },
+    "/api/credentials/{id}/browse": {
+      "post": {
+        "operationId": "post_api_credentials_id_browse",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "properties": {
+                  "config": {
+                    "additionalProperties": {},
+                    "type": "object"
+                  },
+                  "cursor": {
+                    "type": "string"
+                  },
+                  "kind": {
+                    "type": "string"
+                  },
+                  "limit": {
+                    "type": "integer"
+                  },
+                  "parentId": {
+                    "type": "string"
+                  },
+                  "query": {
+                    "type": "string"
+                  }
+                },
+                "type": "object"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BrowseResult"
+                }
+              }
+            },
+            "description": "OK"
+          },
+          "401": {
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "description": "Basic Auth required"
+          },
+          "default": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/apiError"
+                }
+              }
+            },
+            "description": "API error"
+          }
+        }
+      }
+    },
+    "/api/credentials/{id}/oauth/start": {
+      "post": {
+        "operationId": "post_api_credentials_id_oauth_start",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/oauthStartDTO"
+                }
+              }
+            },
+            "description": "OK"
+          },
+          "401": {
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "description": "Basic Auth required"
+          },
+          "default": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/apiError"
+                }
+              }
+            },
+            "description": "API error"
+          }
+        }
+      }
+    },
+    "/api/credentials/{id}/refresh": {
+      "post": {
+        "operationId": "post_api_credentials_id_refresh",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/credentialDTO"
+                }
+              }
+            },
+            "description": "OK"
+          },
+          "401": {
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "description": "Basic Auth required"
+          },
+          "default": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/apiError"
+                }
+              }
+            },
+            "description": "API error"
+          }
+        }
+      }
+    },
+    "/api/credentials/{id}/sql/preview": {
+      "post": {
+        "operationId": "post_api_credentials_id_sql_preview",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "properties": {
+                  "documentMode": {
+                    "enum": [
+                      "rows",
+                      "query"
+                    ],
+                    "type": "string"
+                  },
+                  "query": {
+                    "type": "string"
+                  }
+                },
+                "type": "object"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PreviewResult"
+                }
+              }
+            },
+            "description": "OK"
+          },
+          "401": {
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "description": "Basic Auth required"
+          },
+          "default": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/apiError"
+                }
+              }
+            },
+            "description": "API error"
+          }
+        }
+      }
+    },
+    "/api/credentials/{id}/strategies": {
+      "get": {
+        "operationId": "get_api_credentials_id_strategies",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "in": "query",
+            "name": "bankId",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/strategiesDTO"
+                }
+              }
+            },
+            "description": "OK"
+          },
+          "401": {
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "description": "Basic Auth required"
+          },
+          "default": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/apiError"
+                }
+              }
+            },
+            "description": "API error"
+          }
+        }
+      }
+    },
+    "/api/credentials/{id}/tags": {
+      "get": {
+        "operationId": "get_api_credentials_id_tags",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "in": "query",
+            "name": "bankId",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "in": "query",
+            "name": "q",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "in": "query",
+            "name": "limit",
+            "required": false,
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "in": "query",
+            "name": "offset",
+            "required": false,
+            "schema": {
+              "type": "integer"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TagPage"
+                }
+              }
+            },
+            "description": "OK"
+          },
+          "401": {
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "description": "Basic Auth required"
+          },
+          "default": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/apiError"
+                }
+              }
+            },
+            "description": "API error"
+          }
+        }
+      }
+    },
+    "/api/credentials/{id}/test": {
+      "post": {
+        "operationId": "post_api_credentials_id_test",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/testDTO"
+                }
+              }
+            },
+            "description": "OK"
+          },
+          "401": {
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "description": "Basic Auth required"
+          },
+          "default": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/apiError"
+                }
+              }
+            },
+            "description": "API error"
+          }
+        }
+      }
+    },
+    "/api/dashboard": {
+      "get": {
+        "operationId": "get_api_dashboard",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/dashboardDTO"
+                }
+              }
+            },
+            "description": "OK"
+          },
+          "401": {
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "description": "Basic Auth required"
+          },
+          "default": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/apiError"
+                }
+              }
+            },
+            "description": "API error"
+          }
+        }
+      }
+    },
+    "/api/health": {
+      "get": {
+        "operationId": "get_api_health",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/healthDTO"
+                }
+              }
+            },
+            "description": "OK"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/healthDTO"
+                }
+              }
+            },
+            "description": "Database unavailable"
+          },
+          "default": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/apiError"
+                }
+              }
+            },
+            "description": "API error"
+          }
+        },
+        "security": []
+      }
+    },
+    "/api/oauth/callback": {
+      "get": {
+        "operationId": "get_api_oauth_callback",
+        "parameters": [
+          {
+            "in": "query",
+            "name": "state",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "in": "query",
+            "name": "code",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "in": "query",
+            "name": "error",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "302": {
+            "description": "Found"
+          },
+          "default": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/apiError"
+                }
+              }
+            },
+            "description": "API error"
+          }
+        },
+        "security": []
+      }
+    },
+    "/api/post-processing/test": {
+      "post": {
+        "operationId": "post_api_post_processing_test",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "properties": {
+                  "base64": {
+                    "type": "boolean"
+                  },
+                  "input": {
+                    "type": "string"
+                  },
+                  "itemName": {
+                    "type": "string"
+                  },
+                  "postProcessing": {
+                    "$ref": "#/components/schemas/Pipeline"
+                  },
+                  "sourceType": {
+                    "type": "string"
+                  },
+                  "taskId": {
+                    "type": "string"
+                  },
+                  "taskName": {
+                    "type": "string"
+                  }
+                },
+                "type": "object"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/postProcessTestDTO"
+                }
+              }
+            },
+            "description": "OK"
+          },
+          "401": {
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "description": "Basic Auth required"
+          },
+          "default": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/apiError"
+                }
+              }
+            },
+            "description": "API error"
+          }
+        }
+      }
+    },
+    "/api/runs": {
+      "get": {
+        "operationId": "get_api_runs",
+        "parameters": [
+          {
+            "in": "query",
+            "name": "limit",
+            "required": false,
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "in": "query",
+            "name": "offset",
+            "required": false,
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "in": "query",
+            "name": "status",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "in": "query",
+            "name": "taskId",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/runPageDTO"
+                }
+              }
+            },
+            "description": "OK"
+          },
+          "401": {
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "description": "Basic Auth required"
+          },
+          "default": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/apiError"
+                }
+              }
+            },
+            "description": "API error"
+          }
+        }
+      }
+    },
+    "/api/runs/{id}": {
+      "get": {
+        "operationId": "get_api_runs_id",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/runDetailDTO"
+                }
+              }
+            },
+            "description": "OK"
+          },
+          "401": {
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "description": "Basic Auth required"
+          },
+          "default": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/apiError"
+                }
+              }
+            },
+            "description": "API error"
+          }
+        }
+      }
+    },
+    "/api/settings": {
+      "get": {
+        "operationId": "get_api_settings",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/settingsDTO"
+                }
+              }
+            },
+            "description": "OK"
+          },
+          "401": {
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "description": "Basic Auth required"
+          },
+          "default": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/apiError"
+                }
+              }
+            },
+            "description": "API error"
+          }
+        }
+      },
+      "patch": {
+        "operationId": "patch_api_settings",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "properties": {
+                  "filePolicy": {
+                    "$ref": "#/components/schemas/FilePolicy"
+                  },
+                  "fullReconcileIntervalHours": {
+                    "type": "integer"
+                  },
+                  "incrementalSyncEnabled": {
+                    "type": "boolean"
+                  },
+                  "inlineMultimodalEnabled": {
+                    "type": "boolean"
+                  },
+                  "maxConcurrentTasks": {
+                    "type": "integer"
+                  },
+                  "maxFileSizeMB": {
+                    "type": "integer"
+                  },
+                  "observationScope": {
+                    "$ref": "#/components/schemas/Scope"
+                  },
+                  "proxy": {
+                    "$ref": "#/components/schemas/Config"
+                  },
+                  "timezone": {
+                    "type": "string"
+                  }
+                },
+                "type": "object"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/settingsDTO"
+                }
+              }
+            },
+            "description": "OK"
+          },
+          "401": {
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "description": "Basic Auth required"
+          },
+          "default": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/apiError"
+                }
+              }
+            },
+            "description": "API error"
+          }
+        }
+      }
+    },
+    "/api/tasks": {
+      "get": {
+        "operationId": "get_api_tasks",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "items": {
+                    "$ref": "#/components/schemas/taskDTO"
+                  },
+                  "type": "array"
+                }
+              }
+            },
+            "description": "OK"
+          },
+          "401": {
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "description": "Basic Auth required"
+          },
+          "default": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/apiError"
+                }
+              }
+            },
+            "description": "API error"
+          }
+        }
+      },
+      "post": {
+        "operationId": "post_api_tasks",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "properties": {
+                  "cronExpression": {
+                    "type": "string"
+                  },
+                  "customMetadata": {
+                    "additionalProperties": {
+                      "type": "string"
+                    },
+                    "type": "object"
+                  },
+                  "customTags": {
+                    "items": {
+                      "type": "string"
+                    },
+                    "type": "array"
+                  },
+                  "destinationBankId": {
+                    "type": "string"
+                  },
+                  "destinationCredentialId": {
+                    "type": "string"
+                  },
+                  "enabled": {
+                    "type": "boolean"
+                  },
+                  "expectedConfigRevision": {
+                    "type": "integer"
+                  },
+                  "filePolicy": {
+                    "$ref": "#/components/schemas/FilePolicy"
+                  },
+                  "filePolicyMode": {
+                    "enum": [
+                      "global",
+                      "override"
+                    ],
+                    "type": "string"
+                  },
+                  "inlineMultimodalEnabled": {
+                    "type": "boolean"
+                  },
+                  "inlineMultimodalMode": {
+                    "enum": [
+                      "global",
+                      "override"
+                    ],
+                    "type": "string"
+                  },
+                  "name": {
+                    "type": "string"
+                  },
+                  "observationScope": {
+                    "$ref": "#/components/schemas/Scope"
+                  },
+                  "observationScopeMode": {
+                    "enum": [
+                      "global",
+                      "override"
+                    ],
+                    "type": "string"
+                  },
+                  "postProcessing": {
+                    "$ref": "#/components/schemas/Pipeline"
+                  },
+                  "retainStrategy": {
+                    "type": "string"
+                  },
+                  "sourceConfig": {
+                    "additionalProperties": {},
+                    "type": "object"
+                  },
+                  "sourceCredentialId": {
+                    "type": "string"
+                  },
+                  "sourceFilter": {
+                    "$ref": "#/components/schemas/Filter"
+                  },
+                  "sourceType": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "name",
+                  "sourceType",
+                  "sourceCredentialId",
+                  "destinationCredentialId",
+                  "destinationBankId"
+                ],
+                "type": "object"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/taskDTO"
+                }
+              }
+            },
+            "description": "Created"
+          },
+          "401": {
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "description": "Basic Auth required"
+          },
+          "default": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/apiError"
+                }
+              }
+            },
+            "description": "API error"
+          }
+        }
+      }
+    },
+    "/api/tasks/validate-cron": {
+      "post": {
+        "operationId": "post_api_tasks_validate_cron",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "properties": {
+                  "cronExpression": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "cronExpression"
+                ],
+                "type": "object"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/cronDTO"
+                }
+              }
+            },
+            "description": "OK"
+          },
+          "401": {
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "description": "Basic Auth required"
+          },
+          "default": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/apiError"
+                }
+              }
+            },
+            "description": "API error"
+          }
+        }
+      }
+    },
+    "/api/tasks/{id}": {
+      "delete": {
+        "operationId": "delete_api_tasks_id",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "in": "query",
+            "name": "deleteDocuments",
+            "required": false,
+            "schema": {
+              "type": "boolean"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          },
+          "401": {
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "description": "Basic Auth required"
+          },
+          "default": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/apiError"
+                }
+              }
+            },
+            "description": "API error"
+          }
+        }
+      },
+      "get": {
+        "operationId": "get_api_tasks_id",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/taskDTO"
+                }
+              }
+            },
+            "description": "OK"
+          },
+          "401": {
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "description": "Basic Auth required"
+          },
+          "default": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/apiError"
+                }
+              }
+            },
+            "description": "API error"
+          }
+        }
+      },
+      "patch": {
+        "operationId": "patch_api_tasks_id",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "properties": {
+                  "cronExpression": {
+                    "type": "string"
+                  },
+                  "customMetadata": {
+                    "additionalProperties": {
+                      "type": "string"
+                    },
+                    "type": "object"
+                  },
+                  "customTags": {
+                    "items": {
+                      "type": "string"
+                    },
+                    "type": "array"
+                  },
+                  "destinationBankId": {
+                    "type": "string"
+                  },
+                  "destinationCredentialId": {
+                    "type": "string"
+                  },
+                  "enabled": {
+                    "type": "boolean"
+                  },
+                  "expectedConfigRevision": {
+                    "type": "integer"
+                  },
+                  "filePolicy": {
+                    "$ref": "#/components/schemas/FilePolicy"
+                  },
+                  "filePolicyMode": {
+                    "enum": [
+                      "global",
+                      "override"
+                    ],
+                    "type": "string"
+                  },
+                  "inlineMultimodalEnabled": {
+                    "type": "boolean"
+                  },
+                  "inlineMultimodalMode": {
+                    "enum": [
+                      "global",
+                      "override"
+                    ],
+                    "type": "string"
+                  },
+                  "name": {
+                    "type": "string"
+                  },
+                  "observationScope": {
+                    "$ref": "#/components/schemas/Scope"
+                  },
+                  "observationScopeMode": {
+                    "enum": [
+                      "global",
+                      "override"
+                    ],
+                    "type": "string"
+                  },
+                  "postProcessing": {
+                    "$ref": "#/components/schemas/Pipeline"
+                  },
+                  "retainStrategy": {
+                    "type": "string"
+                  },
+                  "sourceConfig": {
+                    "additionalProperties": {},
+                    "type": "object"
+                  },
+                  "sourceCredentialId": {
+                    "type": "string"
+                  },
+                  "sourceFilter": {
+                    "$ref": "#/components/schemas/Filter"
+                  },
+                  "sourceType": {
+                    "type": "string"
+                  }
+                },
+                "type": "object"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/taskDTO"
+                }
+              }
+            },
+            "description": "OK"
+          },
+          "401": {
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "description": "Basic Auth required"
+          },
+          "default": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/apiError"
+                }
+              }
+            },
+            "description": "API error"
+          }
+        }
+      }
+    },
+    "/api/tasks/{id}/cancel": {
+      "post": {
+        "operationId": "post_api_tasks_id_cancel",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "202": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/cancelDTO"
+                }
+              }
+            },
+            "description": "Accepted"
+          },
+          "401": {
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "description": "Basic Auth required"
+          },
+          "default": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/apiError"
+                }
+              }
+            },
+            "description": "API error"
+          }
+        }
+      }
+    },
+    "/api/tasks/{id}/documents": {
+      "delete": {
+        "operationId": "delete_api_tasks_id_documents",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/deleteDocumentsDTO"
+                }
+              }
+            },
+            "description": "OK"
+          },
+          "401": {
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "description": "Basic Auth required"
+          },
+          "default": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/apiError"
+                }
+              }
+            },
+            "description": "API error"
+          }
+        }
+      }
+    },
+    "/api/tasks/{id}/documents/progress": {
+      "get": {
+        "operationId": "get_api_tasks_id_documents_progress",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/documentCleanupProgressDTO"
+                }
+              }
+            },
+            "description": "OK"
+          },
+          "401": {
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "description": "Basic Auth required"
+          },
+          "default": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/apiError"
+                }
+              }
+            },
+            "description": "API error"
+          }
+        }
+      }
+    },
+    "/api/tasks/{id}/dry-run": {
+      "post": {
+        "operationId": "post_api_tasks_id_dry_run",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/DryRunResult"
+                }
+              }
+            },
+            "description": "OK"
+          },
+          "401": {
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "description": "Basic Auth required"
+          },
+          "default": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/apiError"
+                }
+              }
+            },
+            "description": "API error"
+          }
+        }
+      }
+    },
+    "/api/tasks/{id}/full-reconcile": {
+      "post": {
+        "operationId": "post_api_tasks_id_full_reconcile",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "202": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/runTriggeredDTO"
+                }
+              }
+            },
+            "description": "Accepted"
+          },
+          "401": {
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "description": "Basic Auth required"
+          },
+          "default": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/apiError"
+                }
+              }
+            },
+            "description": "API error"
+          }
+        }
+      }
+    },
+    "/api/tasks/{id}/full-reingest": {
+      "post": {
+        "operationId": "post_api_tasks_id_full_reingest",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "202": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/runTriggeredDTO"
+                }
+              }
+            },
+            "description": "Accepted"
+          },
+          "401": {
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "description": "Basic Auth required"
+          },
+          "default": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/apiError"
+                }
+              }
+            },
+            "description": "API error"
+          }
+        }
+      }
+    },
+    "/api/tasks/{id}/run": {
+      "post": {
+        "operationId": "post_api_tasks_id_run",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "202": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/runTriggeredDTO"
+                }
+              }
+            },
+            "description": "Accepted"
+          },
+          "401": {
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "description": "Basic Auth required"
+          },
+          "default": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/apiError"
+                }
+              }
+            },
+            "description": "API error"
+          }
+        }
+      }
+    },
+    "/api/tasks/{id}/runs": {
+      "get": {
+        "operationId": "get_api_tasks_id_runs",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "in": "query",
+            "name": "limit",
+            "required": false,
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "in": "query",
+            "name": "offset",
+            "required": false,
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "in": "query",
+            "name": "status",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "in": "query",
+            "name": "taskId",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/runPageDTO"
+                }
+              }
+            },
+            "description": "OK"
+          },
+          "401": {
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "description": "Basic Auth required"
+          },
+          "default": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/apiError"
+                }
+              }
+            },
+            "description": "API error"
+          }
+        }
+      }
+    }
+  },
+  "security": [
+    {
+      "basicAuth": []
+    }
+  ]
+}

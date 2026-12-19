@@ -1,0 +1,14 @@
+﻿Company: TechNova Solutions
+Date: 20 April 2026
+Client: ABC Retail
+
+Final project revenue: Rs. 500000
+Final development cost: Rs. 470000
+Actual profit: Rs. 30000
+Expected profit: Rs. 150000
+
+Profit reduction: 80 percent.
+
+Management concluded that future additional
+requirements must receive written approval
+and revised pricing before implementation.

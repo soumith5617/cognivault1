@@ -1,0 +1,16 @@
+﻿.venv/
+.env
+__pycache__/
+*.pyc
+*.db
+*.sqlite3
+data/
+.pytest_cache/
+.coverage
+coverage.json
+htmlcov/
+backups/
+Backup-before-*/
+*.bak
+templates/index-backup-*.html
+requirements-before-*.txt

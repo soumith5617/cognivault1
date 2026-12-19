@@ -1,0 +1,11 @@
+﻿Company: TechNova Solutions
+Date: 10 January 2026
+Project: E-commerce Development
+Client: ABC Retail
+
+Original quotation: Rs. 500000
+Estimated development cost: Rs. 350000
+Expected profit: Rs. 150000
+
+The management approved the project with a
+three-month delivery deadline.

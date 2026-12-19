@@ -1,0 +1,41 @@
+﻿DEMONSTRATION BUSINESS CASE
+Reference: CV-GFH-2026-001
+
+Client: GreenField Healthcare
+Company: TechNova Solutions
+Project: Hospital Management System
+Date: 15 November 2026
+
+Original contract value: INR 1000000
+Estimated development cost: INR 700000
+Expected profit: INR 300000
+Expected profit margin: 30 percent
+
+The client requested additional features including
+AI-based appointment scheduling, electronic medical
+records integration and automated billing.
+
+Additional development cost: INR 200000
+
+Management reviewed previous organisational experience
+and refused to implement the additional requirements
+without a revised commercial agreement.
+
+The client accepted an additional payment of INR 300000.
+
+Final revenue: INR 1300000
+Final development cost: INR 900000
+Actual profit: INR 400000
+
+The company achieved INR 100000 more than its
+original expected profit.
+
+Organisational lesson:
+All healthcare software scope changes must undergo
+financial impact assessment, written approval and
+revised pricing before implementation.
+
+Management approved mandatory change requests for
+future healthcare projects.
+
+This is a fictional demonstration case.

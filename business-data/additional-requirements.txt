@@ -1,0 +1,11 @@
+﻿Company: TechNova Solutions
+Date: 15 February 2026
+Client: ABC Retail
+
+The client requested additional payment integration,
+inventory management and reporting features.
+
+The project manager approved these additional
+features without revising the original quotation.
+
+Additional development cost: Rs. 120000

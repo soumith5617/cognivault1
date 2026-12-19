@@ -1,0 +1,1216 @@
+{
+  "inlineMultimodal": {
+    "title": "インラインマルチモーダルコンテンツ",
+    "description": "ノート内に埋め込まれたメディアを取り込みます。現在は Notion と SiYuan の画像に対応しています。",
+    "enabled": "埋め込みメディアを処理する",
+    "policyHelp": "画像を取り込むには、埋め込みメディアとファイル種別ポリシーの「画像」の両方を有効にしてください。",
+    "active": "埋め込み画像を取り込みます。",
+    "inactive": "ノートはテキストとして同期されます。画像も取り込むには、埋め込みメディアと「画像」の両方を有効にしてください。"
+  },
+  "app": {
+    "name": "Hindsight Ingestion",
+    "tagline": "データソースを Hindsight のメモリバンクに同期",
+    "version": "v{{version}}",
+    "authDisabled": "認証なし（無効化中）"
+  },
+  "language": {
+    "label": "言語"
+  },
+  "nav": {
+    "dashboard": "ダッシュボード",
+    "tasks": "タスク",
+    "runs": "実行履歴",
+    "credentials": "認証情報",
+    "settings": "設定",
+    "open": "ナビゲーションを開く",
+    "title": "ナビゲーション",
+    "description": "メインナビゲーション"
+  },
+  "theme": {
+    "toggle": "テーマの変更",
+    "light": "ライト",
+    "dark": "ダーク",
+    "system": "システム"
+  },
+  "common": {
+    "actions": "アクション",
+    "backTo": "{{page}} に戻る",
+    "cancel": "キャンセル",
+    "close": "閉じる",
+    "confirm": "確認",
+    "commandPaletteTitle": "コマンドパレット",
+    "commandPaletteDescription": "コマンドを検索…",
+    "copied": "クリップボードにコピーしました",
+    "copy": "コピー",
+    "copyFailed": "クリップボードへのコピーに失敗しました",
+    "create": "作成",
+    "delete": "削除",
+    "edit": "編集",
+    "false": "いいえ",
+    "true": "はい",
+    "loadFailed": "データを読み込めませんでした",
+    "loading": "読み込み中…",
+    "moreActions": "その他の操作",
+    "new": "新規作成",
+    "next": "次のページ",
+    "previous": "前のページ",
+    "none": "なし",
+    "pageOf": "ページ {{page}} / {{pages}}",
+    "refresh": "更新",
+    "retry": "再試行",
+    "save": "保存",
+    "saveChanges": "変更を保存",
+    "select": "選択してください…",
+    "viewAll": "すべて表示"
+  },
+  "validation": {
+    "required": "このフィールドは必須です",
+    "number": "数字でなければなりません",
+    "integer": "整数でなければなりません",
+    "min1": "少なくとも 1 でなければなりません",
+    "url": "有効な URL である必要があります",
+    "tooLong": "長すぎます",
+    "list": "有効なリストを入力してください"
+  },
+  "runStatus": {
+    "pending": "待機中",
+    "running": "実行中",
+    "waiting_operations": "非同期処理の完了待ち",
+    "succeeded": "成功",
+    "failed": "失敗",
+    "interrupted": "中断",
+    "cancelled": "キャンセル済み",
+    "waiting_source": "クロール待機中"
+  },
+  "credentialStatus": {
+    "active": "アクティブ",
+    "reauth_required": "再接続が必要です",
+    "pending_oauth": "OAuth を待っています",
+    "error": "エラー"
+  },
+  "chips": {
+    "placeholder": "入力して Enter",
+    "duplicate": "「{{value}}」は既に追加されています",
+    "remove": "{{value}} を削除",
+    "automatic": "自動的に追加される"
+  },
+  "kv": {
+    "key": "キー",
+    "value": "値",
+    "add": "追加",
+    "remove": "行を削除"
+  },
+  "secret": {
+    "keepHint": "既存のシークレットはマスクされています。保持する場合はそのままにし、変更する場合は新しい値を入力してください。",
+    "clear": "保存された値をクリアする",
+    "show": "秘密情報を表示",
+    "hide": "秘密情報を隠す"
+  },
+  "headers": {
+    "title": "カスタムヘッダー",
+    "help": "このプロバイダーへのすべてのリクエストに付与されます。コネクタ自体の認証ヘッダーが優先されます。",
+    "mode": "エディターモード",
+    "ui": "フォーム",
+    "json": "JSON",
+    "name": "ヘッダー名",
+    "value": "値",
+    "valuePlaceholder": "ヘッダー値",
+    "add": "ヘッダーの追加",
+    "empty": "カスタムヘッダーは設定されていません",
+    "maskHint": "保存された値は {{mask}} と表示されます。そのまま残すと現在の値を維持します。",
+    "errors": {
+      "duplicate": "ヘッダー名「{{name}}」が重複しています (名前は大文字と小文字が区別されません)",
+      "invalidJson": "無効な JSON: {{detail}}",
+      "notObject": "JSON は、{\"Header\": \"Value\"} のようなオブジェクトである必要があります。",
+      "nonString": "「{{name}}」の値は文字列である必要があります",
+      "emptyName": "ヘッダー名を空にすることはできません"
+    }
+  },
+  "browse": {
+    "searchSources": "データソースを検索…",
+    "searchList": "一覧を検索…",
+    "searchSourcesHelp": "この接続に共有されたデータソースをタイトルで検索します。",
+    "searchListHelp": "現在の一覧を名前、パス、IDで絞り込みます。",
+    "clearSearch": "検索をクリア",
+    "loadMore": "さらに読み込む",
+    "noResults": "一致する項目がありません",
+    "button": "参照…",
+    "title": "参照",
+    "titleFor": "{{label}} を選択",
+    "description": "フォルダ内を移動し、同期する項目を選択してください。",
+    "breadcrumbs": "場所",
+    "root": "ルート",
+    "empty": "項目がありません",
+    "hint": "項目をクリックして選択するか、矢印でフォルダを開いてください",
+    "open": "{{name}}を開く",
+    "select": "選択",
+    "selected": "選択済み",
+    "kinds": {
+      "folder": "フォルダー",
+      "file": "ファイル",
+      "data_source": "データソース",
+      "notebook": "ノートブック",
+      "bucket": "バケット",
+      "bank": "メモリバンク",
+      "drive": "ドライブ",
+      "site": "サイト"
+    },
+    "memoryBanks": "メモリバンク",
+    "drives": "ドライブ",
+    "buckets": "バケット",
+    "dataSources": "データソース",
+    "notebooks": "ノートブック"
+  },
+  "capabilities": {
+    "incremental": {
+      "polling_inventory": "ゲーム一覧とアクティブなゲームの更新",
+      "conditional_inventory": "条件付き一覧取得",
+      "high_water_mark": "更新日時による追跡",
+      "delta_token": "差分トークン",
+      "sync_token": "同期トークン",
+      "inventory": "一覧の差分"
+    },
+    "deletion": {
+      "full_reconcile": "全件照合時に削除",
+      "scan_generation": "スキャンによる削除",
+      "delta": "デルタ経由で削除"
+    },
+    "files": "ファイル",
+    "oauth": "OAuth",
+    "advancedFilter": "高度なフィルター"
+  },
+  "credentials": {
+    "title": "認証情報",
+    "description": "データソースおよび Hindsight 接続先で使用する共通の認証情報。",
+    "new": "新しい認証情報",
+    "createTitle": "新しい認証情報",
+    "createDescription": "プロバイダーを選択し、接続情報を設定してください。",
+    "editTitle": "認証情報の編集",
+    "editDescription": "保存済みのシークレットはマスク表示されます。現在の値を維持する場合はそのままにしてください。",
+    "createInline": "認証情報を追加",
+    "namePlaceholder": "例: {{type}} — 仕事用",
+    "pick": "認証情報を選択してください",
+    "noneOfType": "{{type}} 認証情報がまだありません",
+    "notActiveWarning": "この認証情報は現在「{{status}}」です。修復されるまで実行が失敗する可能性があります。",
+    "oauthHint": "保存後、「接続」をクリックしてプロバイダーでのアクセス認証を完了してください。",
+    "usedByCount_one": "{{count}} 件のタスク",
+    "usedByCount_other": "{{count}} 件のタスク",
+    "fields": {
+      "type": "プロバイダー",
+      "name": "名前"
+    },
+    "columns": {
+      "name": "名前",
+      "type": "種類",
+      "status": "ステータス",
+      "usedBy": "使用中のタスク",
+      "oauth": "OAuth"
+    },
+    "actions": {
+      "test": "テスト",
+      "connect": "接続",
+      "reconnect": "再接続",
+      "refresh": "トークンを更新"
+    },
+    "empty": {
+      "title": "認証情報がありません",
+      "description": "タスクを作成するには、データソース（Notion など）の認証情報と Hindsight の認証情報を追加してください。"
+    },
+    "test": {
+      "ok": "{{name}}: 接続成功",
+      "failed": "{{name}}: 接続失敗"
+    },
+    "oauth": {
+      "success": "OAuth が正常に接続されました",
+      "error": "OAuth 接続に失敗しました",
+      "startFailed": "OAuth を開始できませんでした",
+      "connected": "接続済み",
+      "notConnected": "接続されていません",
+      "tokenRefresh": "トークン更新：{{when}}"
+    },
+    "toast": {
+      "created": "認証情報が作成されました",
+      "updated": "認証情報が更新されました",
+      "deleted": "認証情報が削除されました",
+      "deleteFailed": "認証情報を削除できませんでした",
+      "inUse": "認証情報は使用中です",
+      "refreshed": "トークンを更新しました",
+      "refreshFailed": "トークンの更新に失敗しました"
+    },
+    "delete": {
+      "title": "「{{name}}」を削除しますか？",
+      "description": "これにより、認証情報とその保存されたシークレットが完全に削除されます。",
+      "inUse_one": "この認証情報は {{count}} 件のタスクで使用中です。先にタスクを削除するか、使用する認証情報を変更してください。",
+      "inUse_other": "この認証情報は {{count}} 件のタスクで使用中です。先にタスクを削除するか、使用する認証情報を変更してください。"
+    }
+  },
+  "filters": {
+    "add": "フィルターを追加",
+    "remove": "フィルターを削除する",
+    "where": "条件",
+    "and": "かつ",
+    "field": "フィールド",
+    "operator": "演算子",
+    "mode": "フィルターモード",
+    "simple": "シンプル",
+    "advanced": "詳細",
+    "advancedQuery": "クエリ",
+    "advancedHint": "データソースのネイティブクエリ構文。",
+    "driveHint": "Google Drive の検索構文。例: mimeType = 'application/pdf' and modifiedTime > '2024-01-01T00:00:00'。ゴミ箱内のファイルは常に除外されます。",
+    "noFields": "このソースはフィルターをサポートしていません。",
+    "selectValues": "値を選択してください…",
+    "valuePlaceholder": "値",
+    "valuesPlaceholder": "値を入力して Enter",
+    "empty": {
+      "title": "フィルターなし",
+      "description": "選択したデータソースのすべてのコンテンツが同期されます。"
+    },
+    "operators": {
+      "equals": "=",
+      "notEquals": "≠",
+      "contains": "含まれています",
+      "in": "のいずれかです",
+      "notIn": "どれでもない",
+      "greaterThan": ">",
+      "lessThan": "<",
+      "notContains": "含まない",
+      "startsWith": "で始まる",
+      "endsWith": "で終わる",
+      "regex": "正規表現に一致",
+      "exists": "存在する",
+      "notExists": "存在しない",
+      "containsAny": "いずれかを含む",
+      "containsAll": "すべてを含む",
+      "geq": "≥",
+      "leq": "≤"
+    },
+    "errors": {
+      "field": "有効なフィールドを選択してください",
+      "operator": "このフィールドでは演算子がサポートされていません",
+      "value": "値を入力してください",
+      "valueList": "少なくとも 1 つの値を追加します",
+      "number": "数字でなければなりません",
+      "emptyGroup": "条件を追加するか、このグループを削除してください",
+      "depth": "グループの階層が上限を超えています",
+      "date": "有効な日時を入力してください"
+    },
+    "or": "または",
+    "match": "条件の一致方法",
+    "matchAll": "すべてに一致（AND）",
+    "matchAny": "いずれかに一致（OR）",
+    "addGroup": "グループを追加",
+    "removeGroup": "グループを削除",
+    "combineHint": "上のクエリの結果を、これらの条件でさらに絞り込みます。",
+    "regexHint": "Go/RE2 の構文を使用します。(?i) で大文字と小文字を区別しません。"
+  },
+  "filePolicy": {
+    "plainText": "プレーンテキスト",
+    "documents": "ドキュメント",
+    "images": "画像",
+    "audios": "オーディオ",
+    "globalPreview": "現在の全体設定（「設定」で変更できます）：",
+    "mode": {
+      "global": "グローバル設定に従う",
+      "globalHelp": "「設定」で指定されたファイル種別を使用します。",
+      "override": "個別設定",
+      "overrideHelp": "このタスク専用のファイル種別を指定します。"
+    }
+  },
+  "source": {
+    "type": "ソースの種類",
+    "credential": "ソース認証情報",
+    "pickTypeFirst": "最初にソースの種類を選択します。",
+    "pickCredentialFirst": "最初に認証情報を選択してください",
+    "anonymous": "匿名アクセス（公開リポジトリ）"
+  },
+  "destination": {
+    "credential": "Hindsight 認証情報",
+    "bank": "メモリバンク",
+    "bankPlaceholder": "メモリバンク ID",
+    "browseBanks": "メモリバンクを選択",
+    "pickCredentialFirst": "先に Hindsight の認証情報を選択してください。",
+    "locked": "初回の同期成功後、同期先の設定はロックされます。別の認証情報やメモリバンクに変更する場合は、このタスクを複製（新規作成）してください。",
+    "lockNotice": "最初の実行が成功すると、宛先は読み取り専用になります。"
+  },
+  "retain": {
+    "label": "保持ポリシー (Retain strategy)",
+    "bankDefault": "メモリバンクの既定値",
+    "bankDefaultNamed": "メモリバンクの既定値（{{name}}）",
+    "help": "Hindsight が取り込んだコンテンツを処理・保持する方法です。空欄の場合はメモリバンクのデフォルト設定を使用します。",
+    "freeTextPlaceholder": "メモリバンクの既定値を使う場合は空欄のままにします",
+    "pickDestinationFirst": "利用可能な戦略を読み込むには、先に送信先の認証情報とメモリバンクを選択してください。",
+    "loadFailed": "Hindsight から戦略を読み込めませんでした。戦略名を手動で入力してください。"
+  },
+  "tags": {
+    "custom": "カスタムタグ",
+    "help": "インジェスト、ソース、タスクのタグはすべてのドキュメントに自動的に追加されます。",
+    "placeholder": "チーム:アルファ",
+    "newTaskId": "<新規>"
+  },
+  "metadata": {
+    "add": "フィールドの追加",
+    "empty": "カスタムメタデータなし",
+    "reservedHint": "_ingestion_ で始まるキーは、システム来歴フィールド用に予約されています。",
+    "errors": {
+      "emptyKey": "キーが必要です",
+      "reserved": "_ingestion_ で始まるキーは予約されています",
+      "duplicate": "重複キー"
+    }
+  },
+  "schedule": {
+    "cron": "Cron 式",
+    "cronHelp": "標準の 5 フィールド Cron: 分、時、日、月、曜日",
+    "timezone": "タイムゾーン",
+    "selectTimezone": "タイムゾーンの選択",
+    "searchTimezone": "タイムゾーンを検索…",
+    "noTimezone": "タイムゾーンが見つかりません",
+    "suggested": "候補",
+    "allTimezones": "すべてのタイムゾーン",
+    "nextRuns": "次回の実行",
+    "manualOnly": "手動実行のみ",
+    "manualHelp": "空欄にすると手動実行のみになります。",
+    "invalid": "無効なスケジュール",
+    "previewUnavailable": "プレビューは利用できません",
+    "presets": {
+      "manualOnly": "手動実行のみ",
+      "every15m": "15分ごと",
+      "everyHour": "1時間ごと",
+      "every6h": "6時間ごと",
+      "daily3": "毎日03:00",
+      "weeklyMon8": "月曜日 08:00"
+    }
+  },
+  "tasks": {
+    "title": "タスク",
+    "description": "各タスクは、手動またはスケジュールに従って、1 つのソースを Hindsight のメモリバンクに同期します。",
+    "new": "新しいタスク",
+    "neverRun": "未実行",
+    "reconcileRequired": "全件同期が必要です",
+    "itemCount_one": "{{count}} 件",
+    "itemCount_other": "{{count}} 件",
+    "columns": {
+      "enabled": "有効",
+      "name": "名前",
+      "source": "ソース",
+      "destination": "送信先",
+      "schedule": "スケジュール",
+      "lastRun": "前回の実行",
+      "nextRun": "次回の実行",
+      "status": "ステータス"
+    },
+    "status": {
+      "idle": "アイドル状態",
+      "disabled": "無効",
+      "reconcilePending": "全件同期待ち"
+    },
+    "actions": {
+      "runAll": "すべて実行",
+      "runNow": "今すぐ実行",
+      "fullReconcile": "フル整合 (Reconcile)",
+      "fullReingest": "全件再取り込み (Re-ingest)",
+      "cancel": "実行をキャンセルする",
+      "enable": "有効にする",
+      "disable": "無効にする",
+      "viewRuns": "実行履歴を見る",
+      "dryRun": "ドライラン (Dry-run)",
+      "deleteDocuments": "ドキュメントを削除"
+    },
+    "empty": {
+      "title": "まだタスクはありません",
+      "description": "Hindsight へのソースの同期を開始するタスクを作成します。"
+    },
+    "runAll": {
+      "result": "{{started}} 件開始 · {{failed}} 件失敗 · {{skipped}} 件実行中"
+    },
+    "trigger": {
+      "run": {
+        "success": "実行が開始されました"
+      },
+      "fullReconcile": {
+        "success": "全件同期を開始しました"
+      },
+      "fullReingest": {
+        "success": "すべてのコンテンツの再取り込みを開始しました"
+      },
+      "alreadyRunning": "タスクはすでに実行中です",
+      "failed": "実行を開始できませんでした"
+    },
+    "cancel": {
+      "success": "キャンセルが要求されました",
+      "notRunning": "タスクが実行されていません",
+      "failed": "実行をキャンセルできませんでした"
+    },
+    "toast": {
+      "enabled": "タスクが有効化されました",
+      "disabled": "タスクが無効化されました",
+      "updateFailed": "タスクを更新できませんでした",
+      "deleted": "タスクが削除されました",
+      "deleteFailed": "タスクを削除できませんでした",
+      "deleteRunning": "タスクは処理中です。現在の処理が完了してから、もう一度お試しください。"
+    },
+    "delete": {
+      "title": "「{{name}}」を削除しますか？",
+      "description": "タスクと実行履歴、同期状態を削除します。Hindsight のドキュメントは既定では削除しません。",
+      "alsoDeleteDocuments": "Hindsight のドキュメントも削除する",
+      "documentsHelp": "選択すると、このタスクのタグが付いた Hindsight のドキュメントと関連する記憶も削除されます。"
+    },
+    "reingest": {
+      "title": "「{{name}}」のすべてを再取り込みしますか?",
+      "description": "条件に一致するコンテンツを、変更の有無にかかわらず Hindsight に再送信します。時間がかかり、追加の処理リソースを消費する場合があります。"
+    },
+    "clearDocuments": {
+      "progress": {
+        "label": "ドキュメントの削除状況",
+        "preparing": "削除を準備しています…",
+        "deleting": "ドキュメントを削除しています…",
+        "finalizing": "クリーンアップを完了しています…",
+        "count": "{{completed}} / {{total}} 件処理済み · {{deleted}} 件削除済み",
+        "eta": "推定残り時間：{{time}}",
+        "estimating": "推定中…",
+        "unavailable": "進捗を一時的に取得できません。削除は続行中です。"
+      },
+      "title": "「{{name}}」のドキュメントを削除しますか？",
+      "description": "このタスクのタグが付いた Hindsight のドキュメントと関連する記憶を削除し、タスクを一時停止します。同期元のコンテンツには影響しません。",
+      "success": "ドキュメント {{count}} 件を削除しました",
+      "failed": "ドキュメントを削除できませんでした",
+      "success_one": "ドキュメント {{count}} 件を削除しました",
+      "success_other": "ドキュメント {{count}} 件を削除しました"
+    }
+  },
+  "taskEditor": {
+    "newTitle": "新しいタスク",
+    "create": "タスクの作成",
+    "namePlaceholder": "例: Notion → 個人用",
+    "enabledHelp": "無効化されたタスクは同期状態を維持しますが、スケジュールは設定されません。",
+    "notFound": "タスクが見つかりません",
+    "nextRun": "次回の実行：{{when}}",
+    "itemCount_one": "{{count}} 件を同期済み",
+    "itemCount_other": "{{count}} 件を同期済み",
+    "recentRuns": "最近の実行",
+    "saveBeforeRun": "実行する前に変更を保存してください",
+    "saveError": "タスクを保存できませんでした",
+    "unsaved": "未保存の変更",
+    "saved": "すべての変更が保存されました",
+    "fields": {
+      "name": "名前",
+      "enabled": "有効"
+    },
+    "hints": {
+      "sourceReset": "データソースの認証情報またはルート（バケット、フォルダ、データベース、ノート等）を変更すると、増分カーソルがリセットされ、ベースラインスキャンが実行されます。",
+      "sourceTypeLocked": "作成後にデータソースの種類を変更することはできません。別の種類を使用する場合は新規タスクを作成してください。",
+      "filtersReconcile": "フィルターを変更するとフル整合が予約されます。条件に一致しなくなった項目は Hindsight から削除されます。",
+      "filesReconcile": "ファイル種別を変更するとフル整合が予約されます。除外されたファイルは Hindsight から削除されます。",
+      "policyRevision": "保持ポリシー、タグ、メタデータを変更すると、次回の実行時にすべての一致項目が再同期されます。"
+    },
+    "sections": {
+      "general": {
+        "title": "一般",
+        "description": "タスク名と有効・無効を設定します。"
+      },
+      "source": {
+        "title": "ソース",
+        "description": "コンテンツの読み取り元。"
+      },
+      "filters": {
+        "title": "フィルター",
+        "description": "同期するアイテムを制限します。"
+      },
+      "destination": {
+        "title": "送信先",
+        "description": "コンテンツの送信先となる Hindsight のメモリバンク。"
+      },
+      "retain": {
+        "title": "コンテンツの処理方法",
+        "description": "Hindsight がコンテンツを処理する方法。"
+      },
+      "observations": {
+        "title": "観測スコープ",
+        "description": ""
+      },
+      "files": {
+        "title": "ファイルの種類",
+        "description": "どの種類のファイルが取り込まれるか。"
+      },
+      "inline": {
+        "title": "インラインマルチモーダルコンテンツ",
+        "description": "ノート内に埋め込まれたメディア。"
+      },
+      "tags": {
+        "title": "タグ",
+        "description": "すべてのドキュメントに付けられるタグ。"
+      },
+      "metadata": {
+        "title": "メタデータ",
+        "description": "すべてのドキュメントに添付されるキー/値メタデータ。"
+      },
+      "schedule": {
+        "title": "スケジュール",
+        "description": "タスクを自動実行するタイミングを設定します。"
+      },
+      "postprocess": {
+        "title": "後処理",
+        "description": "Hindsight に保存する前にドキュメントの内容を変換します。"
+      }
+    },
+    "toast": {
+      "created": "タスクが作成されました",
+      "updated": "タスクが保存されました",
+      "saveFailed": "タスクを保存できませんでした",
+      "conflict": "変更が競合しています"
+    }
+  },
+  "runs": {
+    "title": "実行履歴",
+    "description": "すべてのタスクの実行履歴です。",
+    "notStarted": "開始されていません",
+    "total_one": "{{formatted}} 回実行",
+    "total_other": "{{formatted}} 回実行",
+    "columns": {
+      "task": "タスク",
+      "status": "ステータス",
+      "trigger": "実行方法",
+      "mode": "実行モード",
+      "started": "開始時刻",
+      "duration": "所要時間",
+      "counters": "同期結果"
+    },
+    "trigger": {
+      "scheduled": "スケジュール",
+      "manual": "手動"
+    },
+    "mode": {
+      "incremental": "増分",
+      "full": "全件",
+      "reingest": "全件再取り込み"
+    },
+    "counters": {
+      "discoveredCount": "スキャン済み",
+      "createdCount": "新規作成",
+      "updatedCount": "更新",
+      "deletedCount": "削除",
+      "unchangedCount": "変更なし",
+      "skippedCount": "スキップ",
+      "failedCount": "失敗"
+    },
+    "filters": {
+      "status": "ステータスでフィルタリングする",
+      "task": "タスクごとにフィルタリングする",
+      "allStatuses": "すべてのステータス",
+      "allTasks": "すべてのタスク",
+      "clear": "フィルターをクリアする"
+    },
+    "empty": {
+      "title": "実行履歴はまだありません",
+      "description": "タスクがスケジュールまたは手動で実行されると、ここに履歴が表示されます。",
+      "filteredTitle": "条件に一致する実行履歴はありません",
+      "filteredDescription": "別のステータスまたはタスクを試してください。",
+      "taskTitle": "実行履歴はまだありません",
+      "taskDescription": "「今すぐ実行」を選んで、最初の同期を開始します。"
+    }
+  },
+  "runDetail": {
+    "notFound": "実行履歴が見つかりません",
+    "error": "実行エラー",
+    "scheduledFor": "実行予定",
+    "finished": "完了時刻",
+    "inProgress": "進行中",
+    "cursorBefore": "実行前のカーソル",
+    "cursorAfter": "実行後のカーソル",
+    "noCursor": "なし",
+    "operations": "Hindsight の操作",
+    "noOperations": "この実行には非同期操作はありません。",
+    "log": "ログ",
+    "noLog": "ログ行はありません。",
+    "opColumns": {
+      "remoteId": "リモートID",
+      "type": "種類",
+      "status": "ステータス",
+      "retries": "再試行",
+      "created": "作成日時",
+      "updated": "更新日時"
+    }
+  },
+  "dashboard": {
+    "title": "ダッシュボード",
+    "description": "同期アクティビティの概要。",
+    "stats": {
+      "enabledTasks": "有効なタスク",
+      "ofTotal": "全 {{total}} 件",
+      "running": "実行中",
+      "runs24h_one": "過去 24 時間の実行 {{count}} 回",
+      "runs24h_other": "過去 24 時間の実行 {{count}} 回",
+      "items": "同期済みの項目",
+      "itemsSub": "全タスクの合計",
+      "failures24h": "失敗（24 時間）",
+      "needsAttention": "要確認",
+      "allGood": "すべて正常"
+    },
+    "getStarted": {
+      "title": "最初の同期をセットアップする",
+      "description": "ソースと Hindsight の認証情報を追加し、タスクを作成します。",
+      "credentials": "認証情報の追加"
+    },
+    "reauth": {
+      "title": "認証情報の再接続が必要です"
+    },
+    "running": {
+      "title": "実行中のタスク",
+      "empty": "現在実行中のタスクはありません"
+    },
+    "nextRuns": {
+      "title": "次回の予定",
+      "empty": "今後の実行予定はありません"
+    },
+    "failures": {
+      "title": "過去7日間の失敗",
+      "empty": "過去7日間の失敗はありません"
+    }
+  },
+  "observationScope": {
+    "title": "統合スコープ (Observation scope)",
+    "rule": "知識統合のスコープ",
+    "learnMore": "公式ドキュメント",
+    "inherit": "全体設定を使用",
+    "inheritHelp": "全体設定で指定された観測スコープを使用します。",
+    "inheritedRule": "現在のルール：{{rule}}。",
+    "rules": {
+      "combined": "Combined（既定）",
+      "shared": "Shared",
+      "per_tag": "Per Tag",
+      "all_combinations": "All Combinations",
+      "custom": "Custom"
+    },
+    "descriptions": {
+      "combined": "すべてのタグを1つのスコープとして、1回の知識統合を行います。観測結果はタグの集合全体に属し、その組み合わせに固有の知識を蓄積します。",
+      "shared": "異なるタグを持つ記憶を、タグのない単一の全体スコープで統合します。セッションのタグで知識を分けず、セッションをまたいで蓄積したい場合に適しています。",
+      "per_tag": "各タグについて個別に知識統合を行います。同じタグを持つ記憶から独立した観測結果を蓄積し、複数のタグを組み合わせたスコープは作成しません。",
+      "all_combinations": "単独のタグから複数のタグの組み合わせまで、空でないすべての部分集合で知識統合を行います。タグが3つの場合、7つのスコープで7回の統合を行います。",
+      "custom": "統合するタグのグループを明示的に指定します。各グループが独立したスコープとなり、不要な組み合わせの処理を避けられます。"
+    },
+    "customHelp": "各スコープに少なくとも1つのタグを追加してください。動的タグは現在のタスク、ソース、ソースグループに応じて変わります。タグのない全体スコープには「Shared」を選択してください。",
+    "dynamic": {
+      "task": "現在のタスク",
+      "source": "現在のソース",
+      "source_group": "現在のソースグループ"
+    },
+    "group": "スコープ {{number}}",
+    "removeGroup": "スコープ {{number}} を削除",
+    "addGroup": "スコープを追加",
+    "addTag": "タグを追加",
+    "searchTags": "タグを検索または入力…",
+    "useTag": "「{{tag}}」を使用",
+    "emptyGroup": "各スコープに少なくとも1つのタグを追加してください。",
+    "exponentialWarning": "スコープの数は指数関数的に増えます。n個のタグから文書ごとに2ⁿ − 1個のスコープが生成され、処理時間とコストが増加します。",
+    "fileLimitation": "観測スコープの設定はテキストとインラインコンテンツに適用されます。ファイルのアップロードでは、すべてのタグをまとめて使用します。",
+    "tagsUnavailable": "メモリバンクのタグを読み込めませんでした。タグを手動で入力することはできます。"
+  },
+  "settings": {
+    "title": "設定",
+    "description": "すべてのタスクに共通する同期設定です。",
+    "units": {
+      "hours": "時間"
+    },
+    "sync": {
+      "title": "同期",
+      "description": "すべてのタスクに適用されます。",
+      "incremental": "増分同期",
+      "incrementalHelp": "可能な場合は、プロバイダーネイティブの変更追跡を使用します。オフの場合、実行のたびに完全なインベントリが実行されます (変更されていないコンテンツは再アップロードされません)。",
+      "reconcileInterval": "全件同期の間隔",
+      "reconcileIntervalHelp": "前回の全件同期からこの期間を過ぎると、通常の実行が全件スキャンに切り替わります。",
+      "maxConcurrentTasks": "同時実行タスク数の上限",
+      "maxConcurrentTasksHelp": "既定値は 4 です。保存後すぐに反映されます。上限の変更は実行中のタスクに影響しません。",
+      "maxFileSize": "最大ファイルサイズ",
+      "maxFileSizeHelp": "大きなファイルはスキップされます。"
+    },
+    "files": {
+      "title": "共通のファイル種類",
+      "description": "全体設定を使うタスクに適用されます。対象外のコンテンツは全件同期の際に Hindsight から削除されます。"
+    },
+    "oauth": {
+      "title": "OAuth",
+      "description": "Google Drive と OneDrive を接続するには、このリダイレクト URI を Google Cloud と Microsoft Entra（Azure）のアプリ設定に登録してください。",
+      "redirectUri": "リダイレクト URI"
+    },
+    "toast": {
+      "saved": "設定が保存されました",
+      "failed": "設定を保存できませんでした"
+    },
+    "timezone": {
+      "help": "すべてのタスクに適用されます。初期値はサーバーの TZ 設定で、未設定の場合は UTC です。",
+      "invalid": "有効なタイムゾーンを選択してください。"
+    }
+  },
+  "notFound": {
+    "title": "ページが見つかりません",
+    "description": "お探しのページは存在しません。",
+    "home": "ダッシュボードに移動"
+  },
+  "dryRun": {
+    "title": "ドライラン: {{name}}",
+    "description": "保存済みタスクの設定でデータソース全体をシミュレーションスキャンします。ドキュメントの送信や削除は行われず、同期の進捗や実行履歴も変更されません。",
+    "start": "シミュレーションを開始",
+    "running": "スキャン中…",
+    "complete_one": "ソース項目を {{count}} 件スキャンしました。",
+    "complete_other": "ソース項目を {{count}} 件スキャンしました。",
+    "incomplete_one": "スキャン未完了（{{count}} 件）。未検出の項目は削除対象になりません。",
+    "incomplete_other": "スキャン未完了（{{count}} 件）。未検出の項目は削除対象になりません。",
+    "truncated": "先頭の100件を表示しています。集計にはすべての項目が含まれます。",
+    "file": "ソースアイテム",
+    "action": "アクション",
+    "reason": "理由",
+    "actions": {
+      "create": "作成",
+      "update": "更新",
+      "delete": "削除",
+      "unchanged": "変更なし",
+      "skip": "スキップ",
+      "fail": "失敗",
+      "release": "タスクの参照を解除"
+    }
+  },
+  "providerCopy": {
+    "googlePeopleDescription": "OAuth で Google アカウントに接続",
+    "googlePeopleSetupHelp": "Google Cloud プロジェクトで People API を有効にしてください。再接続には同じ Google アカウントを使用する必要があります。",
+    "googlePeopleContactName": "連絡先の名前",
+    "googlePeopleEmail": "メールアドレス",
+    "googlePeoplePhone": "電話番号",
+    "googlePeopleOrganization": "組織",
+    "caldavDescription": "予定と ToDo を同期する CalDAV カレンダー",
+    "caldavServerHelp": "最終接続先サーバーの CalDAV サービス、カレンダーホーム、またはカレンダーの URL を入力します。",
+    "caldavURL": "カレンダー URL",
+    "caldavCalendarHelp": "カレンダーを1つ選択します。利用可能なすべての予定と ToDo を読み取り、完全なスキャン後に存在しなくなった文書を削除します。",
+    "caldavResponseSize": "CalDAV 応答サイズの上限 (MiB)",
+    "deepwikiRepoName": "リポジトリ名（大文字・小文字を区別）",
+    "steamIncludeAchievements": "実績の詳細を含める",
+    "steamIncludeAchievementsHelp": "オフの場合、実績数と進捗のみを含めます。",
+    "steamDescription": "プロフィール、ゲーム、実績用の Steam Web API キー",
+    "steamApiKey": "Steam Web API キー",
+    "steamApiKeyHelp": "steamcommunity.com/dev/apikey でユーザー API キーを作成してください。非公開のフレンドリストや実績は取得できない場合があります。",
+    "steamIdHelp": "Steam アカウントの数値 ID。プロフィールとゲームごとのドキュメントを同期します。API が正常に空のライブラリを返した場合、既存のゲームドキュメントを削除します。",
+    "steamLanguage": "実績の言語",
+    "steamSyncHelp": "通常の同期ではプレイ中・新規のゲームを更新します。完全な照合では、最近プレイしていないゲームも含めてすべて更新します。",
+    "webcalDescription": "予定とタスクの iCalendar 購読",
+    "webcalURL": "カレンダー購読 URL",
+    "webcalURLHelp": "購読 URL は暗号化して保存します。HTTP、HTTPS、webcal の URL に対応しています。",
+    "webcalSize": "カレンダーの最大サイズ（MiB）",
+    "webcalSnapshotHelp": "完全なスナップショットでは、消えたドキュメントを削除します。空のカレンダーも対象です。購読の期間が移動する場合、期間外になった古いドキュメントも削除します。",
+    "webcalComponents": "カレンダーコンポーネントの上限",
+    "webcalSeriesHelp": "繰り返し予定を期間で絞り込む場合は、境界が不明なものも含めてください。最早時刻が未設定または期間終了以前、かつ終了境界が未設定または期間開始以後とします。",
+    "webcalComponent": "カレンダーコンポーネント",
+    "webcalEvent": "予定",
+    "webcalTodo": "タスク",
+    "webcalRecurring": "繰り返し",
+    "webcalStatus": "カレンダーの状態",
+    "webcalLocation": "場所",
+    "webcalCategories": "分類",
+    "webcalAttendees": "参加者",
+    "webcalStart": "元の開始日時",
+    "webcalEnd": "元の終了日時",
+    "webcalDue": "元の期限",
+    "webcalCompleted": "完了日時",
+    "webcalSeriesStart": "繰り返しの最早時刻",
+    "webcalSeriesEnd": "繰り返しの終了境界",
+    "integrationToken": "インテグレーショントークン",
+    "dataSource": "データソース",
+    "pageTitle": "ページタイトル",
+    "lastEdited": "最終編集日時",
+    "created": "作成日時",
+    "oauthClientId": "OAuth クライアント ID",
+    "oauthClientSecret": "OAuth クライアントシークレット",
+    "drive": "ドライブ",
+    "folder": "フォルダー",
+    "includeSubfolders": "サブフォルダーを含める",
+    "exportGoogleDocs": "Google ドキュメント、スプレッドシート、スライドをエクスポート",
+    "fileName": "ファイル名",
+    "path": "パス",
+    "extension": "拡張子",
+    "mimeType": "MIME タイプ",
+    "fileType": "ファイル形式",
+    "sizeBytes": "サイズ（バイト）",
+    "modified": "更新日時",
+    "rootDirectory": "ルートディレクトリ",
+    "rootFolder": "ルートフォルダー",
+    "serverUrl": "サーバー URL",
+    "username": "ユーザー名",
+    "passwordApp": "パスワード / アプリパスワード",
+    "bearerToken": "Bearer トークン",
+    "endpoint": "エンドポイント",
+    "region": "リージョン",
+    "accessKeyId": "アクセスキー ID",
+    "secretAccessKey": "シークレットアクセスキー",
+    "sessionToken": "セッショントークン",
+    "pathStyle": "パス形式のアドレス指定",
+    "baseUrl": "ベース URL",
+    "instanceId": "インスタンス ID",
+    "apiToken": "API トークン",
+    "notebook": "ノートブック",
+    "pathPrefix": "パスのプレフィックス",
+    "bucket": "バケット",
+    "prefix": "プレフィックス",
+    "applicationId": "アプリケーション（クライアント）ID",
+    "clientSecret": "クライアントシークレット",
+    "tenant": "テナント",
+    "title": "タイトル",
+    "updated": "更新日時",
+    "tags": "タグ",
+    "notionDescription": "共有済みデータソースとページの読み取り権限を持つ Notion 内部インテグレーショントークン",
+    "siYuanDescription": "SiYuan カーネルの API エンドポイントとトークンです（設定 → このアプリについて → API トークン）。",
+    "filesystemDescription": "アプリケーションからアクセスできるローカルファイルです。",
+    "googleDriveDescription": "OAuth で Google アカウントに接続し、Drive を読み取り専用で利用します。",
+    "oneDriveDescription": "OAuth で Microsoft アカウントまたは Microsoft 365 に接続し、OneDrive と SharePoint を利用します。",
+    "s3Description": "Amazon S3 と、MinIO、Cloudflare R2、Backblaze B2、Wasabi などの互換サービスです。",
+    "webdavDescription": "Nextcloud、ownCloud、Synology、Apache mod_dav、rclone serve などに対応します。",
+    "hindsightDescription": "同期データの送信先となる Hindsight API の URL です。",
+    "filesystemRootHelp": "アプリケーションサーバー上の絶対パスを入力してください。Docker の場合はコンテナー内のマウント先を指定します。",
+    "filesystemFolderHelp": "この認証情報のルートディレクトリからの相対パスです。ルートを指定する場合は . を入力します。",
+    "notionDataSourceHelp": "Notion のデータソース ID（データベース ID ではありません）。「参照」から、このインテグレーションに共有されたデータソースを選べます。",
+    "siYuanInstanceHelp": "この SiYuan インスタンスを識別する固定 ID です。空欄の場合はベース URL が使われます。",
+    "s3EndpointHelp": "AWS S3 を使う場合は空欄にします。",
+    "s3PathStyleHelp": "MinIO など、多くのセルフホスト型 S3 サーバーで必要です。",
+    "s3PrefixHelp": "このキーのプレフィックス配下にあるオブジェクトだけを対象にします。",
+    "webdavTokenHelp": "サーバーがトークン認証を要求する場合は、ユーザー名とパスワードの代わりに使用します。",
+    "webdavRootHelp": "サーバー URL からの相対パスです。",
+    "googleDriveHelp": "空欄の場合は「マイドライブ」を使います。共有ドライブも選択できます。",
+    "wholeDriveHelp": "空欄の場合はドライブ全体を対象にします。",
+    "googleExportHelp": "Google ドキュメントは Markdown、スプレッドシートは CSV、スライドは PDF に変換します。",
+    "tenantHelp": "common、organizations、consumers、またはテナント ID を指定します。",
+    "oneDriveHelp": "個人用 OneDrive を使う場合は空欄にします。",
+    "siYuanPathHelp": "人が読めるパスがこのプレフィックスで始まるドキュメントだけを対象にします。",
+    "siYuanNotebookHelp": "空欄の場合は、開いているすべてのノートブックを同期します。",
+    "hindsightApiKeyHelp": "Bearer トークンとして送信されます。インスタンスで認証を使わない場合は空欄にします。",
+    "syncCollectionHelp": "サーバーが対応している場合は sync-collection（RFC 6578）を使用します。",
+    "fileSystem": "ファイルシステム",
+    "cloudflareAccountId": "アカウント ID",
+    "cloudflareWebsiteUrl": "サイトの URL",
+    "cloudflareDiscovery": "URL の検出方法",
+    "cloudflareRender": "JavaScript レンダリング",
+    "cloudflareLimit": "ページ数の上限",
+    "cloudflareDepth": "リンクの最大深度",
+    "cloudflareMaxAge": "キャッシュ期間（秒）",
+    "cloudflareExternal": "外部サイトを含める",
+    "cloudflareSubdomains": "サブドメインを含める",
+    "cloudflareInclude": "対象 URL パターン",
+    "cloudflareExclude": "除外 URL パターン",
+    "cloudflareSize": "ページサイズの上限（MiB）",
+    "cloudflareWaitUntil": "ナビゲーションの待機条件",
+    "cloudflareNavigationTimeout": "ナビゲーションのタイムアウト（ミリ秒）",
+    "cloudflareSelector": "コンテンツの CSS セレクター",
+    "cloudflareSelectorTimeout": "セレクターのタイムアウト（ミリ秒）",
+    "cloudflareVisible": "コンテンツの表示を待つ",
+    "cloudflareExtraWait": "追加の待機時間（ミリ秒）",
+    "cloudflareResources": "ブロックするリソースの種類",
+    "cloudflarePageUrl": "ページの URL",
+    "cloudflareAll": "サイトマップとリンク",
+    "cloudflareSitemaps": "サイトマップのみ",
+    "cloudflareLinks": "リンクのみ",
+    "cloudflareCredentialHelp": "Browser Run の編集権限を持つ Cloudflare アカウントと API トークン",
+    "cloudflareRenderHelp": "ブラウザーでコンテンツを読み込むサイトで有効にします。ブラウザーの使用時間に料金がかかる場合があります。",
+    "cloudflareLimitHelp": "無料アカウントは 1 回につき最大 100 ページです。上限に達すると削除の照合を行いません。",
+    "cloudflareCacheHelp": "全件照合では常に最新のコンテンツを取得します。",
+    "cloudflareIncludeHelp": "1 行に 1 パターン。* はパスの 1 区間内、** は区間をまたいで一致します。",
+    "cloudflareExcludeHelp": "除外パターンが優先されます。",
+    "sqlHost": "ホスト",
+    "sqlPort": "ポート",
+    "sqlDatabase": "データベース",
+    "sqlPassword": "パスワード",
+    "sqlTLSMode": "TLS モード",
+    "sqlCA": "CA 証明書（PEM）",
+    "sqlPath": "サーバー上のファイルパス",
+    "sqlTLSDisable": "無効",
+    "sqlTLSVerify": "証明書とホスト名を検証",
+    "emailName": "メール",
+    "imapDescription": "パスワードまたはアプリパスワードで接続するメールアカウント",
+    "imapSecurity": "接続のセキュリティ",
+    "imapConnectionTimeout": "接続タイムアウト（秒）",
+    "imapCommandTimeout": "コマンドタイムアウト（秒）",
+    "emailFolders": "メールフォルダー",
+    "emailExcludeFolders": "除外するメールフォルダー",
+    "emailStripQuotes": "返信で引用された履歴を除去",
+    "emailBodyLimit": "デコード後の本文サイズ上限（バイト）",
+    "emailBodyHelp": "添付ファイルは一覧のみ取り込み、ダウンロードしません。本文が上限を超えた場合はヘッダーと警告を保持します。",
+    "emailSubject": "件名",
+    "emailFrom": "差出人",
+    "emailTo": "宛先",
+    "emailCc": "Cc",
+    "emailDate": "メールの日付",
+    "emailAttachments": "添付ファイルあり",
+    "emailFoldersHelp": "完全スキャンが成功すると、見つからなくなった論理メールを削除します。既定のフォルダーは INBOX とサーバーが指定する送信済みフォルダーです。",
+    "notionPages": "ページ",
+    "notionPagesHelp": "「参照」で共有済みのページを選択するか、1 行に 1 つのページ ID を入力してください。",
+    "notionIncludeSubpages": "子ページを含める",
+    "notionIncludeSubpagesHelp": "子ページとその内容を同期します。",
+    "notionMaxDepth": "最大探索深度",
+    "notionDepthHelp": "ルートページの深さは 0、直下の子ページは 1 です。既定値：3。",
+    "remoteFTPDescription": "FTP または TLS 暗号化 FTPS によるリモートファイル同期",
+    "remoteSFTPDescription": "パスワードまたは秘密鍵認証で SSH 経由のファイルを同期",
+    "remoteFTPPortHelp": "既定のポート：21（FTP / 明示的 FTPS）、990（暗黙的 FTPS）。",
+    "remoteExplicitTLS": "明示的 TLS",
+    "remoteImplicitTLS": "暗黙的 TLS",
+    "remotePlainFTP": "暗号化なし（通常の FTP）",
+    "remotePrivateKey": "SSH 秘密鍵",
+    "remotePassphrase": "秘密鍵のパスフレーズ",
+    "remoteHostKey": "SSH ホスト鍵のフィンガープリント",
+    "remoteHostKeyHelp": "サーバー管理者が提供した SHA256 フィンガープリントを入力してください。ホスト鍵が異なる場合は接続を拒否します。",
+    "remoteCACert": "TLS CA 証明書（PEM）",
+    "remoteCAHelp": "プライベート FTPS サーバー用の任意の CA 証明書。サーバー証明書とホスト名は常に検証されます。",
+    "gitDescription": "HTTP(S) または SSH リポジトリ用の Git 認証",
+    "gitPassword": "パスワード / アクセストークン",
+    "gitHostKeyHelp": "SSH では必須です。サーバー管理者が提供した SHA256 フィンガープリントを使用します。",
+    "gitRepository": "リポジトリ URL",
+    "gitRepositoryHelp": "HTTP(S)、ssh://、git@host:path に対応。公開 HTTP(S) リポジトリでは認証情報は不要です。",
+    "gitRefType": "参照の種類",
+    "gitBranch": "ブランチ",
+    "gitTag": "タグ",
+    "gitLatestTag": "最新のセマンティックバージョンタグ",
+    "gitCommit": "コミット SHA",
+    "gitRef": "ブランチ / タグ / コミット",
+    "gitRefHelp": "空欄で既定のブランチを使用します。タグ移動時は追従します。コミット指定には完全な SHA が必要です。取得深度は常に 1 です。",
+    "gitTagPattern": "タグパターン",
+    "gitTagHelp": "最新のセマンティックバージョンタグでのみ使用します。例：v*。既定値は * です。",
+    "gitKeepCache": "ローカル Git キャッシュを保持",
+    "gitCacheSize": "Git キャッシュの上限（MiB）",
+    "gitCacheHelp": "上限に達した古いキャッシュは再構築します。スナップショットが上限を超えると処理を失敗とし、欠落項目を削除しません。",
+    "gitFileSize": "Git ファイルの上限（MiB）",
+    "gitFileHelp": "任意の取り込み上限で、全体の上限を超えられません。フィルターで Git Pack の取得量は減りません。LFS ポインターとサブモジュールはスキップします。"
+  },
+  "proxy": {
+    "title": "プロキシ",
+    "global": "全体設定を使う",
+    "types": {
+      "default": "環境変数を使う",
+      "none": "プロキシを使わない",
+      "http": "HTTP",
+      "https": "HTTPS",
+      "socks5": "SOCKS5"
+    },
+    "defaultHelp": "サーバーの環境変数で指定されたプロキシ設定を使います。",
+    "address": "アドレス",
+    "username": "ユーザー名（任意）",
+    "password": "パスワード（任意）",
+    "invalidAddress": "プロキシのアドレスを host:port 形式で入力してください。ポート番号は 1～65535 です。"
+  },
+  "cloudflare": {
+    "crawlProgress": "サイトのクロール",
+    "jobId": "ジョブ ID",
+    "phase": "段階",
+    "pages": "完了ページ数 / 総ページ数",
+    "browserSeconds": "ブラウザー使用量（秒）",
+    "previewNotice": "プレビューでは実際に Cloudflare でクロールし、アカウントの利用枠を消費します。Hindsight への書き込みは行いません。",
+    "phases": {
+      "submitting": "クロールを送信中",
+      "running": "クロール待機中",
+      "completed": "結果を取り込み中",
+      "consumed": "完了",
+      "failed": "失敗",
+      "cancelled": "キャンセル済み",
+      "superseded": "別の実行で再開",
+      "cancel_failed": "失敗"
+    }
+  },
+  "sql": {
+    "mode": "ドキュメントモード",
+    "rows": "1 行につき 1 ドキュメント",
+    "query": "クエリ全体で 1 ドキュメント",
+    "rowsHint": "必須：一意かつ空でない __id と、空でないテキスト __content。テキスト __context は任意です。他の列は無視されます。",
+    "queryHint": "全結果を columns と rows を持つ 1 つの JSON ドキュメントにします。列と行の順序を保持し、空の結果も保存します。",
+    "queryLabel": "SQL クエリ",
+    "limits": "SELECT または WITH の 1 文のみ。同期上限：10 万行、合計 16 MiB、1 ドキュメント 4 MiB、300 秒。",
+    "preview": "サンプルをプレビュー",
+    "previewHint": "30 秒以内に最大 100 行 / 4 MiB を読み取ります。書き込みや削除の判定は行いません。サンプルの成功は全 ID の一意性を保証しません。保存済みタスクの Dry-run はクエリ全体を実行します。",
+    "columns": "列",
+    "truncated": "プレビュー上限に達したため、サンプルを切り詰めました。",
+    "empty": "サンプルに行がありません。",
+    "context": "コンテキスト"
+  },
+  "postProcessing": {
+    "enabled": "後処理を有効にする",
+    "enabledHelp": "新規または変更されたドキュメントは、保存前にこのパイプラインで処理されます。",
+    "disabledHelp": "ドキュメントはそのまま保存されます。",
+    "reretainHint": "実行内容を変更すると、次回の実行で一致するすべてのドキュメントが Hindsight に再送信されます。",
+    "codeNotUsed": "UI モードでは下のステップが実行されます。コードはステップに戻せません。コードは保持されますが、コードモードでのみ実行されます。",
+    "empty": "ステップはまだありません。ステップを追加して内容を変換します。",
+    "stepsLabel": "後処理ステップ",
+    "addStep": "ステップを追加",
+    "convertToCode": "コードに変換",
+    "convertTitle": "コードを生成されたコードで置き換えますか？",
+    "convertDescription": "現在のコードは、これらのステップから生成されたコードに置き換えられます。コードはステップに戻せません。",
+    "codeHelp": "process(context, input) を定義します。input はドキュメントのテキスト、ファイルの場合は ArrayBuffer です。保存する文字列またはバイナリを返すか、null を返してドキュメントをスキップします。fetch() が使えます。",
+    "codeLabel": "後処理コード",
+    "shortcuts": "{{format}} でコードを整形 · {{suggest}} で候補を表示",
+    "stepEnabled": "ステップを有効化",
+    "moveUp": "上へ移動",
+    "moveDown": "下へ移動",
+    "removeStep": "ステップを削除",
+    "addParam": "パラメーターを追加",
+    "addHeader": "ヘッダーを追加",
+    "addField": "フィールドを追加",
+    "mode": {
+      "label": "編集モード",
+      "ui": "UI",
+      "code": "コード"
+    },
+    "errors": {
+      "positive": "正の数を指定してください",
+      "regex": "無効な正規表現です",
+      "invalid": "強調表示された後処理の設定を修正してください"
+    },
+    "side": {
+      "both": "両端",
+      "start": "先頭",
+      "end": "末尾"
+    },
+    "case": {
+      "lower": "小文字",
+      "upper": "大文字"
+    },
+    "separator": {
+      "none": "なし",
+      "space": "スペース",
+      "newline": "改行",
+      "blank": "空行"
+    },
+    "bodyType": {
+      "none": "なし",
+      "input": "ドキュメント",
+      "json": "JSON",
+      "form": "フォーム",
+      "text": "テキスト"
+    },
+    "responseMode": {
+      "text": "レスポンスのテキストを使用",
+      "json": "JSON の値を使用",
+      "binary": "レスポンスをファイルとして使用",
+      "ignore": "レスポンスを無視（ドキュメントを維持）"
+    },
+    "fields": {
+      "pattern": "パターン",
+      "replacement": "置換後",
+      "regex": "正規表現",
+      "ignoreCase": "大文字小文字を区別しない",
+      "invert_remove_lines": "一致する行のみ残す",
+      "invert_skip": "一致しない場合にスキップ",
+      "side": "位置",
+      "characters": "文字",
+      "text": "テキスト",
+      "separator": "区切り",
+      "maxLength": "最大長",
+      "suffix": "接尾辞",
+      "url": "URL",
+      "method": "メソッド",
+      "query": "クエリパラメーター",
+      "headers": "ヘッダー",
+      "body": "ボディ",
+      "response": "レスポンス",
+      "responsePath": "JSON パス"
+    },
+    "placeholders": {
+      "pattern": "検索するテキスト"
+    },
+    "help": {
+      "replacementRegex": "$1、$2… でキャプチャグループを挿入できます。",
+      "characters": "空欄の場合は空白を削除します。",
+      "template": "プレースホルダー：{{list}}",
+      "bodyInput": "ドキュメントをリクエストボディとして送信します（ファイルは生のバイト）。",
+      "bodyJson": "プレースホルダーは JSON 文字列用にエスケープされます。例：{{example}}",
+      "responsePath": "レスポンス内のドット区切りパス（例：choices.0.message.content）。空欄の場合はレスポンス全体を使用します。"
+    },
+    "steps": {
+      "replace": {
+        "title": "置換",
+        "description": "テキストを検索して置換します（正規表現も可）。"
+      },
+      "trim": {
+        "title": "トリム",
+        "description": "先頭と末尾の空白や文字を削除します。"
+      },
+      "collapse_whitespace": {
+        "title": "空白をまとめる",
+        "description": "連続するスペースや空行をまとめます。"
+      },
+      "strip_html": {
+        "title": "HTML を除去",
+        "description": "HTML タグを削除し、一般的なエンティティをデコードします。"
+      },
+      "remove_lines": {
+        "title": "行を削除",
+        "description": "パターンに一致する行を削除します。"
+      },
+      "prepend": {
+        "title": "先頭に追加",
+        "description": "ドキュメントの前にテキストを追加します。"
+      },
+      "append": {
+        "title": "末尾に追加",
+        "description": "ドキュメントの後にテキストを追加します。"
+      },
+      "truncate": {
+        "title": "切り詰め",
+        "description": "ドキュメントを最大文字数に制限します。"
+      },
+      "case": {
+        "title": "大文字・小文字変換",
+        "description": "テキストを小文字または大文字に変換します。"
+      },
+      "skip": {
+        "title": "ドキュメントをスキップ",
+        "description": "パターンに一致するドキュメントは保存しません。"
+      },
+      "http": {
+        "title": "HTTP リクエスト",
+        "description": "ドキュメントを HTTP エンドポイントに送信し、レスポンスを使用します。"
+      },
+      "unstructured": {
+        "title": "Unstructured",
+        "description": "HTTP 経由でドキュメントを Unstructured に送り、抽出されたテキストを使用します。"
+      },
+      "kreuzberg": {
+        "title": "Kreuzberg",
+        "description": "HTTP 経由でドキュメントを Kreuzberg に送り、抽出されたテキストを使用します。"
+      },
+      "docling": {
+        "title": "Docling",
+        "description": "HTTP 経由でドキュメントを Docling に送り、抽出されたテキストを使用します。"
+      },
+      "mineru": {
+        "title": "MinerU",
+        "description": "ドキュメントを MinerU に送り、解析完了後に返された Markdown を使用します。"
+      }
+    },
+    "test": {
+      "open": "パイプラインをテスト",
+      "title": "テスト",
+      "description": "現在の未保存のパイプラインをサンプルテキストで実行します。HTTP ステップと fetch() は実際にリクエストを送信します。",
+      "input": "サンプル入力",
+      "itemName": "アイテム名",
+      "run": "実行",
+      "binaryOutput": "バイナリ出力（{{bytes}} バイト）",
+      "skipped": "このドキュメントはスキップされます。",
+      "context": "コンテキスト",
+      "logs": "コンソール",
+      "outputType": {
+        "text": "テキスト",
+        "binary": "バイナリ",
+        "skip": "スキップ",
+        "error": "エラー"
+      }
+    },
+    "extraction": {
+      "apiMode": "API モード",
+      "self_hosted": "セルフホスト（V1）",
+      "cloud": "MinerU クラウド",
+      "apiKey": "API キー",
+      "outputFormat": "出力形式"
+    }
+  },
+  "notion": {
+    "sourceMode": "ソースモード",
+    "database": "データベース",
+    "pages": "ページ",
+    "unlimited": "無制限",
+    "depthError": "0 から 2147483647 までの整数を入力してください。",
+    "searchPages": "ページを検索…",
+    "searchPagesHelp": "共有済みのページをタイトルで検索します。",
+    "chooseDepth": "深さを選択",
+    "depthInputHelp": "数値または Unlimited（無制限）を入力してください。ルートページの深さは 0、直下の子ページは 1 です。"
+  }
+}

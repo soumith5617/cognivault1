@@ -1,0 +1,1216 @@
+{
+  "inlineMultimodal": {
+    "title": "Konten multimodal tertanam",
+    "description": "Sertakan media yang disematkan dalam catatan. Saat ini, gambar dari Notion dan SiYuan didukung.",
+    "enabled": "Proses media tertanam",
+    "policyHelp": "Gambar hanya disertakan jika media tertanam dan opsi Gambar pada kebijakan jenis file sama-sama diaktifkan.",
+    "active": "Gambar tertanam akan disertakan.",
+    "inactive": "Catatan akan disinkronkan sebagai teks. Untuk menyertakan gambar, aktifkan media tertanam dan opsi Gambar."
+  },
+  "app": {
+    "name": "Hindsight Ingestion",
+    "tagline": "Sinkronkan sumber data dengan memori Hindsight",
+    "version": "v{{version}}",
+    "authDisabled": "Autentikasi dinonaktifkan"
+  },
+  "language": {
+    "label": "Bahasa"
+  },
+  "nav": {
+    "dashboard": "Dasbor",
+    "tasks": "Tugas",
+    "runs": "Eksekusi",
+    "credentials": "Kredensial",
+    "settings": "Pengaturan",
+    "open": "Buka navigasi",
+    "title": "Navigasi",
+    "description": "Navigasi utama"
+  },
+  "theme": {
+    "toggle": "Ubah tema",
+    "light": "Terang",
+    "dark": "Gelap",
+    "system": "Sistem"
+  },
+  "common": {
+    "actions": "Tindakan",
+    "backTo": "Kembali ke {{page}}",
+    "cancel": "Batalkan",
+    "close": "Tutup",
+    "confirm": "Konfirmasikan",
+    "commandPaletteTitle": "Palet perintah",
+    "commandPaletteDescription": "Cari perintah atau tindakan…",
+    "copied": "Disalin ke papan klip",
+    "copy": "Salin",
+    "copyFailed": "Gagal menyalin ke papan klip",
+    "create": "Buat",
+    "delete": "Hapus",
+    "edit": "Sunting",
+    "false": "Tidak",
+    "true": "Ya",
+    "loadFailed": "Gagal memuat data",
+    "loading": "Memuat…",
+    "moreActions": "Tindakan lainnya",
+    "new": "Baru",
+    "next": "Halaman berikutnya",
+    "previous": "Halaman sebelumnya",
+    "none": "Tidak ada",
+    "pageOf": "Halaman {{page}} dari {{pages}}",
+    "refresh": "Segarkan",
+    "retry": "Coba lagi",
+    "save": "Simpan",
+    "saveChanges": "Simpan perubahan",
+    "select": "Pilih…",
+    "viewAll": "Lihat semua"
+  },
+  "validation": {
+    "required": "Bidang ini wajib diisi",
+    "number": "Harus berupa angka",
+    "integer": "Harus bilangan bulat",
+    "min1": "Minimal harus 1",
+    "url": "Harus berupa URL yang valid",
+    "tooLong": "Teks terlalu panjang",
+    "list": "Masukkan daftar yang valid"
+  },
+  "runStatus": {
+    "pending": "Tertunda",
+    "running": "Sedang berlangsung",
+    "waiting_operations": "Menunggu operasi",
+    "succeeded": "Berhasil",
+    "failed": "Gagal",
+    "interrupted": "Terganggu",
+    "cancelled": "Dibatalkan",
+    "waiting_source": "Menunggu perayapan"
+  },
+  "credentialStatus": {
+    "active": "Aktif",
+    "reauth_required": "Diperlukan sambungan ulang",
+    "pending_oauth": "Menunggu OAuth",
+    "error": "Kesalahan"
+  },
+  "chips": {
+    "placeholder": "Ketik dan tekan Enter",
+    "duplicate": "“{{value}}” sudah ditambahkan",
+    "remove": "Hapus {{value}}",
+    "automatic": "Ditambahkan secara otomatis"
+  },
+  "kv": {
+    "key": "Kunci",
+    "value": "Nilai",
+    "add": "Tambahkan",
+    "remove": "Hapus baris"
+  },
+  "secret": {
+    "keepHint": "Kunci rahasia saat ini disamarkan. Biarkan tidak berubah untuk mempertahankan, atau masukkan nilai baru untuk memperbarui.",
+    "clear": "Hapus nilai yang disimpan",
+    "show": "Tampilkan rahasia",
+    "hide": "Sembunyikan rahasia"
+  },
+  "headers": {
+    "title": "Header kustom",
+    "help": "Dikirim bersama setiap permintaan ke penyedia ini. Header autentikasi konektor memiliki prioritas lebih tinggi.",
+    "mode": "Mode editor",
+    "ui": "Formulir",
+    "json": "JSON",
+    "name": "Nama tajuk",
+    "value": "Nilai",
+    "valuePlaceholder": "Nilai tajuk",
+    "add": "Tambahkan tajuk",
+    "empty": "Belum ada header kustom yang dikonfigurasi",
+    "maskHint": "Nilai yang tersimpan ditampilkan sebagai {{mask}}; pertahankan masker agar nilainya tidak berubah.",
+    "errors": {
+      "duplicate": "Nama header duplikat \"{{name}}\" (nama tidak peka huruf besar-kecil)",
+      "invalidJson": "JSON tidak valid: {{detail}}",
+      "notObject": "JSON harus berupa objek seperti {\"Header\": \"Value\"}",
+      "nonString": "Nilai \"{{name}}\" harus berupa string",
+      "emptyName": "Nama header tidak boleh kosong"
+    }
+  },
+  "browse": {
+    "searchSources": "Cari sumber data…",
+    "searchList": "Filter daftar ini…",
+    "searchSourcesHelp": "Cari judul sumber data yang dibagikan dengan koneksi ini.",
+    "searchListHelp": "Filter daftar saat ini berdasarkan nama, jalur, atau ID.",
+    "clearSearch": "Hapus pencarian",
+    "loadMore": "Muat lebih banyak",
+    "noResults": "Tidak ada item yang cocok",
+    "button": "Jelajahi…",
+    "title": "Jelajahi",
+    "titleFor": "Pilih {{label}}",
+    "description": "Jelajahi folder dan pilih item yang ingin disinkronkan.",
+    "breadcrumbs": "Lokasi",
+    "root": "Direktori utama",
+    "empty": "Tidak ada item",
+    "hint": "Pilih item atau klik panah untuk membuka folder",
+    "open": "Buka {{name}}",
+    "select": "Pilih",
+    "selected": "Dipilih",
+    "kinds": {
+      "folder": "Folder",
+      "file": "Berkas",
+      "data_source": "Sumber data",
+      "notebook": "Buku catatan",
+      "bucket": "Bucket",
+      "bank": "Bank memori",
+      "drive": "Drive",
+      "site": "Situs"
+    },
+    "memoryBanks": "Bank memori",
+    "drives": "Drive",
+    "buckets": "Bucket",
+    "dataSources": "Sumber data",
+    "notebooks": "Buku catatan"
+  },
+  "capabilities": {
+    "incremental": {
+      "polling_inventory": "Inventaris dengan pembaruan game aktif",
+      "conditional_inventory": "Inventaris bersyarat",
+      "high_water_mark": "Kursor waktu perubahan",
+      "delta_token": "Token delta",
+      "sync_token": "Token sinkronisasi",
+      "inventory": "Perbedaan inventaris"
+    },
+    "deletion": {
+      "full_reconcile": "Menghapus saat rekonsiliasi penuh",
+      "scan_generation": "Menghapus melalui pemindaian",
+      "delta": "Menghapus melalui delta"
+    },
+    "files": "File",
+    "oauth": "OAuth",
+    "advancedFilter": "Penyaring lanjutan"
+  },
+  "credentials": {
+    "title": "Kredensial",
+    "description": "Kredensial yang dapat digunakan kembali untuk sumber data dan tujuan Hindsight.",
+    "new": "Kredensial baru",
+    "createTitle": "Kredensial baru",
+    "createDescription": "Pilih penyedia dan konfigurasikan detail koneksi.",
+    "editTitle": "Edit kredensial",
+    "editDescription": "Kunci rahasia yang tersimpan disamarkan. Biarkan tidak berubah untuk mempertahankan nilai yang ada.",
+    "createInline": "Buat kredensial baru",
+    "namePlaceholder": "misalnya {{type}} — Kantor",
+    "pick": "Pilih kredensial",
+    "noneOfType": "Belum ada kredensial {{type}}",
+    "notActiveWarning": "Kredensial ini saat ini berstatus “{{status}}”. Eksekusi dapat gagal hingga masalah diselesaikan.",
+    "oauthHint": "Setelah menyimpan, klik Hubungkan untuk menyelesaikan otorisasi akses dengan penyedia.",
+    "usedByCount_one": "{{count}} tugas",
+    "usedByCount_other": "{{count}} tugas",
+    "fields": {
+      "type": "Penyedia",
+      "name": "Nama"
+    },
+    "columns": {
+      "name": "Nama",
+      "type": "Jenis",
+      "status": "Status",
+      "usedBy": "Digunakan oleh",
+      "oauth": "OAuth"
+    },
+    "actions": {
+      "test": "Uji koneksi",
+      "connect": "Hubungkan",
+      "reconnect": "Hubungkan kembali",
+      "refresh": "Perbarui token"
+    },
+    "empty": {
+      "title": "Belum ada kredensial",
+      "description": "Tambahkan kredensial untuk sumber data dan satu untuk instans Hindsight Anda untuk membuat tugas."
+    },
+    "test": {
+      "ok": "{{name}}: Koneksi berhasil",
+      "failed": "{{name}}: Koneksi gagal"
+    },
+    "oauth": {
+      "success": "OAuth berhasil terhubung",
+      "error": "Koneksi OAuth gagal",
+      "startFailed": "Tidak dapat memulai OAuth",
+      "connected": "Terhubung",
+      "notConnected": "Tidak terhubung",
+      "tokenRefresh": "Pembaruan token {{when}}"
+    },
+    "toast": {
+      "created": "Kredensial dibuat",
+      "updated": "Kredensial diperbarui",
+      "deleted": "Kredensial dihapus",
+      "deleteFailed": "Tidak dapat menghapus kredensial",
+      "inUse": "Kredensial sedang digunakan",
+      "refreshed": "Token diperbarui",
+      "refreshFailed": "Tidak dapat memperbarui token"
+    },
+    "delete": {
+      "title": "Hapus “{{name}}”?",
+      "description": "Tindakan ini secara permanen menghapus kredensial dan rahasia yang tersimpan.",
+      "inUse_one": "Kredensial ini digunakan oleh {{count}} tugas. Hapus tugas atau ubah kredensialnya terlebih dahulu.",
+      "inUse_other": "Kredensial ini digunakan oleh {{count}} tugas. Hapus tugas atau ubah kredensialnya terlebih dahulu."
+    }
+  },
+  "filters": {
+    "add": "Tambah filter",
+    "remove": "Hapus filter",
+    "where": "Dimana",
+    "and": "Dan",
+    "field": "Bidang",
+    "operator": "Operator",
+    "mode": "Mode filter",
+    "simple": "Sederhana",
+    "advanced": "Lanjutan",
+    "advancedQuery": "Kueri",
+    "advancedHint": "Sintaks kueri asli penyedia data.",
+    "driveHint": "Sintaks kueri Google Drive, misalnya mimeType = 'application/pdf' and modifiedTime > '2024-01-01T00:00:00'. File di sampah selalu dikecualikan.",
+    "noFields": "Sumber ini tidak mendukung filter.",
+    "selectValues": "Pilih nilai…",
+    "valuePlaceholder": "Nilai",
+    "valuesPlaceholder": "Ketik nilai dan tekan Enter",
+    "empty": {
+      "title": "Tanpa filter",
+      "description": "Semua konten dalam cakupan sumber yang dipilih akan disinkronkan."
+    },
+    "operators": {
+      "equals": "=",
+      "notEquals": "≠",
+      "contains": "berisi",
+      "in": "adalah salah satu dari",
+      "notIn": "tidak ada satupun",
+      "greaterThan": ">",
+      "lessThan": "<",
+      "notContains": "tidak mengandung",
+      "startsWith": "diawali dengan",
+      "endsWith": "diakhiri dengan",
+      "regex": "cocok dengan regex",
+      "exists": "ada",
+      "notExists": "tidak ada",
+      "containsAny": "mengandung salah satu dari",
+      "containsAll": "mengandung semua",
+      "geq": "≥",
+      "leq": "≤"
+    },
+    "errors": {
+      "field": "Pilih bidang yang valid",
+      "operator": "Operator tidak didukung untuk bidang ini",
+      "value": "Masukkan nilai",
+      "valueList": "Tambahkan setidaknya satu nilai",
+      "number": "Harus berupa angka",
+      "emptyGroup": "Tambahkan kondisi atau hapus grup ini",
+      "depth": "Batas kedalaman grup terlampaui",
+      "date": "Masukkan tanggal dan waktu yang valid"
+    },
+    "or": "Atau",
+    "match": "Pencocokan kondisi",
+    "matchAll": "Penuhi semua (AND)",
+    "matchAny": "Penuhi salah satu (OR)",
+    "addGroup": "Tambah grup",
+    "removeGroup": "Hapus grup",
+    "combineHint": "Kondisi ini menyaring lebih lanjut hasil kueri di atas.",
+    "regexHint": "Sintaks Go/RE2. Gunakan (?i) untuk mengabaikan huruf besar dan kecil."
+  },
+  "filePolicy": {
+    "plainText": "Teks biasa",
+    "documents": "Dokumen",
+    "images": "Gambar",
+    "audios": "Audio",
+    "globalPreview": "Kebijakan global saat ini (ubah di Pengaturan):",
+    "mode": {
+      "global": "Gunakan pengaturan global",
+      "globalHelp": "Menggunakan jenis berkas yang dikonfigurasi di Pengaturan.",
+      "override": "Kustom",
+      "overrideHelp": "Tentukan jenis berkas khusus untuk tugas ini saja."
+    }
+  },
+  "source": {
+    "type": "Jenis sumber",
+    "credential": "Kredensial sumber",
+    "pickTypeFirst": "Pilih jenis sumber terlebih dahulu.",
+    "pickCredentialFirst": "Pilih kredensial terlebih dahulu",
+    "anonymous": "Anonim (repositori publik)"
+  },
+  "destination": {
+    "credential": "Kredensial Hindsight",
+    "bank": "Bank memori",
+    "bankPlaceholder": "ID bank",
+    "browseBanks": "Pilih bank memori",
+    "pickCredentialFirst": "Pilih kredensial Hindsight terlebih dahulu.",
+    "locked": "Pengaturan tujuan dikunci setelah eksekusi pertama yang berhasil. Untuk menyinkronkan ke tujuan lain, duplikasi tugas ini.",
+    "lockNotice": "Tujuannya menjadi hanya-baca setelah proses pertama berhasil."
+  },
+  "retain": {
+    "label": "Strategi retensi (Retain strategy)",
+    "bankDefault": "Strategi bawaan bank memori",
+    "bankDefaultNamed": "Strategi bawaan bank memori ({{name}})",
+    "help": "Menentukan cara Hindsight memproses dan mempertahankan konten yang diserap. Kosongkan untuk menggunakan default bank memori.",
+    "freeTextPlaceholder": "Biarkan kosong untuk menggunakan setelan bawaan bank memori",
+    "pickDestinationFirst": "Pilih kredensial tujuan dan bank memori untuk memuat strategi yang tersedia.",
+    "loadFailed": "Tidak dapat memuat strategi dari Hindsight; masukkan nama strategi secara manual."
+  },
+  "tags": {
+    "custom": "Tag khusus",
+    "help": "Tag penyerapan, sumber, dan tugas ditambahkan secara otomatis ke setiap dokumen.",
+    "placeholder": "tim:alfa",
+    "newTaskId": "<baru>"
+  },
+  "metadata": {
+    "add": "Tambahkan bidang",
+    "empty": "Tidak ada metadata khusus",
+    "reservedHint": "Kunci yang dimulai dengan _ingestion_ dicadangkan untuk bidang asal sistem.",
+    "errors": {
+      "emptyKey": "Kunci diperlukan",
+      "reserved": "Kunci yang dimulai dengan _ingestion_ sudah dipesan",
+      "duplicate": "Kunci duplikat"
+    }
+  },
+  "schedule": {
+    "cron": "Ekspresi Cron",
+    "cronHelp": "Cron standar dengan 5 kolom: menit, jam, tanggal, bulan, hari dalam minggu",
+    "timezone": "Zona waktu",
+    "selectTimezone": "Pilih zona waktu",
+    "searchTimezone": "Cari zona waktu…",
+    "noTimezone": "Tidak ada zona waktu yang ditemukan",
+    "suggested": "Disarankan",
+    "allTimezones": "Semua zona waktu",
+    "nextRuns": "Eksekusi berikutnya",
+    "manualOnly": "Hanya manual",
+    "manualHelp": "Biarkan kosong untuk menjalankan tugas hanya secara manual.",
+    "invalid": "Jadwal tidak valid",
+    "previewUnavailable": "Pratinjau tidak tersedia",
+    "presets": {
+      "manualOnly": "Hanya manual",
+      "every15m": "Setiap 15 menit",
+      "everyHour": "Setiap jam",
+      "every6h": "Setiap 6 jam",
+      "daily3": "Setiap hari 03:00",
+      "weeklyMon8": "Senin 08:00"
+    }
+  },
+  "tasks": {
+    "title": "Tugas",
+    "description": "Setiap tugas menyinkronkan satu sumber ke satu bank memori Hindsight, secara manual atau sesuai jadwal.",
+    "new": "Tugas baru",
+    "neverRun": "Belum pernah dijalankan",
+    "reconcileRequired": "Sinkronisasi penuh diperlukan",
+    "itemCount_one": "{{count}} item",
+    "itemCount_other": "{{count}} item",
+    "columns": {
+      "enabled": "Aktif",
+      "name": "Nama",
+      "source": "Sumber",
+      "destination": "Tujuan",
+      "schedule": "Jadwal",
+      "lastRun": "Eksekusi terakhir",
+      "nextRun": "Eksekusi berikutnya",
+      "status": "Status"
+    },
+    "status": {
+      "idle": "Siaga",
+      "disabled": "Nonaktif",
+      "reconcilePending": "Menunggu sinkronisasi penuh"
+    },
+    "actions": {
+      "runAll": "Jalankan semua",
+      "runNow": "Jalankan sekarang",
+      "fullReconcile": "Rekonsiliasi penuh (Reconcile)",
+      "fullReingest": "Ingest ulang penuh (Re-ingest)",
+      "cancel": "Batalkan eksekusi",
+      "enable": "Aktifkan",
+      "disable": "Nonaktifkan",
+      "viewRuns": "Lihat riwayat eksekusi",
+      "dryRun": "Uji coba (Dry-run)",
+      "deleteDocuments": "Hapus dokumen"
+    },
+    "empty": {
+      "title": "Belum ada tugas",
+      "description": "Buat tugas untuk mulai menyinkronkan sumber ke Hindsight."
+    },
+    "runAll": {
+      "result": "{{started}} dimulai · {{failed}} gagal · {{skipped}} sudah berjalan"
+    },
+    "trigger": {
+      "run": {
+        "success": "Eksekusi dimulai"
+      },
+      "fullReconcile": {
+        "success": "Sinkronisasi penuh dimulai"
+      },
+      "fullReingest": {
+        "success": "Impor ulang semua konten dimulai"
+      },
+      "alreadyRunning": "Tugas sudah berjalan",
+      "failed": "Tidak dapat memulai eksekusi"
+    },
+    "cancel": {
+      "success": "Pembatalan diminta",
+      "notRunning": "Tugas tidak berjalan",
+      "failed": "Tidak dapat membatalkan eksekusi"
+    },
+    "toast": {
+      "enabled": "Tugas diaktifkan",
+      "disabled": "Tugas dinonaktifkan",
+      "updateFailed": "Tidak dapat memperbarui tugas",
+      "deleted": "Tugas dihapus",
+      "deleteFailed": "Tidak dapat menghapus tugas",
+      "deleteRunning": "Tugas sedang memproses. Coba lagi setelah operasi saat ini selesai."
+    },
+    "delete": {
+      "title": "Hapus “{{name}}”?",
+      "description": "Menghapus tugas, riwayat eksekusi, dan status sinkronisasi. Secara default, dokumen di Hindsight tetap disimpan.",
+      "alsoDeleteDocuments": "Hapus juga dokumen di Hindsight",
+      "documentsHelp": "Jika dipilih, dokumen berlabel tugas ini beserta memori terkait juga akan dihapus dari Hindsight."
+    },
+    "reingest": {
+      "title": "Impor ulang semua konten untuk “{{name}}”?",
+      "description": "Semua konten yang memenuhi kriteria akan dikirim ulang ke Hindsight, termasuk konten yang tidak berubah. Proses ini bisa memakan waktu lama dan menggunakan sumber daya pemrosesan tambahan."
+    },
+    "clearDocuments": {
+      "progress": {
+        "label": "Progres penghapusan dokumen",
+        "preparing": "Menyiapkan penghapusan…",
+        "deleting": "Menghapus dokumen…",
+        "finalizing": "Menyelesaikan pembersihan…",
+        "count": "{{completed}} / {{total}} diproses · {{deleted}} dihapus",
+        "eta": "Perkiraan waktu tersisa: {{time}}",
+        "estimating": "Menghitung perkiraan…",
+        "unavailable": "Progres sementara tidak tersedia. Penghapusan masih berlangsung."
+      },
+      "title": "Hapus dokumen untuk “{{name}}”?",
+      "description": "Menghapus dokumen berlabel tugas ini beserta memori terkait dari Hindsight. Tugas akan dijeda. Konten sumber tidak terpengaruh.",
+      "success": "{{count}} dokumen dihapus",
+      "failed": "Tidak dapat menghapus dokumen",
+      "success_one": "{{count}} dokumen dihapus",
+      "success_other": "{{count}} dokumen dihapus"
+    }
+  },
+  "taskEditor": {
+    "newTitle": "Tugas baru",
+    "create": "Buat tugas",
+    "namePlaceholder": "misalnya Notion → Pribadi",
+    "enabledHelp": "Tugas yang dinonaktifkan tetap mempertahankan status sinkronisasinya tetapi tidak dijadwalkan.",
+    "notFound": "Tugas tidak ditemukan",
+    "nextRun": "Jadwal berikutnya: {{when}}",
+    "itemCount_one": "{{count}} item disinkronkan",
+    "itemCount_other": "{{count}} item disinkronkan",
+    "recentRuns": "Eksekusi terbaru",
+    "saveBeforeRun": "Simpan perubahan Anda sebelum dijalankan",
+    "saveError": "Tidak dapat menyimpan tugas",
+    "unsaved": "Perubahan yang belum disimpan",
+    "saved": "Semua perubahan disimpan",
+    "fields": {
+      "name": "Nama",
+      "enabled": "Diaktifkan"
+    },
+    "hints": {
+      "sourceReset": "Mengubah kredensial sumber atau lokasi akar akan menyetel ulang kursor inkremental dan memicu pemindaian dasar penuh.",
+      "sourceTypeLocked": "Jenis sumber data tidak dapat diubah setelah dibuat. Buat tugas baru jika ingin menggunakan jenis lain.",
+      "filtersReconcile": "Mengubah filter menjadwalkan rekonsiliasi penuh; item yang tidak cocok lagi akan dihapus dari Hindsight.",
+      "filesReconcile": "Mengubah jenis berkas memicu rekonsiliasi penuh; berkas yang dikecualikan akan dihapus dari Hindsight.",
+      "policyRevision": "Mengubah strategi retensi, tag, atau metadata akan menyinkronkan ulang semua item yang cocok pada eksekusi berikutnya."
+    },
+    "sections": {
+      "general": {
+        "title": "Umum",
+        "description": "Nama dan aktivasi."
+      },
+      "source": {
+        "title": "Sumber",
+        "description": "Dari mana konten dibaca."
+      },
+      "filters": {
+        "title": "Filter",
+        "description": "Batasi item mana yang disinkronkan."
+      },
+      "destination": {
+        "title": "Tujuan",
+        "description": "Bank memori Hindsight yang menerima konten."
+      },
+      "retain": {
+        "title": "Strategi pemrosesan",
+        "description": "Bagaimana Hindsight memproses konten."
+      },
+      "observations": {
+        "title": "Cakupan observasi",
+        "description": ""
+      },
+      "files": {
+        "title": "Jenis berkas",
+        "description": "Pilih jenis file yang akan disinkronkan."
+      },
+      "inline": {
+        "title": "Konten multimodal tertanam",
+        "description": "Media yang disematkan dalam catatan."
+      },
+      "tags": {
+        "title": "Tag",
+        "description": "Tag yang dilampirkan pada setiap dokumen."
+      },
+      "metadata": {
+        "title": "Metadata",
+        "description": "Metadata kunci/nilai yang dilampirkan pada setiap dokumen."
+      },
+      "schedule": {
+        "title": "Jadwal",
+        "description": "Atur waktu eksekusi otomatis tugas."
+      },
+      "postprocess": {
+        "title": "Pascaproses",
+        "description": "Ubah konten dokumen sebelum disimpan ke Hindsight."
+      }
+    },
+    "toast": {
+      "created": "Tugas dibuat",
+      "updated": "Tugas disimpan",
+      "saveFailed": "Tidak dapat menyimpan tugas",
+      "conflict": "Konflik"
+    }
+  },
+  "runs": {
+    "title": "Riwayat eksekusi",
+    "description": "Riwayat eksekusi semua tugas.",
+    "notStarted": "Belum dimulai",
+    "total_one": "{{formatted}} eksekusi",
+    "total_other": "{{formatted}} eksekusi",
+    "columns": {
+      "task": "Tugas",
+      "status": "Status",
+      "trigger": "Pemicu",
+      "mode": "Mode eksekusi",
+      "started": "Waktu mulai",
+      "duration": "Durasi",
+      "counters": "Hasil sinkronisasi"
+    },
+    "trigger": {
+      "scheduled": "Dijadwalkan",
+      "manual": "Manual"
+    },
+    "mode": {
+      "incremental": "Inkremental",
+      "full": "Penuh",
+      "reingest": "Impor ulang semua"
+    },
+    "counters": {
+      "discoveredCount": "Dipindai",
+      "createdCount": "Dibuat",
+      "updatedCount": "Diperbarui",
+      "deletedCount": "Dihapus",
+      "unchangedCount": "Tidak berubah",
+      "skippedCount": "Dilewati",
+      "failedCount": "Gagal"
+    },
+    "filters": {
+      "status": "Saring berdasarkan status",
+      "task": "Filter berdasarkan tugas",
+      "allStatuses": "Semua status",
+      "allTasks": "Semua tugas",
+      "clear": "Hapus filter"
+    },
+    "empty": {
+      "title": "Belum ada eksekusi",
+      "description": "Riwayat akan muncul di sini setelah tugas dijalankan sesuai jadwal atau secara manual.",
+      "filteredTitle": "Tidak ada eksekusi yang cocok",
+      "filteredDescription": "Coba status atau tugas lain.",
+      "taskTitle": "Belum ada eksekusi",
+      "taskDescription": "Pilih “Jalankan sekarang” untuk memulai sinkronisasi pertama."
+    }
+  },
+  "runDetail": {
+    "notFound": "Eksekusi tidak ditemukan",
+    "error": "Kesalahan eksekusi",
+    "scheduledFor": "Dijadwalkan untuk",
+    "finished": "Selesai",
+    "inProgress": "Sedang berlangsung",
+    "cursorBefore": "Kursor sebelumnya",
+    "cursorAfter": "Kursor setelahnya",
+    "noCursor": "tidak ada",
+    "operations": "Operasi Hindsight",
+    "noOperations": "Tidak ada operasi asinkron dalam eksekusi ini.",
+    "log": "Log",
+    "noLog": "Belum ada entri log.",
+    "opColumns": {
+      "remoteId": "ID jarak jauh",
+      "type": "Jenis",
+      "status": "Status",
+      "retries": "Percobaan ulang",
+      "created": "Dibuat",
+      "updated": "Diperbarui"
+    }
+  },
+  "dashboard": {
+    "title": "Dasbor",
+    "description": "Ikhtisar aktivitas sinkronisasi.",
+    "stats": {
+      "enabledTasks": "Tugas yang diaktifkan",
+      "ofTotal": "dari total {{total}}",
+      "running": "Sedang berlangsung",
+      "runs24h_one": "{{count}} eksekusi dalam 24 jam terakhir",
+      "runs24h_other": "{{count}} eksekusi dalam 24 jam terakhir",
+      "items": "Item disinkronkan",
+      "itemsSub": "di semua tugas",
+      "failures24h": "Kegagalan (24 jam)",
+      "needsAttention": "Perlu perhatian",
+      "allGood": "Semua normal"
+    },
+    "getStarted": {
+      "title": "Siapkan sinkronisasi pertama Anda",
+      "description": "Tambahkan kredensial untuk sumber dan Hindsight, lalu buat tugas.",
+      "credentials": "Tambahkan kredensial"
+    },
+    "reauth": {
+      "title": "Kredensial perlu dihubungkan kembali"
+    },
+    "running": {
+      "title": "Sedang berjalan",
+      "empty": "Tidak ada tugas yang sedang berjalan"
+    },
+    "nextRuns": {
+      "title": "Jadwal eksekusi berikutnya",
+      "empty": "Tidak ada eksekusi mendatang"
+    },
+    "failures": {
+      "title": "Kegagalan dalam 7 hari terakhir",
+      "empty": "Tidak ada kegagalan dalam 7 hari terakhir"
+    }
+  },
+  "observationScope": {
+    "title": "Cakupan observasi",
+    "rule": "Cakupan konsolidasi",
+    "learnMore": "Dokumentasi resmi",
+    "inherit": "Gunakan pengaturan global",
+    "inheritHelp": "Ikuti cakupan observasi yang ditetapkan dalam pengaturan global.",
+    "inheritedRule": "Aturan saat ini: {{rule}}.",
+    "rules": {
+      "combined": "Combined (bawaan)",
+      "shared": "Shared",
+      "per_tag": "Per Tag",
+      "all_combinations": "All Combinations",
+      "custom": "Custom"
+    },
+    "descriptions": {
+      "combined": "Melakukan satu kali konsolidasi dengan semua tag sekaligus. Observasi menjadi bagian dari kumpulan tag lengkap dan menghimpun pengetahuan khusus untuk kombinasi tersebut.",
+      "shared": "Mengonsolidasikan memori dengan tag berbeda ke dalam satu cakupan global tanpa tag. Cocok untuk menghimpun pengetahuan bersama lintas sesi tanpa memisahkannya berdasarkan tag sesi.",
+      "per_tag": "Mengonsolidasikan setiap tag secara terpisah. Setiap tag menghimpun observasi independen dari memori, tanpa membuat cakupan untuk kombinasi tag.",
+      "all_combinations": "Mengonsolidasikan setiap himpunan bagian tag yang tidak kosong, termasuk tag tunggal dan kombinasinya. Tiga tag menghasilkan tujuh cakupan dan tujuh proses konsolidasi.",
+      "custom": "Pilih kelompok tag yang ingin dikonsolidasikan. Setiap kelompok membentuk cakupan independen sehingga kombinasi yang tidak diperlukan tidak diproses."
+    },
+    "customHelp": "Tambahkan setidaknya satu tag ke setiap cakupan. Tag dinamis mengikuti tugas, sumber, atau kelompok sumber saat ini. Untuk cakupan global tanpa tag, pilih “Shared”.",
+    "dynamic": {
+      "task": "Tugas saat ini",
+      "source": "Sumber saat ini",
+      "source_group": "Kelompok sumber saat ini"
+    },
+    "group": "Cakupan {{number}}",
+    "removeGroup": "Hapus cakupan {{number}}",
+    "addGroup": "Tambah cakupan",
+    "addTag": "Tambah tag",
+    "searchTags": "Cari atau masukkan tag…",
+    "useTag": "Gunakan “{{tag}}”",
+    "emptyGroup": "Tambahkan setidaknya satu tag ke setiap cakupan.",
+    "exponentialWarning": "Jumlah cakupan bertambah secara eksponensial: n tag menghasilkan 2ⁿ − 1 cakupan per dokumen, sehingga waktu pemrosesan dan biaya meningkat.",
+    "fileLimitation": "Cakupan observasi berlaku untuk teks dan konten tersemat. Unggahan file menggunakan semua tag sekaligus.",
+    "tagsUnavailable": "Tag bank memori tidak dapat dimuat. Anda masih dapat memasukkan tag secara manual."
+  },
+  "settings": {
+    "title": "Pengaturan",
+    "description": "Perilaku sinkronisasi global.",
+    "units": {
+      "hours": "jam"
+    },
+    "sync": {
+      "title": "Sinkronisasi",
+      "description": "Berlaku untuk semua tugas.",
+      "incremental": "Sinkronisasi inkremental",
+      "incrementalHelp": "Gunakan pelacakan perubahan bawaan penyedia jika tersedia. Jika dinonaktifkan, setiap eksekusi memindai semua konten, tetapi konten yang tidak berubah tidak diunggah ulang.",
+      "reconcileInterval": "Interval sinkronisasi penuh",
+      "reconcileIntervalHelp": "Jika waktu sejak sinkronisasi penuh terakhir melebihi interval ini, pemindaian penuh akan dilakukan pada eksekusi berikutnya.",
+      "maxConcurrentTasks": "Jumlah maksimum tugas bersamaan",
+      "maxConcurrentTasksHelp": "Default: 4. Perubahan langsung berlaku. Mengubah batas tidak memengaruhi tugas yang sedang berjalan.",
+      "maxFileSize": "Ukuran file maksimal",
+      "maxFileSizeHelp": "File yang lebih besar dilewati."
+    },
+    "files": {
+      "title": "Jenis file global",
+      "description": "Jenis file default untuk tugas yang menggunakan pengaturan global. Konten yang dikecualikan akan dihapus dari Hindsight saat sinkronisasi penuh."
+    },
+    "oauth": {
+      "title": "OAuth",
+      "description": "Daftarkan URI pengalihan ini di pengaturan aplikasi Google Cloud dan Microsoft Entra (Azure) untuk menghubungkan Google Drive dan OneDrive.",
+      "redirectUri": "URI pengalihan"
+    },
+    "toast": {
+      "saved": "Pengaturan disimpan",
+      "failed": "Tidak dapat menyimpan setelan"
+    },
+    "timezone": {
+      "help": "Semua tugas menggunakan zona waktu ini. Nilai awal mengikuti TZ server, atau UTC jika TZ belum diatur.",
+      "invalid": "Pilih zona waktu yang valid."
+    }
+  },
+  "notFound": {
+    "title": "Halaman tidak ditemukan",
+    "description": "Halaman yang Anda cari tidak ada.",
+    "home": "Buka dasbor"
+  },
+  "dryRun": {
+    "title": "Uji coba: {{name}}",
+    "description": "Mensimulasikan pemindaian sumber penuh untuk tugas yang disimpan tanpa mengubah data di Hindsight. Tidak ada dokumen yang dikirim atau dihapus.",
+    "start": "Mulai simulasi",
+    "running": "Memindai…",
+    "complete_one": "{{count}} item sumber dipindai.",
+    "complete_other": "{{count}} item sumber dipindai.",
+    "incomplete_one": "Pemindaian belum selesai ({{count}} item). Item yang tidak ditemukan tidak akan ditandai untuk dihapus.",
+    "incomplete_other": "Pemindaian belum selesai ({{count}} item). Item yang tidak ditemukan tidak akan ditandai untuk dihapus.",
+    "truncated": "Menampilkan 100 item pertama. Jumlah total mencakup semua item.",
+    "file": "Item sumber",
+    "action": "Tindakan",
+    "reason": "Alasan",
+    "actions": {
+      "create": "Buat",
+      "update": "Perbarui",
+      "delete": "Hapus",
+      "unchanged": "Tidak berubah",
+      "skip": "Lewati",
+      "fail": "Gagal",
+      "release": "Lepas referensi tugas"
+    }
+  },
+  "providerCopy": {
+    "googlePeopleDescription": "Akun Google melalui OAuth",
+    "googlePeopleSetupHelp": "Aktifkan People API di proyek Google Cloud Anda. Gunakan akun Google yang sama saat menghubungkan kembali.",
+    "googlePeopleContactName": "Nama kontak",
+    "googlePeopleEmail": "Alamat email",
+    "googlePeoplePhone": "Nomor telepon",
+    "googlePeopleOrganization": "Organisasi",
+    "caldavDescription": "Kalender CalDAV untuk acara dan tugas",
+    "caldavServerHelp": "Gunakan URL layanan CalDAV, direktori kalender, atau kalender pada server tujuan akhir.",
+    "caldavURL": "URL kalender",
+    "caldavCalendarHelp": "Pilih satu kalender. Semua acara dan tugas yang tersedia dibaca; pemindaian lengkap menghapus dokumen yang sudah tidak ada.",
+    "caldavResponseSize": "Ukuran respons CalDAV maksimum (MiB)",
+    "deepwikiRepoName": "Nama repositori (peka huruf besar/kecil)",
+    "steamIncludeAchievements": "Sertakan detail pencapaian",
+    "steamIncludeAchievementsHelp": "Jika nonaktif, hanya jumlah dan progres pencapaian yang disertakan.",
+    "steamDescription": "Kunci Steam Web API untuk profil, game, dan pencapaian",
+    "steamApiKey": "Kunci Steam Web API",
+    "steamApiKeyHelp": "Buat kunci API pengguna di steamcommunity.com/dev/apikey. Daftar teman dan pencapaian privat mungkin tidak dapat diakses.",
+    "steamIdHelp": "ID numerik akun Steam. Menyinkronkan satu profil dan satu dokumen per game; pustaka kosong yang berhasil dikembalikan menghapus dokumen game yang ada.",
+    "steamLanguage": "Bahasa pencapaian",
+    "steamSyncHelp": "Sinkronisasi biasa memperbarui game aktif dan baru. Rekonsiliasi penuh memperbarui semua game, termasuk yang tidak aktif.",
+    "webcalDescription": "Langganan iCalendar untuk acara dan tugas",
+    "webcalURL": "URL langganan kalender",
+    "webcalURLHelp": "URL langganan disimpan terenkripsi. Alamat HTTP, HTTPS, dan webcal didukung.",
+    "webcalSize": "Ukuran kalender maksimum (MiB)",
+    "webcalSnapshotHelp": "Snapshot lengkap menghapus dokumen yang hilang, termasuk saat kalender kosong. Jendela langganan bergulir juga menghapus dokumen lama.",
+    "webcalComponents": "Jumlah komponen kalender maksimum",
+    "webcalSeriesHelp": "Saat menyaring seri menurut rentang waktu, sertakan batas yang tidak diketahui: awal tidak ada atau tidak melewati akhir rentang, dan akhir tidak ada atau tidak mendahului awal rentang.",
+    "webcalComponent": "Komponen kalender",
+    "webcalEvent": "Acara",
+    "webcalTodo": "Tugas",
+    "webcalRecurring": "Berulang",
+    "webcalStatus": "Status kalender",
+    "webcalLocation": "Lokasi",
+    "webcalCategories": "Kategori",
+    "webcalAttendees": "Peserta",
+    "webcalStart": "Waktu mulai asli",
+    "webcalEnd": "Waktu akhir asli",
+    "webcalDue": "Tenggat asli",
+    "webcalCompleted": "Waktu selesai",
+    "webcalSeriesStart": "Waktu paling awal dalam seri",
+    "webcalSeriesEnd": "Batas akhir seri",
+    "integrationToken": "Token integrasi",
+    "dataSource": "Sumber data",
+    "pageTitle": "Judul halaman",
+    "lastEdited": "Terakhir diedit",
+    "created": "Dibuat",
+    "oauthClientId": "ID klien OAuth",
+    "oauthClientSecret": "Rahasia klien OAuth",
+    "drive": "Drive",
+    "folder": "Folder",
+    "includeSubfolders": "Sertakan subfolder",
+    "exportGoogleDocs": "Ekspor Dokumen, Spreadsheet, dan Presentasi Google",
+    "fileName": "Nama file",
+    "path": "Lokasi",
+    "extension": "Ekstensi",
+    "mimeType": "Jenis MIME",
+    "fileType": "Jenis file",
+    "sizeBytes": "Ukuran (byte)",
+    "modified": "Diubah",
+    "rootDirectory": "Direktori root",
+    "rootFolder": "Folder root",
+    "serverUrl": "URL server",
+    "username": "Nama pengguna",
+    "passwordApp": "Kata sandi / kata sandi aplikasi",
+    "bearerToken": "Token Bearer",
+    "endpoint": "Endpoint",
+    "region": "Wilayah",
+    "accessKeyId": "ID kunci akses",
+    "secretAccessKey": "Kunci akses rahasia",
+    "sessionToken": "Token sesi",
+    "pathStyle": "Pengalamatan gaya jalur",
+    "baseUrl": "URL dasar",
+    "instanceId": "ID instans",
+    "apiToken": "Token API",
+    "notebook": "Notebook",
+    "pathPrefix": "Awalan jalur",
+    "bucket": "Bucket",
+    "prefix": "Awalan",
+    "applicationId": "ID aplikasi (klien)",
+    "clientSecret": "Rahasia klien",
+    "tenant": "Tenant",
+    "title": "Judul",
+    "updated": "Diubah",
+    "tags": "Tag",
+    "notionDescription": "Token integrasi internal Notion dengan akses baca ke sumber data dan halaman yang dibagikan",
+    "siYuanDescription": "Endpoint API kernel SiYuan dan token (Pengaturan → Tentang → Token API).",
+    "filesystemDescription": "Berkas lokal yang dapat diakses aplikasi.",
+    "googleDriveDescription": "Akun Google melalui OAuth dengan akses Drive hanya-baca.",
+    "oneDriveDescription": "Akun Microsoft atau Microsoft 365 melalui OAuth untuk mengakses OneDrive dan SharePoint.",
+    "s3Description": "Amazon S3 dan layanan yang kompatibel, seperti MinIO, Cloudflare R2, Backblaze B2, dan Wasabi.",
+    "webdavDescription": "Mendukung Nextcloud, ownCloud, Synology, Apache mod_dav, rclone serve, dan lainnya.",
+    "hindsightDescription": "Alamat API Hindsight yang menerima konten.",
+    "filesystemRootHelp": "Jalur absolut pada server aplikasi. Jika memakai Docker, gunakan jalur yang dipasang ke dalam kontainer.",
+    "filesystemFolderHelp": "Jalur relatif terhadap direktori root kredensial ini. Gunakan . untuk memilih root.",
+    "notionDataSourceHelp": "ID sumber data Notion (bukan ID basis data). Gunakan “Jelajahi” untuk memilih sumber data yang dibagikan ke integrasi ini.",
+    "siYuanInstanceHelp": "ID tetap untuk mengenali instans SiYuan ini. Jika dikosongkan, URL dasar akan digunakan.",
+    "s3EndpointHelp": "Kosongkan jika menggunakan AWS S3.",
+    "s3PathStyleHelp": "Diperlukan oleh sebagian besar server S3 yang dihosting sendiri, seperti MinIO.",
+    "s3PrefixHelp": "Hanya sertakan objek di bawah awalan kunci ini.",
+    "webdavTokenHelp": "Gunakan sebagai pengganti nama pengguna dan kata sandi jika server meminta token.",
+    "webdavRootHelp": "Jalur relatif terhadap URL server.",
+    "googleDriveHelp": "Kosongkan untuk menggunakan Drive Saya, atau pilih drive bersama.",
+    "wholeDriveHelp": "Kosongkan untuk menggunakan seluruh drive.",
+    "googleExportHelp": "Dokumen diekspor sebagai Markdown, spreadsheet sebagai CSV, dan presentasi sebagai PDF.",
+    "tenantHelp": "Masukkan common, organizations, consumers, atau ID tenant.",
+    "oneDriveHelp": "Kosongkan untuk menggunakan OneDrive pribadi Anda.",
+    "siYuanPathHelp": "Hanya sertakan dokumen dengan jalur yang dapat dibaca dan diawali awalan ini.",
+    "siYuanNotebookHelp": "Kosongkan untuk menyinkronkan semua notebook yang terbuka.",
+    "hindsightApiKeyHelp": "Dikirim sebagai token Bearer. Kosongkan jika instans tidak memerlukan autentikasi.",
+    "syncCollectionHelp": "Gunakan sync-collection (RFC 6578) jika didukung server.",
+    "fileSystem": "Sistem berkas",
+    "cloudflareAccountId": "ID akun",
+    "cloudflareWebsiteUrl": "URL situs web",
+    "cloudflareDiscovery": "Penemuan URL",
+    "cloudflareRender": "Rendering JavaScript",
+    "cloudflareLimit": "Maksimum halaman",
+    "cloudflareDepth": "Kedalaman tautan maksimum",
+    "cloudflareMaxAge": "Durasi cache (detik)",
+    "cloudflareExternal": "Sertakan situs eksternal",
+    "cloudflareSubdomains": "Sertakan subdomain",
+    "cloudflareInclude": "Pola URL yang disertakan",
+    "cloudflareExclude": "Pola URL yang dikecualikan",
+    "cloudflareSize": "Ukuran maksimum per halaman (MiB)",
+    "cloudflareWaitUntil": "Kondisi tunggu navigasi",
+    "cloudflareNavigationTimeout": "Batas waktu navigasi (ms)",
+    "cloudflareSelector": "Selektor CSS konten",
+    "cloudflareSelectorTimeout": "Batas waktu selektor (ms)",
+    "cloudflareVisible": "Tunggu konten terlihat",
+    "cloudflareExtraWait": "Waktu tunggu tambahan (ms)",
+    "cloudflareResources": "Jenis sumber daya yang diblokir",
+    "cloudflarePageUrl": "URL halaman",
+    "cloudflareAll": "Peta situs dan tautan",
+    "cloudflareSitemaps": "Hanya peta situs",
+    "cloudflareLinks": "Hanya tautan",
+    "cloudflareCredentialHelp": "Akun Cloudflare dan token API dengan izin edit Browser Run",
+    "cloudflareRenderHelp": "Aktifkan untuk situs yang memuat konten melalui browser. Waktu penggunaan browser dapat dikenakan biaya.",
+    "cloudflareLimitHelp": "Akun gratis dapat merayapi hingga 100 halaman per proses. Jika batas tercapai, penghapusan tidak disimpulkan.",
+    "cloudflareCacheHelp": "Rekonsiliasi penuh selalu mengambil konten terbaru.",
+    "cloudflareIncludeHelp": "Satu pola per baris. * cocok dalam satu segmen jalur; ** dapat melintasi beberapa segmen.",
+    "cloudflareExcludeHelp": "Pengecualian lebih diutamakan daripada penyertaan.",
+    "sqlHost": "Host",
+    "sqlPort": "Port",
+    "sqlDatabase": "Basis data",
+    "sqlPassword": "Kata sandi",
+    "sqlTLSMode": "Mode TLS",
+    "sqlCA": "Sertifikat CA (PEM)",
+    "sqlPath": "Jalur berkas di server",
+    "sqlTLSDisable": "Nonaktif",
+    "sqlTLSVerify": "Verifikasi sertifikat dan nama host",
+    "emailName": "Email",
+    "imapDescription": "Akun email dengan kata sandi atau sandi aplikasi",
+    "imapSecurity": "Keamanan koneksi",
+    "imapConnectionTimeout": "Batas waktu koneksi (detik)",
+    "imapCommandTimeout": "Batas waktu perintah (detik)",
+    "emailFolders": "Folder email",
+    "emailExcludeFolders": "Folder email yang dikecualikan",
+    "emailStripQuotes": "Hapus riwayat balasan yang dikutip",
+    "emailBodyLimit": "Ukuran maksimum isi setelah dekode (byte)",
+    "emailBodyHelp": "Lampiran hanya didaftarkan tanpa diunduh. Jika isi melebihi batas, header dan peringatan tetap disimpan.",
+    "emailSubject": "Subjek",
+    "emailFrom": "Dari",
+    "emailTo": "Kepada",
+    "emailCc": "Cc",
+    "emailDate": "Tanggal email",
+    "emailAttachments": "Memiliki lampiran",
+    "emailFoldersHelp": "Email logis yang hilang dihapus setelah pemindaian lengkap berhasil. Folder bawaan: INBOX dan folder Terkirim yang ditentukan server.",
+    "notionPages": "Halaman",
+    "notionPagesHelp": "Pilih halaman yang dibagikan melalui Telusuri, atau masukkan satu ID halaman per baris.",
+    "notionIncludeSubpages": "Sertakan subhalaman",
+    "notionIncludeSubpagesHelp": "Sinkronkan subhalaman beserta isinya.",
+    "notionMaxDepth": "Kedalaman penelusuran maksimum",
+    "notionDepthHelp": "Halaman akar memiliki kedalaman 0; anak langsungnya 1. Default: 3.",
+    "remoteFTPDescription": "Berkas jarak jauh melalui FTP atau FTPS terenkripsi TLS",
+    "remoteSFTPDescription": "Berkas jarak jauh melalui SSH dengan kata sandi atau kunci privat",
+    "remoteFTPPortHelp": "Port bawaan: 21 (FTP / FTPS eksplisit), 990 (FTPS implisit).",
+    "remoteExplicitTLS": "TLS eksplisit",
+    "remoteImplicitTLS": "TLS implisit",
+    "remotePlainFTP": "Tanpa enkripsi (FTP biasa)",
+    "remotePrivateKey": "Kunci privat SSH",
+    "remotePassphrase": "Frasa sandi kunci privat",
+    "remoteHostKey": "Sidik jari kunci host SSH",
+    "remoteHostKeyHelp": "Sidik jari SHA256 dari administrator server. Koneksi ditolak jika kunci host berbeda.",
+    "remoteCACert": "Sertifikat CA TLS (PEM)",
+    "remoteCAHelp": "Sertifikat CA opsional untuk server FTPS privat. Sertifikat dan nama host server selalu diverifikasi.",
+    "gitDescription": "Autentikasi Git untuk repositori HTTP(S) atau SSH",
+    "gitPassword": "Kata sandi / token akses",
+    "gitHostKeyHelp": "Wajib untuk SSH. Gunakan sidik jari SHA256 dari administrator server.",
+    "gitRepository": "URL repositori",
+    "gitRepositoryHelp": "Mendukung HTTP(S), ssh://, dan git@host:path. Repositori HTTP(S) publik tidak memerlukan kredensial.",
+    "gitRefType": "Jenis referensi",
+    "gitBranch": "Cabang",
+    "gitTag": "Tag",
+    "gitLatestTag": "Tag versi semantik terbaru",
+    "gitCommit": "SHA commit",
+    "gitRef": "Cabang / tag / commit",
+    "gitRefHelp": "Kosongkan untuk cabang bawaan. Tag yang dipindahkan akan diikuti; mode commit memerlukan SHA lengkap. Kedalaman unduhan selalu 1.",
+    "gitTagPattern": "Pola tag",
+    "gitTagHelp": "Hanya untuk tag versi semantik terbaru, misalnya v*. Bawaan: *.",
+    "gitKeepCache": "Simpan cache Git lokal",
+    "gitCacheSize": "Ukuran maksimum cache Git (MiB)",
+    "gitCacheHelp": "Cache lama dibuat ulang saat batas tercapai. Jika snapshot melebihi batas, tugas gagal tanpa menghapus dokumen yang hilang.",
+    "gitFileSize": "Ukuran maksimum berkas Git (MiB)",
+    "gitFileHelp": "Batas penyerapan opsional yang tidak melebihi batas global. Filter tidak mengurangi unduhan Git Pack. Penunjuk LFS dan submodul dilewati."
+  },
+  "proxy": {
+    "title": "Proksi",
+    "global": "Gunakan pengaturan global",
+    "types": {
+      "default": "Gunakan variabel lingkungan",
+      "none": "Tanpa proksi",
+      "http": "HTTP",
+      "https": "HTTPS",
+      "socks5": "SOCKS5"
+    },
+    "defaultHelp": "Menggunakan pengaturan proksi dari variabel lingkungan server.",
+    "address": "Alamat",
+    "username": "Nama pengguna (opsional)",
+    "password": "Kata sandi (opsional)",
+    "invalidAddress": "Masukkan alamat proksi dalam format host:port dengan port antara 1 dan 65535."
+  },
+  "cloudflare": {
+    "crawlProgress": "Perayapan situs web",
+    "jobId": "ID job",
+    "phase": "Tahap",
+    "pages": "Halaman selesai / total",
+    "browserSeconds": "Penggunaan browser (detik)",
+    "previewNotice": "Pratinjau menjalankan perayapan Cloudflare yang nyata dan memakai kuota akun. Tidak menulis ke Hindsight.",
+    "phases": {
+      "submitting": "Mengirim perayapan",
+      "running": "Menunggu perayapan",
+      "completed": "Mengimpor hasil",
+      "consumed": "Selesai",
+      "failed": "Gagal",
+      "cancelled": "Dibatalkan",
+      "superseded": "Dilanjutkan pada proses lain",
+      "cancel_failed": "Gagal"
+    }
+  },
+  "sql": {
+    "mode": "Mode dokumen",
+    "rows": "Satu dokumen per baris",
+    "query": "Seluruh kueri dalam satu dokumen",
+    "rowsHint": "Wajib: __id unik dan tidak kosong serta teks __content yang tidak kosong. Teks __context opsional. Kolom lainnya diabaikan.",
+    "queryHint": "Semua hasil menjadi satu dokumen JSON dengan columns dan rows. Urutan kolom dan baris dipertahankan, termasuk hasil kosong.",
+    "queryLabel": "Kueri SQL",
+    "limits": "Satu kueri SELECT atau WITH. Batas sinkronisasi: 100.000 baris, total 16 MiB, 4 MiB per dokumen, 300 detik.",
+    "preview": "Pratinjau sampel",
+    "previewHint": "Membaca hingga 100 baris / 4 MiB dalam 30 detik. Tanpa penulisan atau pemeriksaan penghapusan. Sampel yang valid tidak menjamin semua ID unik. Dry-run tugas tersimpan menjalankan seluruh kueri.",
+    "columns": "Kolom",
+    "truncated": "Sampel dipotong pada batas pratinjau.",
+    "empty": "Tidak ada baris dalam sampel.",
+    "context": "Konteks"
+  },
+  "postProcessing": {
+    "enabled": "Aktifkan pascaproses",
+    "enabledHelp": "Setiap dokumen baru atau yang berubah diproses oleh pipeline ini sebelum disimpan.",
+    "disabledHelp": "Dokumen disimpan apa adanya.",
+    "reretainHint": "Mengubah proses yang dijalankan akan mengirim ulang semua dokumen yang cocok ke Hindsight pada eksekusi berikutnya.",
+    "codeNotUsed": "Mode UI menjalankan langkah di bawah. Kode tidak dapat dikonversi kembali menjadi langkah; kode Anda disimpan tetapi hanya berjalan di mode Kode.",
+    "empty": "Belum ada langkah. Tambahkan langkah untuk mengubah konten dokumen.",
+    "stepsLabel": "Langkah pascaproses",
+    "addStep": "Tambah langkah",
+    "convertToCode": "Konversi ke kode",
+    "convertTitle": "Ganti kode dengan kode yang dihasilkan?",
+    "convertDescription": "Kode Anda saat ini akan diganti dengan kode yang dihasilkan dari langkah-langkah ini. Kode tidak dapat dikonversi kembali menjadi langkah.",
+    "codeHelp": "Definisikan process(context, input). input adalah teks dokumen, atau ArrayBuffer untuk file. Kembalikan string atau data biner untuk disimpan, atau null untuk melewati dokumen. fetch() tersedia.",
+    "codeLabel": "Kode pascaproses",
+    "shortcuts": "{{format}} memformat kode · {{suggest}} menampilkan saran",
+    "stepEnabled": "Langkah aktif",
+    "moveUp": "Pindah ke atas",
+    "moveDown": "Pindah ke bawah",
+    "removeStep": "Hapus langkah",
+    "addParam": "Tambah parameter",
+    "addHeader": "Tambah header",
+    "addField": "Tambah kolom",
+    "mode": {
+      "label": "Mode editor",
+      "ui": "UI",
+      "code": "Kode"
+    },
+    "errors": {
+      "positive": "Harus berupa angka positif",
+      "regex": "Ekspresi reguler tidak valid",
+      "invalid": "Perbaiki pengaturan pascaproses yang ditandai"
+    },
+    "side": {
+      "both": "Kedua ujung",
+      "start": "Awal",
+      "end": "Akhir"
+    },
+    "case": {
+      "lower": "huruf kecil",
+      "upper": "HURUF BESAR"
+    },
+    "separator": {
+      "none": "Tidak ada",
+      "space": "Spasi",
+      "newline": "Baris baru",
+      "blank": "Baris kosong"
+    },
+    "bodyType": {
+      "none": "Tidak ada",
+      "input": "Dokumen",
+      "json": "JSON",
+      "form": "Formulir",
+      "text": "Teks"
+    },
+    "responseMode": {
+      "text": "Gunakan teks respons",
+      "json": "Gunakan nilai JSON",
+      "binary": "Gunakan respons sebagai file",
+      "ignore": "Abaikan respons (pertahankan dokumen)"
+    },
+    "fields": {
+      "pattern": "Pola",
+      "replacement": "Ganti dengan",
+      "regex": "Ekspresi reguler",
+      "ignoreCase": "Abaikan huruf besar/kecil",
+      "invert_remove_lines": "Pertahankan hanya baris yang cocok",
+      "invert_skip": "Lewati jika tidak cocok",
+      "side": "Sisi",
+      "characters": "Karakter",
+      "text": "Teks",
+      "separator": "Pemisah",
+      "maxLength": "Panjang maksimum",
+      "suffix": "Akhiran",
+      "url": "URL",
+      "method": "Metode",
+      "query": "Parameter kueri",
+      "headers": "Header",
+      "body": "Body",
+      "response": "Respons",
+      "responsePath": "Jalur JSON"
+    },
+    "placeholders": {
+      "pattern": "Teks yang dicari"
+    },
+    "help": {
+      "replacementRegex": "Gunakan $1, $2… untuk menyisipkan grup tangkapan.",
+      "characters": "Biarkan kosong untuk memangkas spasi.",
+      "template": "Placeholder: {{list}}",
+      "bodyInput": "Mengirim dokumen sebagai body permintaan (byte mentah untuk file).",
+      "bodyJson": "Placeholder di-escape untuk string JSON, mis. {{example}}",
+      "responsePath": "Jalur bertitik di dalam respons, mis. choices.0.message.content. Biarkan kosong untuk seluruh respons."
+    },
+    "steps": {
+      "replace": {
+        "title": "Ganti",
+        "description": "Cari dan ganti teks, opsional dengan ekspresi reguler."
+      },
+      "trim": {
+        "title": "Pangkas",
+        "description": "Hapus spasi atau karakter di awal dan akhir."
+      },
+      "collapse_whitespace": {
+        "title": "Rapikan spasi",
+        "description": "Gabungkan spasi berulang dan baris kosong."
+      },
+      "strip_html": {
+        "title": "Hapus HTML",
+        "description": "Hapus tag HTML dan dekode entitas umum."
+      },
+      "remove_lines": {
+        "title": "Hapus baris",
+        "description": "Hapus baris yang cocok dengan pola."
+      },
+      "prepend": {
+        "title": "Tambah di awal",
+        "description": "Tambahkan teks sebelum dokumen."
+      },
+      "append": {
+        "title": "Tambah di akhir",
+        "description": "Tambahkan teks setelah dokumen."
+      },
+      "truncate": {
+        "title": "Potong",
+        "description": "Batasi dokumen hingga jumlah karakter maksimum."
+      },
+      "case": {
+        "title": "Ubah huruf",
+        "description": "Ubah teks menjadi huruf kecil atau besar."
+      },
+      "skip": {
+        "title": "Lewati dokumen",
+        "description": "Jangan simpan dokumen yang cocok dengan pola."
+      },
+      "http": {
+        "title": "Permintaan HTTP",
+        "description": "Kirim dokumen ke endpoint HTTP dan gunakan responsnya."
+      },
+      "unstructured": {
+        "title": "Unstructured",
+        "description": "Kirim dokumen ke Unstructured melalui HTTP dan gunakan teks hasil ekstraksi."
+      },
+      "kreuzberg": {
+        "title": "Kreuzberg",
+        "description": "Kirim dokumen ke Kreuzberg melalui HTTP dan gunakan teks hasil ekstraksi."
+      },
+      "docling": {
+        "title": "Docling",
+        "description": "Kirim dokumen ke Docling melalui HTTP dan gunakan teks hasil ekstraksi."
+      },
+      "mineru": {
+        "title": "MinerU",
+        "description": "Kirim dokumen ke MinerU, tunggu pemrosesan selesai, lalu gunakan Markdown yang dikembalikan."
+      }
+    },
+    "test": {
+      "open": "Uji pipeline",
+      "title": "Uji",
+      "description": "Menjalankan pipeline saat ini yang belum disimpan pada teks contoh. Langkah HTTP dan fetch() mengirim permintaan sungguhan.",
+      "input": "Input contoh",
+      "itemName": "Nama item",
+      "run": "Jalankan",
+      "binaryOutput": "Output biner ({{bytes}} byte)",
+      "skipped": "Dokumen akan dilewati.",
+      "context": "Konteks",
+      "logs": "Konsol",
+      "outputType": {
+        "text": "Teks",
+        "binary": "Biner",
+        "skip": "Dilewati",
+        "error": "Kesalahan"
+      }
+    },
+    "extraction": {
+      "apiMode": "Mode API",
+      "self_hosted": "Hosting mandiri (V1)",
+      "cloud": "MinerU Cloud",
+      "apiKey": "Kunci API",
+      "outputFormat": "Format keluaran"
+    }
+  },
+  "notion": {
+    "sourceMode": "Mode sumber",
+    "database": "Database",
+    "pages": "Halaman",
+    "unlimited": "Tak terbatas",
+    "depthError": "Masukkan bilangan bulat antara 0 dan 2147483647.",
+    "searchPages": "Cari halaman…",
+    "searchPagesHelp": "Cari halaman yang dibagikan berdasarkan judul.",
+    "chooseDepth": "Pilih kedalaman",
+    "depthInputHelp": "Masukkan angka atau Unlimited (tak terbatas). Halaman akar memiliki kedalaman 0; anak langsungnya 1."
+  }
+}

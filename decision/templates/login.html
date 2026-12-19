@@ -1,0 +1,26 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sign in &#183; CogniVault</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 10% 10%,#183353,transparent 65%),#0a1425;color:#edf6ff;min-height:100svh;display:grid;place-items:center;font:16px system-ui;padding:20px}
+main{width:min(100%,420px);padding:clamp(24px,5vw,42px);background:#122239;border:1px solid #314560;border-radius:22px;box-shadow:0 24px 80px #04091266}
+strong{letter-spacing:-.5px;font-size:21px}strong span{color:#65e7cf;font-size:28px}h1{margin:36px 0 6px;font-size:30px;letter-spacing:-1px}
+p{color:#b4c4d8;font-size:14px;margin:0 0 28px}label{display:block;font-size:14px;margin:18px 0 7px}
+input,button{width:100%;font:inherit;border-radius:10px;padding:13px;border:1px solid #3d526e;color:white;background:#0b192b}
+:focus-visible{outline:3px solid #69c5ff}button{cursor:pointer;background:#71ead3;color:#072729;font-weight:700;margin-top:24px;border:none}button:hover{background:#9cf6e3}#err{color:#ffb9b9;margin:14px 0 0}
+main{border-top:3px solid #62e2ca;background:linear-gradient(160deg,#182e48,#101d31)}
+#showPass{display:flex;gap:9px;align-items:center;color:#c6d6e8;cursor:pointer}
+#showPass input{width:auto;accent-color:#71ead3}
+#login button:disabled{opacity:.6}
+@media(max-width:500px){main{padding:24px}h1{font-size:26px}}
+</style><main><strong><span>&#9671;</span> CogniVault</strong><h1>Sign in</h1><p>Access your decision workspace.</p>
+<form id="login"><label for="user">Username</label><input id="user" autocomplete="username" required maxlength="48" autofocus>
+<label for="pw">Password</label><input type="password" id="pw" autocomplete="current-password" required maxlength="256">
+<label id="showPass"><input type="checkbox" onchange="document.getElementById('pw').type=this.checked?'text':'password'"> Show password</label><button>Sign in &#8594;</button><p id="err" role="alert"></p></form></main>
+<script>
+document.querySelector('form').onsubmit=async e=>{
+ e.preventDefault();const button=document.querySelector('button'),err=document.querySelector('#err');
+ button.disabled=true;err.textContent='';
+ try{const r=await fetch('/auth/login',{method:'POST',headers:{'Content-Type':'application/json','X-CV-Request':'1'},body:JSON.stringify({name:document.querySelector('#user').value.trim().toLowerCase(),password:document.querySelector('#pw').value})});
+ if(r.ok)location.replace('/');else err.textContent=r.status===429?'Too many attempts. Try again in five minutes.':'Check your username and password.'}
+ catch{err.textContent='Cannot reach CogniVault.'}finally{button.disabled=false}
+}
+</script></html>

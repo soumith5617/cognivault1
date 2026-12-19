@@ -1,0 +1,1216 @@
+{
+  "inlineMultimodal": {
+    "title": "Satır içi çok modlu içerik",
+    "description": "Notlara gömülü medyayı içerir. Şu anda Notion ve SiYuan görselleri desteklenmektedir.",
+    "enabled": "Gömülü medyayı işle",
+    "policyHelp": "Görsellerin eklenmesi için hem gömülü medya hem de dosya türü politikasındaki Görseller seçeneği etkin olmalıdır.",
+    "active": "Gömülü görseller eklenecek.",
+    "inactive": "Notlar metin olarak eşitlenir. Görselleri eklemek için gömülü medyayı ve Görseller seçeneğini etkinleştirin."
+  },
+  "app": {
+    "name": "Hindsight Ingestion",
+    "tagline": "Veri kaynaklarını Hindsight belleğiyle eşitleyin",
+    "version": "v{{version}}",
+    "authDisabled": "Kimlik doğrulama devre dışı"
+  },
+  "language": {
+    "label": "Dil"
+  },
+  "nav": {
+    "dashboard": "Kontrol Paneli",
+    "tasks": "Görevler",
+    "runs": "Çalıştırmalar",
+    "credentials": "Kimlik bilgileri",
+    "settings": "Ayarlar",
+    "open": "Gezinmeyi aç",
+    "title": "Navigasyon",
+    "description": "Ana gezinme"
+  },
+  "theme": {
+    "toggle": "Temayı değiştir",
+    "light": "Açık",
+    "dark": "Koyu",
+    "system": "Sistem"
+  },
+  "common": {
+    "actions": "Eylemler",
+    "backTo": "{{page}} sayfasına dön",
+    "cancel": "İptal",
+    "close": "Kapat",
+    "confirm": "Onayla",
+    "commandPaletteTitle": "Komut paleti",
+    "commandPaletteDescription": "Komut veya eylem ara…",
+    "copied": "Panoya kopyalandı",
+    "copy": "Kopyala",
+    "copyFailed": "Panoya kopyalanamadı",
+    "create": "Oluştur",
+    "delete": "Sil",
+    "edit": "Düzenle",
+    "false": "Hayır",
+    "true": "Evet",
+    "loadFailed": "Veriler yüklenemedi",
+    "loading": "Yükleniyor…",
+    "moreActions": "Diğer işlemler",
+    "new": "Yeni",
+    "next": "Sonraki sayfa",
+    "previous": "Önceki sayfa",
+    "none": "Yok",
+    "pageOf": "Sayfa {{page}} / {{pages}}",
+    "refresh": "Yenile",
+    "retry": "Yeniden dene",
+    "save": "Kaydet",
+    "saveChanges": "Değişiklikleri kaydet",
+    "select": "Seç…",
+    "viewAll": "Tümünü görüntüle"
+  },
+  "validation": {
+    "required": "Bu alan zorunludur",
+    "number": "Bir sayı olmalı",
+    "integer": "Tam sayı olmalı",
+    "min1": "En az 1 olmalı",
+    "url": "Geçerli bir URL olmalıdır",
+    "tooLong": "Çok uzun",
+    "list": "Geçerli bir liste girin"
+  },
+  "runStatus": {
+    "pending": "Beklemede",
+    "running": "Çalışıyor",
+    "waiting_operations": "Operasyonlar bekleniyor",
+    "succeeded": "Başarılı",
+    "failed": "Başarısız",
+    "interrupted": "Kesintiye uğradı",
+    "cancelled": "İptal edildi",
+    "waiting_source": "Tarama bekleniyor"
+  },
+  "credentialStatus": {
+    "active": "Aktif",
+    "reauth_required": "Yeniden bağlanma gerekli",
+    "pending_oauth": "OAuth bekleniyor",
+    "error": "Hata"
+  },
+  "chips": {
+    "placeholder": "Yazın ve Enter'a basın",
+    "duplicate": "“{{value}}” zaten eklendi",
+    "remove": "Kaldır: {{value}}",
+    "automatic": "Otomatik olarak eklendi"
+  },
+  "kv": {
+    "key": "Anahtar",
+    "value": "Değer",
+    "add": "Ekle",
+    "remove": "Satırı kaldır"
+  },
+  "secret": {
+    "keepHint": "Mevcut gizli anahtar maskelenmiştir. Korumak için değiştirmeyin veya güncellemek için yeni bir değer girin.",
+    "clear": "Saklanan değeri temizle",
+    "show": "Gizli değeri göster",
+    "hide": "Gizli değeri gizle"
+  },
+  "headers": {
+    "title": "Özel üstbilgiler (Headers)",
+    "help": "Bu sağlayıcıya yapılan her istekle birlikte gönderilir. Bağlayıcı kimlik doğrulama üstbilgileri önceliklidir.",
+    "mode": "Editör modu",
+    "ui": "Form",
+    "json": "JSON",
+    "name": "Başlık adı",
+    "value": "Değer",
+    "valuePlaceholder": "Başlık değeri",
+    "add": "Başlık ekle",
+    "empty": "Özel üstbilgi yapılandırılmadı",
+    "maskHint": "Kaydedilen değerler {{mask}} olarak gösterilir; değiştirmemek için maskeyi koruyun.",
+    "errors": {
+      "duplicate": "Yinelenen başlık adı \"{{name}}\" (adlar büyük/küçük harfe duyarlı değildir)",
+      "invalidJson": "Geçersiz JSON: {{detail}}",
+      "notObject": "JSON, {\"Header\": \"Value\"} gibi bir nesne olmalıdır",
+      "nonString": "\"{{name}}\" değeri bir dize olmalıdır",
+      "emptyName": "Başlık adı boş olamaz"
+    }
+  },
+  "browse": {
+    "searchSources": "Veri kaynaklarını ara…",
+    "searchList": "Bu listede ara…",
+    "searchSourcesHelp": "Bu bağlantıyla paylaşılan veri kaynaklarını başlığa göre arayın.",
+    "searchListHelp": "Geçerli listeyi ada, yola veya kimliğe göre filtreleyin.",
+    "clearSearch": "Aramayı temizle",
+    "loadMore": "Daha fazla yükle",
+    "noResults": "Eşleşen öğe yok",
+    "button": "Göz at…",
+    "title": "Göz at",
+    "titleFor": "Seçim: {{label}}",
+    "description": "Klasörler arasında gezinin ve eşitlenecek öğeyi seçin.",
+    "breadcrumbs": "Konum",
+    "root": "Kök",
+    "empty": "Öğe bulunamadı",
+    "hint": "Bir öğe seçin veya klasörü açmak için oka tıklayın",
+    "open": "Aç: {{name}}",
+    "select": "Seç",
+    "selected": "Seçildi",
+    "kinds": {
+      "folder": "Klasör",
+      "file": "Dosya",
+      "data_source": "Veri kaynağı",
+      "notebook": "Defter",
+      "bucket": "Bucket",
+      "bank": "Bellek bankası",
+      "drive": "Sürücü",
+      "site": "Site"
+    },
+    "memoryBanks": "Bellek bankaları",
+    "drives": "Sürücüler",
+    "buckets": "Depolama kovaları",
+    "dataSources": "Veri kaynakları",
+    "notebooks": "Not defterleri"
+  },
+  "capabilities": {
+    "incremental": {
+      "polling_inventory": "Etkin oyun güncellemeleriyle oyun envanteri",
+      "conditional_inventory": "Koşullu envanter",
+      "high_water_mark": "Değişiklik zamanı imleci",
+      "delta_token": "Delta belirteci",
+      "sync_token": "Eşitleme belirteci",
+      "inventory": "Envanter farkı"
+    },
+    "deletion": {
+      "full_reconcile": "Tam eşitleme sırasında siler",
+      "scan_generation": "Tarama yoluyla siler",
+      "delta": "Delta yoluyla siler"
+    },
+    "files": "Dosyalar",
+    "oauth": "OAuth",
+    "advancedFilter": "Gelişmiş filtre"
+  },
+  "credentials": {
+    "title": "Kimlik bilgileri",
+    "description": "Kaynaklar ve Hindsight hedefleri için yeniden kullanılabilir bağlantı bilgileri.",
+    "new": "Yeni kimlik bilgisi",
+    "createTitle": "Yeni kimlik bilgisi",
+    "createDescription": "Bir sağlayıcı seçin ve bağlantı ayrıntılarını yapılandırın.",
+    "editTitle": "Kimlik bilgisini düzenle",
+    "editDescription": "Kayıtlı gizli anahtarlar maskelenir. Mevcut değerleri korumak için değiştirmeyin.",
+    "createInline": "Yeni bir kimlik bilgisi oluştur",
+    "namePlaceholder": "ör. {{type}} — İş",
+    "pick": "Bir kimlik bilgisi seçin",
+    "noneOfType": "Henüz {{type}} kimlik bilgisi yok",
+    "notActiveWarning": "Bu kimlik bilgisi şu anda “{{status}}” durumunda. Çözülene kadar çalıştırmalar başarısız olabilir.",
+    "oauthHint": "Kaydettikten sonra sağlayıcı yetkilendirmesini tamamlamak için Bağlan'a tıklayın.",
+    "usedByCount_one": "{{count}} görev",
+    "usedByCount_other": "{{count}} görev",
+    "fields": {
+      "type": "Sağlayıcı",
+      "name": "İsim"
+    },
+    "columns": {
+      "name": "İsim",
+      "type": "Tür",
+      "status": "Durum",
+      "usedBy": "Kullanan",
+      "oauth": "OAuth"
+    },
+    "actions": {
+      "test": "Bağlantıyı test et",
+      "connect": "Bağlan",
+      "reconnect": "Yeniden bağlan",
+      "refresh": "Belirteci yenile"
+    },
+    "empty": {
+      "title": "Henüz kimlik bilgisi yok",
+      "description": "Bir görev oluşturmak için bir kaynak ve bir Hindsight kimlik bilgisi ekleyin."
+    },
+    "test": {
+      "ok": "{{name}}: Bağlantı başarılı",
+      "failed": "{{name}}: Bağlantı başarısız"
+    },
+    "oauth": {
+      "success": "OAuth başarıyla bağlandı",
+      "error": "OAuth bağlantısı başarısız oldu",
+      "startFailed": "OAuth başlatılamadı",
+      "connected": "Bağlı",
+      "notConnected": "Bağlı değil",
+      "tokenRefresh": "Belirteç yenileme {{when}}"
+    },
+    "toast": {
+      "created": "Kimlik bilgisi oluşturuldu",
+      "updated": "Kimlik bilgileri güncellendi",
+      "deleted": "Kimlik bilgisi silindi",
+      "deleteFailed": "Kimlik bilgisi silinemedi",
+      "inUse": "Kimlik bilgisi kullanılıyor",
+      "refreshed": "Belirteç yenilendi",
+      "refreshFailed": "Belirteç yenilenemedi"
+    },
+    "delete": {
+      "title": "“{{name}}” silinsin mi?",
+      "description": "Bu, kimlik bilgilerini ve saklanan sırlarını kalıcı olarak kaldırır.",
+      "inUse_one": "Bu kimlik bilgisi {{count}} görevde kullanılıyor. Önce görevi silin veya kullandığı kimlik bilgisini değiştirin.",
+      "inUse_other": "Bu kimlik bilgisi {{count}} görevde kullanılıyor. Önce görevleri silin veya kullandıkları kimlik bilgisini değiştirin."
+    }
+  },
+  "filters": {
+    "add": "Filtre ekle",
+    "remove": "Filtreyi kaldır",
+    "where": "Nerede",
+    "and": "Ve",
+    "field": "Alan",
+    "operator": "Operatör",
+    "mode": "Filtre modu",
+    "simple": "Basit",
+    "advanced": "Gelişmiş",
+    "advancedQuery": "Sorgu",
+    "advancedHint": "Sağlayıcının yerel sorgu sözdizimi.",
+    "driveHint": "Google Drive sorgu sözdizimi. Örnek: mimeType = 'application/pdf' and modifiedTime > '2024-01-01T00:00:00'. Çöp kutusundaki dosyalar her zaman hariç tutulur.",
+    "noFields": "Bu kaynak filtreleri desteklemiyor.",
+    "selectValues": "Değerleri seç…",
+    "valuePlaceholder": "Değer",
+    "valuesPlaceholder": "Bir değer yazın ve Enter'a basın",
+    "empty": {
+      "title": "Filtre yok",
+      "description": "Seçilen kaynak kapsamındaki tüm içerik eşitlenecektir."
+    },
+    "operators": {
+      "equals": "=",
+      "notEquals": "≠",
+      "contains": "içerir",
+      "in": "herhangi biri",
+      "notIn": "hiçbiri değil",
+      "greaterThan": ">",
+      "lessThan": "<",
+      "notContains": "içermez",
+      "startsWith": "ile başlar",
+      "endsWith": "ile biter",
+      "regex": "regex ile eşleşir",
+      "exists": "mevcut",
+      "notExists": "mevcut değil",
+      "containsAny": "herhangi birini içerir",
+      "containsAll": "tümünü içerir",
+      "geq": "≥",
+      "leq": "≤"
+    },
+    "errors": {
+      "field": "Geçerli bir alan seçin",
+      "operator": "Operatör bu alan için desteklenmiyor",
+      "value": "Bir değer girin",
+      "valueList": "En az bir değer ekleyin",
+      "number": "Bir sayı olmalı",
+      "emptyGroup": "Bir koşul ekleyin veya bu grubu kaldırın",
+      "depth": "En fazla iç içe grup derinliği aşıldı",
+      "date": "Geçerli bir tarih ve saat girin"
+    },
+    "or": "Veya",
+    "match": "Koşul eşleştirme",
+    "matchAll": "Tümünü karşıla (AND)",
+    "matchAny": "Herhangi birini karşıla (OR)",
+    "addGroup": "Grup ekle",
+    "removeGroup": "Grubu kaldır",
+    "combineHint": "Bu koşullar yukarıdaki sorgunun sonuçlarını daha da filtreler.",
+    "regexHint": "Go/RE2 sözdizimi. Büyük/küçük harfi yok saymak için (?i) kullanın."
+  },
+  "filePolicy": {
+    "plainText": "Düz metin",
+    "documents": "Belgeler",
+    "images": "Görseller",
+    "audios": "Ses",
+    "globalPreview": "Mevcut genel politika (bunu Ayarlar'dan değiştirin):",
+    "mode": {
+      "global": "Genel ayarları kullan",
+      "globalHelp": "Ayarlar bölümünde yapılandırılan dosya türlerini kullanır.",
+      "override": "Özel",
+      "overrideHelp": "Yalnızca bu görev için geçerli dosya türlerini belirleyin."
+    }
+  },
+  "source": {
+    "type": "Kaynak türü",
+    "credential": "Kaynak kimlik bilgisi",
+    "pickTypeFirst": "Önce bir kaynak türü seçin.",
+    "pickCredentialFirst": "Önce bir kimlik bilgisi seçin",
+    "anonymous": "Anonim (herkese açık depo)"
+  },
+  "destination": {
+    "credential": "Hindsight kimlik bilgisi",
+    "bank": "Bellek bankası",
+    "bankPlaceholder": "Bellek bankası kimliği",
+    "browseBanks": "Bellek bankası seçin",
+    "pickCredentialFirst": "Önce Hindsight kimlik bilgilerini seçin.",
+    "locked": "İlk başarılı çalıştırmanın ardından hedef ayarları kilitlenir. Farklı bir hedefe eşitlemek için bu görevi kopyalayın.",
+    "lockNotice": "Hedef, ilk başarılı çalıştırmanın ardından salt okunur hale gelir."
+  },
+  "retain": {
+    "label": "Saklama stratejisi (Retain strategy)",
+    "bankDefault": "Bellek bankasının varsayılan stratejisi",
+    "bankDefaultNamed": "Bellek bankasının varsayılan stratejisi ({{name}})",
+    "help": "Hindsight'ın aktarılan içerikleri nasıl işleyeceğini ve saklayacağını belirler. Bellek bankası varsayılanı için boş bırakın.",
+    "freeTextPlaceholder": "Bellek alanı varsayılanını kullanmak için boş bırakın",
+    "pickDestinationFirst": "Kullanılabilir stratejileri yüklemek için önce hedef kimlik bilgilerini ve bellek bankasını seçin.",
+    "loadFailed": "Hindsight'dan stratejiler yüklenemedi; manuel olarak bir strateji adı girin."
+  },
+  "tags": {
+    "custom": "Özel etiketler",
+    "help": "Besleme, kaynak ve görev etiketleri her belgeye otomatik olarak eklenir.",
+    "placeholder": "takım:alfa",
+    "newTaskId": "<yeni>"
+  },
+  "metadata": {
+    "add": "Alan ekle",
+    "empty": "Özel meta veri yok",
+    "reservedHint": "_ingestion_ ile başlayan anahtarlar sistem kaynak alanları için ayrılmıştır.",
+    "errors": {
+      "emptyKey": "Anahtar gerekli",
+      "reserved": "_ingestion_ ile başlayan anahtarlar ayrılmıştır",
+      "duplicate": "Yinelenen anahtar"
+    }
+  },
+  "schedule": {
+    "cron": "Cron ifadesi",
+    "cronHelp": "Standart 5 alanlı Cron: dakika, saat, ayın günü, ay, haftanın günü",
+    "timezone": "Saat dilimi",
+    "selectTimezone": "Saat dilimini seçin",
+    "searchTimezone": "Saat dilimlerini arayın…",
+    "noTimezone": "Saat dilimi bulunamadı",
+    "suggested": "Önerilen",
+    "allTimezones": "Tüm saat dilimleri",
+    "nextRuns": "Sonraki çalıştırmalar",
+    "manualOnly": "Yalnızca manuel",
+    "manualHelp": "Yalnızca manuel çalıştırmak için boş bırakın.",
+    "invalid": "Geçersiz zamanlama",
+    "previewUnavailable": "Önizleme kullanılamıyor",
+    "presets": {
+      "manualOnly": "Yalnızca manuel",
+      "every15m": "Her 15 dakikada bir",
+      "everyHour": "Her saat",
+      "every6h": "Her 6 saatte bir",
+      "daily3": "Günlük 03:00",
+      "weeklyMon8": "Pazartesi 08:00"
+    }
+  },
+  "tasks": {
+    "title": "Görevler",
+    "description": "Her görev, bir kaynağı bir Hindsight bellek bankasıyla manuel olarak veya zamanlamaya göre eşitler.",
+    "new": "Yeni görev",
+    "neverRun": "Henüz çalıştırılmadı",
+    "reconcileRequired": "Tam eşitleme gerekli",
+    "itemCount_one": "{{count}} öğe",
+    "itemCount_other": "{{count}} öğe",
+    "columns": {
+      "enabled": "Açık",
+      "name": "İsim",
+      "source": "Kaynak",
+      "destination": "Hedef",
+      "schedule": "Zamanlama",
+      "lastRun": "Son çalıştırma",
+      "nextRun": "Sonraki çalıştırma",
+      "status": "Durum"
+    },
+    "status": {
+      "idle": "Boşta",
+      "disabled": "Devre dışı",
+      "reconcilePending": "Tam eşitleme bekleniyor"
+    },
+    "actions": {
+      "runAll": "Tümünü çalıştır",
+      "runNow": "Şimdi çalıştır",
+      "fullReconcile": "Tam eşitleme (Reconcile)",
+      "fullReingest": "Yeniden içe aktarma (Re-ingest)",
+      "cancel": "Çalıştırmayı iptal et",
+      "enable": "Etkinleştir",
+      "disable": "Devre dışı bırak",
+      "viewRuns": "Çalıştırma geçmişini görüntüle",
+      "dryRun": "Test çalıştırması (Dry-run)",
+      "deleteDocuments": "Belgeleri sil"
+    },
+    "empty": {
+      "title": "Henüz görev yok",
+      "description": "Bir kaynağı Hindsight ile senkronize etmeye başlamak için bir görev oluşturun."
+    },
+    "runAll": {
+      "result": "{{started}} başlatıldı · {{failed}} başarısız · {{skipped}} zaten çalışıyor"
+    },
+    "trigger": {
+      "run": {
+        "success": "Çalıştırma başlatıldı"
+      },
+      "fullReconcile": {
+        "success": "Tam eşitleme başlatıldı"
+      },
+      "fullReingest": {
+        "success": "Tüm içeriklerin yeniden içe aktarılması başlatıldı"
+      },
+      "alreadyRunning": "Görev zaten çalışıyor",
+      "failed": "Görev başlatılamadı"
+    },
+    "cancel": {
+      "success": "İptal istendi",
+      "notRunning": "Görev çalışmıyor",
+      "failed": "Çalıştırma iptal edilemedi"
+    },
+    "toast": {
+      "enabled": "Görev etkinleştirildi",
+      "disabled": "Görev devre dışı bırakıldı",
+      "updateFailed": "Görev güncellenemedi",
+      "deleted": "Görev silindi",
+      "deleteFailed": "Görev silinemedi",
+      "deleteRunning": "Görev meşgul. Geçerli işlem tamamlandıktan sonra yeniden deneyin."
+    },
+    "delete": {
+      "title": "“{{name}}” silinsin mi?",
+      "description": "Görevi, çalıştırma geçmişini ve eşitleme durumunu siler. Varsayılan olarak Hindsight belgeleri korunur.",
+      "alsoDeleteDocuments": "Hindsight belgelerini de sil",
+      "documentsHelp": "Seçildiğinde, bu görevin etiketiyle işaretlenmiş belgeler ve ilişkili anılar da Hindsight’tan silinir."
+    },
+    "reingest": {
+      "title": "“{{name}}” için tüm içerikler yeniden içe aktarılsın mı?",
+      "description": "Kriterlere uyan tüm içerikler, değişmemiş olanlar da dahil, Hindsight’a yeniden gönderilir. Bu işlem uzun sürebilir ve ek işleme kaynakları kullanabilir."
+    },
+    "clearDocuments": {
+      "progress": {
+        "label": "Belge silme ilerlemesi",
+        "preparing": "Silme hazırlanıyor…",
+        "deleting": "Belgeler siliniyor…",
+        "finalizing": "Temizleme tamamlanıyor…",
+        "count": "{{completed}} / {{total}} işlendi · {{deleted}} silindi",
+        "eta": "Tahmini kalan süre: {{time}}",
+        "estimating": "Hesaplanıyor…",
+        "unavailable": "İlerleme geçici olarak kullanılamıyor. Silme işlemi devam ediyor."
+      },
+      "title": "“{{name}}” görevinin belgeleri silinsin mi?",
+      "description": "Bu görevin etiketiyle işaretlenmiş belgeleri ve ilişkili anıları Hindsight’tan siler. Görev duraklatılır. Kaynak içerik etkilenmez.",
+      "success": "{{count}} belge silindi",
+      "failed": "Belgeler silinemedi",
+      "success_one": "{{count}} belge silindi",
+      "success_other": "{{count}} belge silindi"
+    }
+  },
+  "taskEditor": {
+    "newTitle": "Yeni görev",
+    "create": "Görev oluştur",
+    "namePlaceholder": "örneğin Notion → Kişisel",
+    "enabledHelp": "Devre dışı bırakılan görevler eşitleme durumlarını korur ancak planlanmaz.",
+    "notFound": "Görev bulunamadı",
+    "nextRun": "Sonraki çalıştırma: {{when}}",
+    "itemCount_one": "{{count}} öğe eşitlendi",
+    "itemCount_other": "{{count}} öğe eşitlendi",
+    "recentRuns": "Son çalıştırmalar",
+    "saveBeforeRun": "Çalıştırmadan önce değişikliklerinizi kaydedin",
+    "saveError": "Görev kaydedilemedi",
+    "unsaved": "Kaydedilmemiş değişiklikler",
+    "saved": "Tüm değişiklikler kaydedildi",
+    "fields": {
+      "name": "İsim",
+      "enabled": "Etkin"
+    },
+    "hints": {
+      "sourceReset": "Kaynak kimlik bilgilerini veya kök konumu değiştirmek artımlı imleci sıfırlar ve tam bir temel taraması tetikler.",
+      "sourceTypeLocked": "Kaynak türü oluşturulduktan sonra değiştirilemez. Farklı bir kaynak için yeni bir görev oluşturun.",
+      "filtersReconcile": "Filtreleri değiştirmek tam eşitlemeyi kuyruğa alır; artık eşleşmeyen öğeler Hindsight'tan kaldırılır.",
+      "filesReconcile": "Dosya türlerini değiştirmek tam eşitlemeyi tetikler; hariç tutulan dosyalar Hindsight'tan kaldırılır.",
+      "policyRevision": "Saklama stratejisini, etiketleri veya meta verileri değiştirmek bir sonraki çalıştırmada tüm eşleşen öğeleri yeniden eşitler."
+    },
+    "sections": {
+      "general": {
+        "title": "Genel",
+        "description": "İsim ve aktivasyon."
+      },
+      "source": {
+        "title": "Kaynak",
+        "description": "İçeriğin nereden okunduğu."
+      },
+      "filters": {
+        "title": "Filtreler",
+        "description": "Hangi öğelerin senkronize edileceğini sınırlayın."
+      },
+      "destination": {
+        "title": "Hedef",
+        "description": "İçeriği alan Hindsight bellek bankası."
+      },
+      "retain": {
+        "title": "İşleme stratejisi",
+        "description": "Hindsight’ın içeriği nasıl işleyeceği."
+      },
+      "observations": {
+        "title": "Gözlem kapsamı",
+        "description": ""
+      },
+      "files": {
+        "title": "Dosya türleri",
+        "description": "Hangi tür dosyaların alındığı."
+      },
+      "inline": {
+        "title": "Satır içi çok modlu içerik",
+        "description": "Notlara gömülü medya."
+      },
+      "tags": {
+        "title": "Etiketler",
+        "description": "Her belgeye eklenen etiketler."
+      },
+      "metadata": {
+        "title": "Meta veriler",
+        "description": "Her belgeye eklenen anahtar/değer meta verileri."
+      },
+      "schedule": {
+        "title": "Zamanlama",
+        "description": "Görevin otomatik olarak ne zaman çalışacağını ayarlayın."
+      },
+      "postprocess": {
+        "title": "Son işleme",
+        "description": "Belge içeriğini Hindsight'a kaydedilmeden önce dönüştürün."
+      }
+    },
+    "toast": {
+      "created": "Görev oluşturuldu",
+      "updated": "Görev kaydedildi",
+      "saveFailed": "Görev kaydedilemedi",
+      "conflict": "Çatışma"
+    }
+  },
+  "runs": {
+    "title": "Çalıştırma geçmişi",
+    "description": "Tüm görevlerin çalıştırma geçmişi.",
+    "notStarted": "Başlatılmadı",
+    "total_one": "{{formatted}} çalıştırma",
+    "total_other": "{{formatted}} çalıştırma",
+    "columns": {
+      "task": "Görev",
+      "status": "Durum",
+      "trigger": "Başlatma türü",
+      "mode": "Çalıştırma modu",
+      "started": "Başlangıç zamanı",
+      "duration": "Süre",
+      "counters": "Eşitleme sonuçları"
+    },
+    "trigger": {
+      "scheduled": "Zamanlanmış",
+      "manual": "Elle"
+    },
+    "mode": {
+      "incremental": "Artımlı",
+      "full": "Tam",
+      "reingest": "Tümünü yeniden içe aktar"
+    },
+    "counters": {
+      "discoveredCount": "Tarandı",
+      "createdCount": "Oluşturuldu",
+      "updatedCount": "Güncellendi",
+      "deletedCount": "Silindi",
+      "unchangedCount": "Değişmedi",
+      "skippedCount": "Atlandı",
+      "failedCount": "Başarısız"
+    },
+    "filters": {
+      "status": "Duruma göre filtrele",
+      "task": "Göreve göre filtrele",
+      "allStatuses": "Tüm durumlar",
+      "allTasks": "Tüm görevler",
+      "clear": "Filtreleri temizle"
+    },
+    "empty": {
+      "title": "Henüz çalıştırma yok",
+      "description": "Zamanlanmış veya elle başlatılan görevlerin geçmişi burada görünür.",
+      "filteredTitle": "Eşleşen çalıştırma yok",
+      "filteredDescription": "Farklı bir durum veya görev deneyin.",
+      "taskTitle": "Henüz çalıştırma yok",
+      "taskDescription": "İlk eşitlemeyi başlatmak için “Şimdi çalıştır”ı seçin."
+    }
+  },
+  "runDetail": {
+    "notFound": "Çalıştırma bulunamadı",
+    "error": "Çalıştırma hatası",
+    "scheduledFor": "Planlanan zaman",
+    "finished": "Bitmiş",
+    "inProgress": "Devam ediyor",
+    "cursorBefore": "Çalıştırma öncesi imleç",
+    "cursorAfter": "Çalıştırma sonrası imleç",
+    "noCursor": "hiçbiri",
+    "operations": "Hindsight işlemleri",
+    "noOperations": "Bu çalıştırma için eşzamansız işlem yok.",
+    "log": "Günlük",
+    "noLog": "Günlük satırı yok.",
+    "opColumns": {
+      "remoteId": "Uzaktan Kimlik",
+      "type": "Tür",
+      "status": "Durum",
+      "retries": "Yeniden denemeler",
+      "created": "Oluşturuldu",
+      "updated": "Güncellendi"
+    }
+  },
+  "dashboard": {
+    "title": "Kontrol Paneli",
+    "description": "Eşitleme etkinliğine genel bakış.",
+    "stats": {
+      "enabledTasks": "Etkinleştirilen görevler",
+      "ofTotal": "toplam {{total}}",
+      "running": "Çalışıyor",
+      "runs24h_one": "Son 24 saatte {{count}} çalıştırma",
+      "runs24h_other": "Son 24 saatte {{count}} çalıştırma",
+      "items": "Eşitlenen öğeler",
+      "itemsSub": "tüm görevler genelinde",
+      "failures24h": "Başarısız (24 saat)",
+      "needsAttention": "İnceleme gerekli",
+      "allGood": "Her şey yolunda"
+    },
+    "getStarted": {
+      "title": "İlk eşitlemenizi ayarlayın",
+      "description": "Bir kaynak ve Hindsight için kimlik bilgilerini ekleyin, ardından bir görev oluşturun.",
+      "credentials": "Kimlik bilgileri ekle"
+    },
+    "reauth": {
+      "title": "Kimlik bilgilerinin yeniden bağlanması gerekiyor"
+    },
+    "running": {
+      "title": "Şu anda çalışan görevler",
+      "empty": "Şu anda çalışan görev yok"
+    },
+    "nextRuns": {
+      "title": "Sonraki planlanmış çalıştırmalar",
+      "empty": "Yaklaşan çalıştırma yok"
+    },
+    "failures": {
+      "title": "Son 7 gündeki hatalar",
+      "empty": "Son 7 günde hata yok"
+    }
+  },
+  "observationScope": {
+    "title": "Gözlem kapsamı",
+    "rule": "Birleştirme kapsamı",
+    "learnMore": "Resmî belgeler",
+    "inherit": "Genel ayarı kullan",
+    "inheritHelp": "Genel ayarlarda belirlenen gözlem kapsamını kullanır.",
+    "inheritedRule": "Geçerli kural: {{rule}}.",
+    "rules": {
+      "combined": "Combined (varsayılan)",
+      "shared": "Shared",
+      "per_tag": "Per Tag",
+      "all_combinations": "All Combinations",
+      "custom": "Custom"
+    },
+    "descriptions": {
+      "combined": "Tüm etiketleri birlikte kullanarak tek bir birleştirme işlemi yapar. Gözlemler, etiket kümesinin tamamına ait olur ve bu kombinasyona özgü bilgileri biriktirir.",
+      "shared": "Farklı etiketlere sahip anıları, etiketsiz tek bir genel kapsamda birleştirir. Oturum etiketleriyle ayırmadan oturumlar arasında ortak bilgi biriktirmek için uygundur.",
+      "per_tag": "Her etiketi ayrı ayrı birleştirir. Her etiket, anılardan bağımsız gözlemler biriktirir; etiket kombinasyonları için kapsam oluşturulmaz.",
+      "all_combinations": "Tek tek etiketler ve kombinasyonları dâhil, etiketlerin boş olmayan her alt kümesi için birleştirme yapar. Üç etiket, yedi kapsam ve yedi birleştirme işlemi oluşturur.",
+      "custom": "Birleştirilecek etiket gruplarını doğrudan seçin. Her grup bağımsız bir kapsam oluşturur ve gereksiz kombinasyonların işlenmesini önler."
+    },
+    "customHelp": "Her kapsama en az bir etiket ekleyin. Dinamik etiketler geçerli göreve, kaynağa veya kaynak grubuna göre değişir. Etiketsiz bir genel kapsam için “Shared”ı seçin.",
+    "dynamic": {
+      "task": "Geçerli görev",
+      "source": "Geçerli kaynak",
+      "source_group": "Geçerli kaynak grubu"
+    },
+    "group": "Kapsam {{number}}",
+    "removeGroup": "{{number}} numaralı kapsamı kaldır",
+    "addGroup": "Kapsam ekle",
+    "addTag": "Etiket ekle",
+    "searchTags": "Etiket arayın veya girin…",
+    "useTag": "“{{tag}}” etiketini kullan",
+    "emptyGroup": "Her kapsama en az bir etiket ekleyin.",
+    "exponentialWarning": "Kapsam sayısı üstel olarak artar: n etiket, belge başına 2ⁿ − 1 kapsam oluşturur ve işlem süresini ve maliyeti artırır.",
+    "fileLimitation": "Gözlem kapsamları metin ve gömülü içerik için geçerlidir. Dosya yüklemelerinde tüm etiketler birlikte kullanılır.",
+    "tagsUnavailable": "Bellek bankasının etiketleri yüklenemedi. Yine de bir etiketi elle girebilirsiniz."
+  },
+  "settings": {
+    "title": "Ayarlar",
+    "description": "Tüm görevler için genel eşitleme ayarları.",
+    "units": {
+      "hours": "saat"
+    },
+    "sync": {
+      "title": "Eşitleme",
+      "description": "Tüm görevlere uygulanır.",
+      "incremental": "Artımlı eşitleme",
+      "incrementalHelp": "Mümkün olduğunda sağlayıcıya özgü değişiklik izlemeyi kullanın. Kapalıyken her çalıştırma tam bir envanter gerçekleştirir (değişmeyen içerik yine de yeniden yüklenmez).",
+      "reconcileInterval": "Tam eşitleme aralığı",
+      "reconcileIntervalHelp": "Son tam eşitlemenin üzerinden bu aralıktan daha uzun süre geçtiyse, sonraki çalıştırmada tam tarama yapılır.",
+      "maxConcurrentTasks": "En fazla eşzamanlı görev",
+      "maxConcurrentTasksHelp": "Varsayılan değer 4’tür. Değişiklikler hemen uygulanır. Sınırın değiştirilmesi çalışan görevleri etkilemez.",
+      "maxFileSize": "Maksimum dosya boyutu",
+      "maxFileSizeHelp": "Daha büyük dosyalar atlanır."
+    },
+    "files": {
+      "title": "Genel dosya türleri",
+      "description": "Genel ayarları kullanan görevler için varsayılan dosya türleri. Hariç tutulan içerikler tam eşitleme sırasında Hindsight’tan silinir."
+    },
+    "oauth": {
+      "title": "OAuth",
+      "description": "Google Drive ve OneDrive bağlantısı için bu yönlendirme URI’sini Google Cloud ve Microsoft Entra (Azure) uygulama ayarlarına kaydedin.",
+      "redirectUri": "Yönlendirme URI’si"
+    },
+    "toast": {
+      "saved": "Ayarlar kaydedildi",
+      "failed": "Ayarlar kaydedilemedi"
+    },
+    "timezone": {
+      "help": "Tüm görevler bu saat dilimini kullanır. Varsayılan değer sunucunun TZ ayarıdır; TZ ayarlanmamışsa UTC kullanılır.",
+      "invalid": "Geçerli bir saat dilimi seçin."
+    }
+  },
+  "notFound": {
+    "title": "Sayfa bulunamadı",
+    "description": "Aradığınız sayfa mevcut değil.",
+    "home": "Kontrol paneline git"
+  },
+  "dryRun": {
+    "title": "Test çalıştırması: {{name}}",
+    "description": "Hindsight'ta değişiklik yapmadan kayıtlı görevin tam kaynak taramasını simüle eder. Hiçbir belge gönderilmez veya silinmez.",
+    "start": "Deneme çalıştırmasını başlat",
+    "running": "Taranıyor…",
+    "complete_one": "{{count}} kaynak öğe tarandı.",
+    "complete_other": "{{count}} kaynak öğe tarandı.",
+    "incomplete_one": "Tarama tamamlanmadı ({{count}} öğe). Bulunamayan öğeler silinmek üzere işaretlenmez.",
+    "incomplete_other": "Tarama tamamlanmadı ({{count}} öğe). Bulunamayan öğeler silinmek üzere işaretlenmez.",
+    "truncated": "İlk 100 öğe gösteriliyor. Sayım tüm öğeleri kapsar.",
+    "file": "Kaynak öğe",
+    "action": "Eylem",
+    "reason": "Sebep",
+    "actions": {
+      "create": "Oluştur",
+      "update": "Güncelle",
+      "delete": "Sil",
+      "unchanged": "Değişmedi",
+      "skip": "Atla",
+      "fail": "Başarısız",
+      "release": "Görev referansını kaldır"
+    }
+  },
+  "providerCopy": {
+    "googlePeopleDescription": "OAuth ile Google hesabı",
+    "googlePeopleSetupHelp": "Google Cloud projenizde People API hizmetini etkinleştirin. Yeniden bağlanırken aynı Google hesabını kullanın.",
+    "googlePeopleContactName": "Kişi adı",
+    "googlePeopleEmail": "E-posta adresi",
+    "googlePeoplePhone": "Telefon numarası",
+    "googlePeopleOrganization": "Kuruluş",
+    "caldavDescription": "Etkinlikler ve yapılacaklar için CalDAV takvimleri",
+    "caldavServerHelp": "Nihai sunucudaki CalDAV hizmetinin, takvim ana dizininin veya takvimin URL’sini kullanın.",
+    "caldavURL": "Takvim URL’si",
+    "caldavCalendarHelp": "Bir takvim seçin. Mevcut tüm etkinlikler ve yapılacaklar okunur; tam taramalar artık bulunmayan belgeleri kaldırır.",
+    "caldavResponseSize": "En büyük CalDAV yanıt boyutu (MiB)",
+    "deepwikiRepoName": "Depo adı (büyük/küçük harfe duyarlı)",
+    "steamIncludeAchievements": "Başarım ayrıntılarını dahil et",
+    "steamIncludeAchievementsHelp": "Kapalıyken yalnızca başarım sayıları ve ilerleme dahil edilir.",
+    "steamDescription": "Profiller, oyunlar ve başarımlar için Steam Web API anahtarı",
+    "steamApiKey": "Steam Web API anahtarı",
+    "steamApiKeyHelp": "steamcommunity.com/dev/apikey adresinde bir kullanıcı API anahtarı oluşturun. Gizli arkadaş listeleri ve başarımlar erişilemez olabilir.",
+    "steamIdHelp": "Steam hesabının sayısal kimliği. Bir profil ve oyun başına bir belge eşitler; başarıyla dönen boş bir kütüphane mevcut oyun belgelerini siler.",
+    "steamLanguage": "Başarım dili",
+    "steamSyncHelp": "Normal eşitleme etkin ve yeni oyunları günceller. Tam uzlaştırma, etkin olmayanlar dahil tüm oyunları günceller.",
+    "webcalDescription": "Etkinlikler ve yapılacaklar için iCalendar aboneliği",
+    "webcalURL": "Takvim aboneliği URL’si",
+    "webcalURLHelp": "Abonelik URL’si şifrelenerek saklanır. HTTP, HTTPS ve webcal adresleri desteklenir.",
+    "webcalSize": "En büyük takvim boyutu (MiB)",
+    "webcalSnapshotHelp": "Tam anlık görüntüler, boş takvim dahil olmak üzere kaybolan belgeleri siler. Kayan abonelik penceresi de eski belgeleri kaldırır.",
+    "webcalComponents": "En fazla takvim bileşeni",
+    "webcalSeriesHelp": "Seriyi zaman aralığına göre süzerken bilinmeyen sınırları dahil edin: başlangıç yok veya aralığın bitişinden sonra değil; bitiş yok veya aralığın başlangıcından önce değil.",
+    "webcalComponent": "Takvim bileşeni",
+    "webcalEvent": "Etkinlik",
+    "webcalTodo": "Yapılacak",
+    "webcalRecurring": "Yinelenen",
+    "webcalStatus": "Takvim durumu",
+    "webcalLocation": "Konum",
+    "webcalCategories": "Kategoriler",
+    "webcalAttendees": "Katılımcılar",
+    "webcalStart": "Asıl başlangıç",
+    "webcalEnd": "Asıl bitiş",
+    "webcalDue": "Asıl son tarih",
+    "webcalCompleted": "Tamamlanma zamanı",
+    "webcalSeriesStart": "Serinin en erken zamanı",
+    "webcalSeriesEnd": "Serinin bitiş sınırı",
+    "integrationToken": "Tümleştirme belirteci",
+    "dataSource": "Veri kaynağı",
+    "pageTitle": "Sayfa başlığı",
+    "lastEdited": "Son düzenleme",
+    "created": "Oluşturulma",
+    "oauthClientId": "OAuth istemci kimliği",
+    "oauthClientSecret": "OAuth istemci gizli anahtarı",
+    "drive": "Drive",
+    "folder": "Klasör",
+    "includeSubfolders": "Alt klasörleri dahil et",
+    "exportGoogleDocs": "Google Dokümanlar, E-Tablolar ve Slaytlar’ı dışa aktar",
+    "fileName": "Dosya adı",
+    "path": "Yol",
+    "extension": "Uzantı",
+    "mimeType": "MIME türü",
+    "fileType": "Dosya türü",
+    "sizeBytes": "Boyut (bayt)",
+    "modified": "Değiştirilme",
+    "rootDirectory": "Kök dizin",
+    "rootFolder": "Kök klasör",
+    "serverUrl": "Sunucu URL’si",
+    "username": "Kullanıcı adı",
+    "passwordApp": "Parola / uygulama parolası",
+    "bearerToken": "Bearer belirteci",
+    "endpoint": "Uç nokta",
+    "region": "Bölge",
+    "accessKeyId": "Erişim anahtarı kimliği",
+    "secretAccessKey": "Gizli erişim anahtarı",
+    "sessionToken": "Oturum belirteci",
+    "pathStyle": "Yol tarzı adresleme",
+    "baseUrl": "Temel URL",
+    "instanceId": "Örnek kimliği",
+    "apiToken": "API belirteci",
+    "notebook": "Not defteri",
+    "pathPrefix": "Yol öneki",
+    "bucket": "Bucket",
+    "prefix": "Önek",
+    "applicationId": "Uygulama (istemci) kimliği",
+    "clientSecret": "İstemci gizli anahtarı",
+    "tenant": "Kiracı",
+    "title": "Başlık",
+    "updated": "Güncellenme",
+    "tags": "Etiketler",
+    "notionDescription": "Paylaşılan veri kaynaklarına ve sayfalara okuma erişimi olan Notion dahili entegrasyon belirteci",
+    "siYuanDescription": "SiYuan kernel API uç noktası ve belirteci (Ayarlar → Hakkında → API belirteci).",
+    "filesystemDescription": "Uygulamanın erişebildiği yerel dosyalar.",
+    "googleDriveDescription": "OAuth üzerinden Google hesabı; Drive erişimi salt okunurdur.",
+    "oneDriveDescription": "OAuth üzerinden Microsoft hesabı veya Microsoft 365 ile OneDrive ve SharePoint erişimi.",
+    "s3Description": "Amazon S3 ve MinIO, Cloudflare R2, Backblaze B2, Wasabi gibi uyumlu hizmetler.",
+    "webdavDescription": "Nextcloud, ownCloud, Synology, Apache mod_dav, rclone serve ve diğerlerini destekler.",
+    "hindsightDescription": "İçeriği alan Hindsight API adresi.",
+    "filesystemRootHelp": "Uygulama sunucusundaki mutlak yol. Docker kullanırken kapsayıcıya bağlanan yolu girin.",
+    "filesystemFolderHelp": "Bu kimlik bilgilerinin kök dizinine göreli yoldur. Kök dizin için . girin.",
+    "notionDataSourceHelp": "Notion veri kaynağı kimliği (veritabanı kimliği değil). Bu tümleştirmeyle paylaşılan bir kaynağı seçmek için “Gözat”ı kullanın.",
+    "siYuanInstanceHelp": "Bu SiYuan örneğini tanımlayan sabit kimlik. Boş bırakılırsa temel URL kullanılır.",
+    "s3EndpointHelp": "AWS S3 kullanıyorsanız boş bırakın.",
+    "s3PathStyleHelp": "MinIO gibi kendi sunucunuzda barındırdığınız çoğu S3 sunucusu için gereklidir.",
+    "s3PrefixHelp": "Yalnızca bu anahtar önekinin altındaki nesneleri dahil eder.",
+    "webdavTokenHelp": "Sunucu belirteç istiyorsa kullanıcı adı ve parola yerine bunu kullanın.",
+    "webdavRootHelp": "Sunucu URL’sine göreli yol.",
+    "googleDriveHelp": "Drive'ım için boş bırakın veya paylaşılan bir Drive seçin.",
+    "wholeDriveHelp": "Sürücünün tamamı için boş bırakın.",
+    "googleExportHelp": "Dokümanlar Markdown, e-tablolar CSV, sunular PDF olarak dışa aktarılır.",
+    "tenantHelp": "common, organizations, consumers veya kiracı kimliği girin.",
+    "oneDriveHelp": "Kişisel OneDrive’ınız için boş bırakın.",
+    "siYuanPathHelp": "Yalnızca okunabilir yolu bu önekle başlayan belgeleri dahil eder.",
+    "siYuanNotebookHelp": "Açık tüm not defterlerini eşitlemek için boş bırakın.",
+    "hindsightApiKeyHelp": "Bearer belirteci olarak gönderilir. Örnek kimlik doğrulama istemiyorsa boş bırakın.",
+    "syncCollectionHelp": "Sunucu destekliyorsa sync-collection (RFC 6578) kullanılır.",
+    "fileSystem": "Dosya sistemi",
+    "cloudflareAccountId": "Hesap kimliği",
+    "cloudflareWebsiteUrl": "Web sitesi URL’si",
+    "cloudflareDiscovery": "URL keşfi",
+    "cloudflareRender": "JavaScript oluşturma",
+    "cloudflareLimit": "En fazla sayfa",
+    "cloudflareDepth": "En fazla bağlantı derinliği",
+    "cloudflareMaxAge": "Önbellek süresi (saniye)",
+    "cloudflareExternal": "Harici siteleri dahil et",
+    "cloudflareSubdomains": "Alt alan adlarını dahil et",
+    "cloudflareInclude": "Dahil edilecek URL kalıpları",
+    "cloudflareExclude": "Hariç tutulacak URL kalıpları",
+    "cloudflareSize": "En büyük sayfa boyutu (MiB)",
+    "cloudflareWaitUntil": "Gezinme bekleme koşulu",
+    "cloudflareNavigationTimeout": "Gezinme zaman aşımı (ms)",
+    "cloudflareSelector": "İçerik CSS seçicisi",
+    "cloudflareSelectorTimeout": "Seçici zaman aşımı (ms)",
+    "cloudflareVisible": "İçeriğin görünmesini bekle",
+    "cloudflareExtraWait": "Ek bekleme (ms)",
+    "cloudflareResources": "Engellenen kaynak türleri",
+    "cloudflarePageUrl": "Sayfa URL’si",
+    "cloudflareAll": "Site haritaları ve bağlantılar",
+    "cloudflareSitemaps": "Yalnızca site haritaları",
+    "cloudflareLinks": "Yalnızca bağlantılar",
+    "cloudflareCredentialHelp": "Browser Run düzenleme iznine sahip Cloudflare hesabı ve API belirteci",
+    "cloudflareRenderHelp": "İçeriği tarayıcıda yüklenen siteler için etkinleştirin. Tarayıcı süresi ücretlendirilebilir.",
+    "cloudflareLimitHelp": "Ücretsiz hesaplarda tarama başına en fazla 100 sayfa işlenir. Sınıra ulaşıldığında silme karşılaştırması yapılmaz.",
+    "cloudflareCacheHelp": "Tam karşılaştırma her zaman güncel içeriği alır.",
+    "cloudflareIncludeHelp": "Her satıra bir kalıp girin. * tek yol bölümü içinde, ** birden fazla bölüm arasında eşleşir.",
+    "cloudflareExcludeHelp": "Hariç tutma kuralları önceliklidir.",
+    "sqlHost": "Sunucu",
+    "sqlPort": "Bağlantı noktası",
+    "sqlDatabase": "Veritabanı",
+    "sqlPassword": "Parola",
+    "sqlTLSMode": "TLS modu",
+    "sqlCA": "CA sertifikası (PEM)",
+    "sqlPath": "Sunucudaki dosya yolu",
+    "sqlTLSDisable": "Devre dışı",
+    "sqlTLSVerify": "Sertifikayı ve sunucu adını doğrula",
+    "emailName": "E-posta",
+    "imapDescription": "Parola veya uygulama parolası kullanan e-posta hesabı",
+    "imapSecurity": "Bağlantı güvenliği",
+    "imapConnectionTimeout": "Bağlantı zaman aşımı (saniye)",
+    "imapCommandTimeout": "Komut zaman aşımı (saniye)",
+    "emailFolders": "Posta klasörleri",
+    "emailExcludeFolders": "Hariç tutulan posta klasörleri",
+    "emailStripQuotes": "Yanıtlardaki alıntılanmış geçmişi kaldır",
+    "emailBodyLimit": "Çözülmüş gövdenin azami boyutu (bayt)",
+    "emailBodyHelp": "Ekler indirilmeden listelenir. Gövde sınırı aşarsa başlıklar ve bir uyarı korunur.",
+    "emailSubject": "Konu",
+    "emailFrom": "Kimden",
+    "emailTo": "Kime",
+    "emailCc": "Bilgi",
+    "emailDate": "Posta tarihi",
+    "emailAttachments": "Ek içeriyor",
+    "emailFoldersHelp": "Başarılı bir tam taramadan sonra kaybolan mantıksal e-postalar silinir. Varsayılan klasörler: INBOX ve sunucunun belirlediği Gönderilmiş klasörü.",
+    "notionPages": "Sayfalar",
+    "notionPagesHelp": "Gözat ile paylaşılan sayfaları seçin veya her satıra bir sayfa kimliği girin.",
+    "notionIncludeSubpages": "Alt sayfaları dahil et",
+    "notionIncludeSubpagesHelp": "Alt sayfaları ve içeriklerini senkronize eder.",
+    "notionMaxDepth": "En fazla tarama derinliği",
+    "notionDepthHelp": "Kök sayfaların derinliği 0, doğrudan alt sayfalarınki 1’dir. Varsayılan: 3.",
+    "remoteFTPDescription": "FTP veya TLS ile şifrelenmiş FTPS üzerinden uzak dosyalar",
+    "remoteSFTPDescription": "Parola veya özel anahtar doğrulamasıyla SSH üzerinden uzak dosyalar",
+    "remoteFTPPortHelp": "Varsayılan bağlantı noktaları: 21 (FTP / açık FTPS), 990 (örtük FTPS).",
+    "remoteExplicitTLS": "Açık TLS",
+    "remoteImplicitTLS": "Örtük TLS",
+    "remotePlainFTP": "Şifreleme yok (düz FTP)",
+    "remotePrivateKey": "SSH özel anahtarı",
+    "remotePassphrase": "Özel anahtar parolası",
+    "remoteHostKey": "SSH sunucu anahtarı parmak izi",
+    "remoteHostKeyHelp": "Sunucu yöneticisinin sağladığı SHA256 parmak izi. Farklı sunucu anahtarı kullanan bağlantılar reddedilir.",
+    "remoteCACert": "TLS CA sertifikası (PEM)",
+    "remoteCAHelp": "Özel FTPS sunucusu için isteğe bağlı CA sertifikası. Sunucu sertifikaları ve ana makine adları her zaman doğrulanır.",
+    "gitDescription": "HTTP(S) veya SSH depoları için Git kimlik doğrulaması",
+    "gitPassword": "Parola / erişim belirteci",
+    "gitHostKeyHelp": "SSH için gereklidir. Sunucu yöneticisinin sağladığı SHA256 parmak izini kullanın.",
+    "gitRepository": "Depo URL’si",
+    "gitRepositoryHelp": "HTTP(S), ssh:// ve git@host:path desteklenir. Herkese açık HTTP(S) depoları kimlik bilgisi gerektirmez.",
+    "gitRefType": "Referans türü",
+    "gitBranch": "Dal",
+    "gitTag": "Etiket",
+    "gitLatestTag": "En yeni anlamsal sürüm etiketi",
+    "gitCommit": "Commit SHA değeri",
+    "gitRef": "Dal / etiket / commit",
+    "gitRefHelp": "Varsayılan dal için boş bırakın. Taşınan etiketler izlenir; commit modu tam SHA gerektirir. İndirme derinliği her zaman 1’dir.",
+    "gitTagPattern": "Etiket deseni",
+    "gitTagHelp": "Yalnızca en yeni anlamsal sürüm etiketi için kullanılır; ör. v*. Varsayılan: *.",
+    "gitKeepCache": "Yerel Git önbelleğini koru",
+    "gitCacheSize": "En büyük Git önbellek boyutu (MiB)",
+    "gitCacheHelp": "Eski önbellek sınıra ulaştığında yeniden oluşturulur. Anlık görüntü sınırı aşarsa görev başarısız olur ve eksik belgeler silinmez.",
+    "gitFileSize": "En büyük Git dosya boyutu (MiB)",
+    "gitFileHelp": "Genel sınırı aşamayan isteğe bağlı alım sınırı. Filtreler Git Pack indirmelerini azaltmaz. LFS işaretçileri ve alt modüller atlanır."
+  },
+  "proxy": {
+    "title": "Proxy",
+    "global": "Genel ayarları kullan",
+    "types": {
+      "default": "Ortam değişkenlerini kullan",
+      "none": "Proxy kullanma",
+      "http": "HTTP",
+      "https": "HTTPS",
+      "socks5": "SOCKS5"
+    },
+    "defaultHelp": "Sunucunun ortam değişkenlerinde tanımlanan proxy ayarlarını kullanır.",
+    "address": "Adres",
+    "username": "Kullanıcı adı (isteğe bağlı)",
+    "password": "Parola (isteğe bağlı)",
+    "invalidAddress": "Proxy adresini host:port biçiminde girin. Port numarası 1–65535 arasında olmalıdır."
+  },
+  "cloudflare": {
+    "crawlProgress": "Web sitesi taraması",
+    "jobId": "İş kimliği",
+    "phase": "Aşama",
+    "pages": "Tamamlanan / toplam sayfa",
+    "browserSeconds": "Tarayıcı kullanımı (saniye)",
+    "previewNotice": "Önizleme gerçek bir Cloudflare taraması yapar ve hesap kotasını tüketir. Hindsight’a veri yazmaz.",
+    "phases": {
+      "submitting": "Tarama gönderiliyor",
+      "running": "Tarama bekleniyor",
+      "completed": "Sonuçlar içe aktarılıyor",
+      "consumed": "Tamamlandı",
+      "failed": "Başarısız",
+      "cancelled": "İptal edildi",
+      "superseded": "Başka bir çalıştırmada sürdürüldü",
+      "cancel_failed": "Başarısız"
+    }
+  },
+  "sql": {
+    "mode": "Belge modu",
+    "rows": "Her satır için bir belge",
+    "query": "Tüm sorgu tek belge",
+    "rowsHint": "Gerekli: benzersiz, boş olmayan __id ve boş olmayan __content metni. __context metni isteğe bağlıdır. Diğer sütunlar yok sayılır.",
+    "queryHint": "Tüm sonuçlar columns ve rows içeren tek bir JSON belgesine dönüşür. Sütun ve satır sırası korunur; boş sonuçlar da kaydedilir.",
+    "queryLabel": "SQL sorgusu",
+    "limits": "Tek bir SELECT veya WITH sorgusu. Eşitleme sınırları: 100.000 satır, toplam 16 MiB, belge başına 4 MiB, 300 saniye.",
+    "preview": "Örnek önizlemesi",
+    "previewHint": "30 saniyede en fazla 100 satır / 4 MiB okur. Yazma veya silme kontrolü yapmaz. Geçerli bir örnek, tüm kimliklerin benzersiz olduğunu kanıtlamaz. Kaydedilmiş görevin Dry-run işlemi tüm sorguyu çalıştırır.",
+    "columns": "Sütunlar",
+    "truncated": "Örnek, önizleme sınırında kesildi.",
+    "empty": "Örnekte satır yok.",
+    "context": "Bağlam"
+  },
+  "postProcessing": {
+    "enabled": "Son işlemeyi etkinleştir",
+    "enabledHelp": "Her yeni veya değişen belge kaydedilmeden önce bu işlem hattından geçer.",
+    "disabledHelp": "Belgeler olduğu gibi kaydedilir.",
+    "reretainHint": "Çalışan işlemeyi değiştirmek, bir sonraki çalıştırmada eşleşen tüm belgeleri Hindsight'a yeniden gönderir.",
+    "codeNotUsed": "UI modu aşağıdaki adımları çalıştırır. Kod tekrar adımlara dönüştürülemez; kodunuz korunur ancak yalnızca Kod modunda çalışır.",
+    "empty": "Henüz adım yok. Belge içeriğini dönüştürmek için bir adım ekleyin.",
+    "stepsLabel": "Son işleme adımları",
+    "addStep": "Adım ekle",
+    "convertToCode": "Koda dönüştür",
+    "convertTitle": "Kod, oluşturulan kodla değiştirilsin mi?",
+    "convertDescription": "Mevcut kodunuz bu adımlardan oluşturulan kodla değiştirilecek. Kod tekrar adımlara dönüştürülemez.",
+    "codeHelp": "process(context, input) tanımlayın. input belge metnidir, dosyalar için ArrayBuffer'dır. Kaydetmek için metin veya ikili veri döndürün ya da belgeyi atlamak için null döndürün. fetch() kullanılabilir.",
+    "codeLabel": "Son işleme kodu",
+    "shortcuts": "{{format}} kodu biçimlendirir · {{suggest}} önerileri gösterir",
+    "stepEnabled": "Adım etkin",
+    "moveUp": "Yukarı taşı",
+    "moveDown": "Aşağı taşı",
+    "removeStep": "Adımı kaldır",
+    "addParam": "Parametre ekle",
+    "addHeader": "Başlık ekle",
+    "addField": "Alan ekle",
+    "mode": {
+      "label": "Düzenleyici modu",
+      "ui": "UI",
+      "code": "Kod"
+    },
+    "errors": {
+      "positive": "Pozitif bir sayı olmalıdır",
+      "regex": "Geçersiz düzenli ifade",
+      "invalid": "İşaretli son işleme ayarlarını düzeltin"
+    },
+    "side": {
+      "both": "İki uç",
+      "start": "Baş",
+      "end": "Son"
+    },
+    "case": {
+      "lower": "küçük harf",
+      "upper": "BÜYÜK HARF"
+    },
+    "separator": {
+      "none": "Yok",
+      "space": "Boşluk",
+      "newline": "Yeni satır",
+      "blank": "Boş satır"
+    },
+    "bodyType": {
+      "none": "Yok",
+      "input": "Belge",
+      "json": "JSON",
+      "form": "Form",
+      "text": "Metin"
+    },
+    "responseMode": {
+      "text": "Yanıt metnini kullan",
+      "json": "Bir JSON değeri kullan",
+      "binary": "Yanıtı dosya olarak kullan",
+      "ignore": "Yanıtı yok say (belgeyi koru)"
+    },
+    "fields": {
+      "pattern": "Desen",
+      "replacement": "Şununla değiştir",
+      "regex": "Düzenli ifade",
+      "ignoreCase": "Büyük/küçük harf yok say",
+      "invert_remove_lines": "Yalnızca eşleşen satırları tut",
+      "invert_skip": "Eşleşmiyorsa atla",
+      "side": "Taraf",
+      "characters": "Karakterler",
+      "text": "Metin",
+      "separator": "Ayırıcı",
+      "maxLength": "Azami uzunluk",
+      "suffix": "Sonek",
+      "url": "URL",
+      "method": "Yöntem",
+      "query": "Sorgu parametreleri",
+      "headers": "Başlıklar",
+      "body": "Gövde",
+      "response": "Yanıt",
+      "responsePath": "JSON yolu"
+    },
+    "placeholders": {
+      "pattern": "Aranacak metin"
+    },
+    "help": {
+      "replacementRegex": "Yakalanan grupları eklemek için $1, $2… kullanın.",
+      "characters": "Boşlukları kırpmak için boş bırakın.",
+      "template": "Yer tutucular: {{list}}",
+      "bodyInput": "Belgeyi istek gövdesi olarak gönderir (dosyalar için ham baytlar).",
+      "bodyJson": "Yer tutucular JSON dizeleri için kaçışlanır, ör. {{example}}",
+      "responsePath": "Yanıt içindeki noktalı yol, ör. choices.0.message.content. Tüm yanıt için boş bırakın."
+    },
+    "steps": {
+      "replace": {
+        "title": "Değiştir",
+        "description": "Metni bulup değiştirin; isteğe bağlı olarak düzenli ifadeyle."
+      },
+      "trim": {
+        "title": "Kırp",
+        "description": "Baştaki ve sondaki boşlukları veya karakterleri kaldırır."
+      },
+      "collapse_whitespace": {
+        "title": "Boşlukları daralt",
+        "description": "Tekrarlanan boşlukları ve boş satırları birleştirir."
+      },
+      "strip_html": {
+        "title": "HTML'i temizle",
+        "description": "HTML etiketlerini kaldırır ve yaygın varlıkları çözer."
+      },
+      "remove_lines": {
+        "title": "Satırları kaldır",
+        "description": "Bir desenle eşleşen satırları çıkarır."
+      },
+      "prepend": {
+        "title": "Başa ekle",
+        "description": "Belgenin önüne metin ekler."
+      },
+      "append": {
+        "title": "Sona ekle",
+        "description": "Belgenin sonuna metin ekler."
+      },
+      "truncate": {
+        "title": "Kısalt",
+        "description": "Belgeyi azami karakter sayısıyla sınırlar."
+      },
+      "case": {
+        "title": "Harf durumunu değiştir",
+        "description": "Metni küçük veya büyük harfe dönüştürür."
+      },
+      "skip": {
+        "title": "Belgeyi atla",
+        "description": "Bir desenle eşleşen belgeleri kaydetmez."
+      },
+      "http": {
+        "title": "HTTP isteği",
+        "description": "Belgeyi bir HTTP uç noktasına gönderir ve yanıtı kullanır."
+      },
+      "unstructured": {
+        "title": "Unstructured",
+        "description": "Belgeyi HTTP üzerinden Unstructured hizmetine gönderip çıkarılan metni kullanın."
+      },
+      "kreuzberg": {
+        "title": "Kreuzberg",
+        "description": "Belgeyi HTTP üzerinden Kreuzberg hizmetine gönderip çıkarılan metni kullanın."
+      },
+      "docling": {
+        "title": "Docling",
+        "description": "Belgeyi HTTP üzerinden Docling hizmetine gönderip çıkarılan metni kullanın."
+      },
+      "mineru": {
+        "title": "MinerU",
+        "description": "Belgeyi MinerU’ya gönderin, işlemin tamamlanmasını bekleyin ve döndürülen Markdown’ı kullanın."
+      }
+    },
+    "test": {
+      "open": "İşlem hattını test et",
+      "title": "Test",
+      "description": "Kaydedilmemiş mevcut işlem hattını örnek metin üzerinde çalıştırır. HTTP adımları ve fetch() gerçek istek gönderir.",
+      "input": "Örnek girdi",
+      "itemName": "Öğe adı",
+      "run": "Çalıştır",
+      "binaryOutput": "İkili çıktı ({{bytes}} bayt)",
+      "skipped": "Belge atlanırdı.",
+      "context": "Bağlam",
+      "logs": "Konsol",
+      "outputType": {
+        "text": "Metin",
+        "binary": "İkili",
+        "skip": "Atlandı",
+        "error": "Hata"
+      }
+    },
+    "extraction": {
+      "apiMode": "API modu",
+      "self_hosted": "Kendi sunucunuz (V1)",
+      "cloud": "MinerU Cloud",
+      "apiKey": "API anahtarı",
+      "outputFormat": "Çıktı biçimi"
+    }
+  },
+  "notion": {
+    "sourceMode": "Kaynak modu",
+    "database": "Veritabanı",
+    "pages": "Sayfalar",
+    "unlimited": "Sınırsız",
+    "depthError": "0 ile 2147483647 arasında bir tam sayı girin.",
+    "searchPages": "Sayfalarda ara…",
+    "searchPagesHelp": "Paylaşılan sayfaları başlığa göre arayın.",
+    "chooseDepth": "Derinlik seçin",
+    "depthInputHelp": "Bir sayı veya Unlimited (sınırsız) girin. Kök sayfaların derinliği 0, doğrudan alt sayfalarınki 1’dir."
+  }
+}
